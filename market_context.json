@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-11-28T23:15:31+09:00",
+  "updatedAt": "2026-11-29T06:47:04+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
     "fxUrl": "https://225225.jp/4fx/",
     "scheduleUrl": "https://nikkei225jp.com/schedule/",
     "feeds": [
-      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js"
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js",
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js"
     ]
   },
   "news": [
@@ -17,9 +18,45 @@
       "source": "ひまわり証券"
     },
     {
+      "title": "米FRB12月利上げ約99%織り込み、実質金利上昇はビットコインと株の重荷に",
+      "link": "https://coinpost.jp/?p=749892",
+      "publishedAt": "2026-11-28T20:00:00+09:00",
+      "source": "CoinPost"
+    },
+    {
       "title": "【ドル円予想2026/11/27】1ドル=160円手前の攻防!円高が進みにくい理由は?★分かり易いFX情報番組",
       "link": "https://www.youtube.com/watch?v=CwX-B4Me9VE",
       "publishedAt": "2026-11-28T17:28:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "来週の相場で注目すべき3つのポイント:日銀総裁記者会見、米エヌビディアフアンCEO議会証言、米雇用統計",
+      "link": "https://www.zaikei.co.jp/article/20261128/879571.html",
+      "publishedAt": "2026-11-28T16:53:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "日経平均6万2000円は届く?年末株価はFRB・日銀の利上げ次第",
+      "link": "https://crypto-times.jp/news-year-end-stocks-fomc-boj/",
+      "publishedAt": "2026-11-28T15:12:00+09:00",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "国内外の注目経済指標:米景気の底堅さと雇用情勢の見極めへ、欧州インフレとカナダ雇用にも注目",
+      "link": "https://www.zaikei.co.jp/article/20261128/879559.html",
+      "publishedAt": "2026-11-28T15:08:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "円安でビットコインの円キャリーは一息|焦点は2年債入札へ",
+      "link": "https://crypto-times.jp/news-yen-carry-bitcoin-2y-jgb/",
+      "publishedAt": "2026-11-28T13:20:00+09:00",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "【ドル円予想2026/11/25】PCEデフレーターでドル円上昇?追加利上げ期待を後押しするか★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=HPZTqayoOcU",
+      "publishedAt": "2026-11-28T07:28:00+09:00",
       "source": "ひまわり証券"
     },
     {
@@ -44,42 +81,6 @@
       "title": "NY外為:ユーロ安、フランスやスペインのインフレ鈍化でECBの追加利上げ観測が後退",
       "link": "https://zai.diamond.jp/articles/-/499830",
       "publishedAt": "2026-11-28T02:40:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、上値が重い",
-      "link": "https://zai.diamond.jp/articles/-/499828",
-      "publishedAt": "2026-11-28T02:03:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "セントルイス連銀 週刊レポートでの米第4四半期GDP見通し引き上げ",
-      "link": "https://fx.minkabu.jp/news/385642",
-      "publishedAt": "2026-11-28T01:36:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "NY外為:ドル一段高、長期金利上昇に連れ",
-      "link": "https://zai.diamond.jp/articles/-/499827",
-      "publishedAt": "2026-11-28T01:35:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、強含み フィキシングに向けた買いも観測",
-      "link": "https://zai.diamond.jp/articles/-/499826",
-      "publishedAt": "2026-11-28T00:55:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、弱含み",
-      "link": "https://zai.diamond.jp/articles/-/499822",
-      "publishedAt": "2026-11-28T00:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【NY為替オープニング】リスクオフ後退や原油高で米金利上昇、ドル続伸",
-      "link": "https://zai.diamond.jp/articles/-/499821",
-      "publishedAt": "2026-11-27T23:49:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -283,21 +284,23 @@
     }
   ],
   "fundamental": {
-    "score": -1,
+    "score": 0,
     "label": "材料は拮抗",
-    "upFactors": [],
+    "upFactors": [
+      "米FRB12月利上げ約99%織り込み、実質金利上昇はビットコインと株の重荷に",
+      "円安でビットコインの円キャリーは一息|焦点は2年債入札へ"
+    ],
     "downFactors": [
-      "【ドル円予想2026/11/27】1ドル=160円手前の攻防!円高が進みにくい理由は?★分かり易いFX情報番組"
+      "【ドル円予想2026/11/27】1ドル=160円手前の攻防!円高が進みにくい理由は?★分かり易いFX情報番組",
+      "日経平均6万2000円は届く?年末株価はFRB・日銀の利上げ次第"
     ],
     "neutralFactors": [
       "【ドル円予想2026/11/26】ドル円は方向感に欠ける?感謝祭の薄商いに警戒!★分かり易いFX情報番組",
-      "ニューヨーク外国為替市場概況・27日 ユーロドル、続落",
-      "【来週の注目イベント】OECD経済見通し、各国PMI、米雇用統計、ISM製造業・非製造業景況指数、ADP、JOLTなど"
+      "来週の相場で注目すべき3つのポイント:日銀総裁記者会見、米エヌビディアフアンCEO議会証言、米雇用統計",
+      "国内外の注目経済指標:米景気の底堅さと雇用情勢の見極めへ、欧州インフレとカナダ雇用にも注目"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
-  "warnings": [
-    "ニュース取得失敗: Could not fetch https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js: HTTP Error 404: Not Found"
-  ],
+  "warnings": [],
   "disclaimer": "公開情報の機械整理であり、売買推奨や将来の価格保証ではありません。"
 }
