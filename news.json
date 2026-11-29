@@ -1,27 +1,45 @@
 {
-  "updatedAt": "2026-11-29T11:41:17+09:00",
+  "updatedAt": "2026-11-29T20:02:42+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "ビッグマックで計算すると「1ドル＝78円」なのに、なぜ160円？円高に戻らない納得のワケ | ニュースな本",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tZ1FMOG1CMU5rSl9fRDVzeVNrLUdpQ0VlUzRuZkNlQ3FIeEhJTzFMc1YzWE8tNDRvSGVKUTJFRklHYnBFdjVXSXBXZHc?oc=5",
-      "pubDate": "2026-11-29T11:00:00+09:00",
-      "source": "ダイヤモンド・オンライン"
+      "title": "ドル円、上値が重いのか、下値が堅いのか",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WcE1ycE9wNmViWnJOQXB1d0pFTVdoeFVlZmdMQm5ESVRNN2ZRR2p5QUZ4WlFDc1ZkU0htMWlGS1NKNThtMHpmY0otb2hRcElfdlZNUkpCX1VuT2lOOUJsUg?oc=5",
+      "pubDate": "2026-11-29T18:38:00+09:00",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
     },
     {
       "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-11-29T09:12:42+09:00",
+      "pubDate": "2026-11-29T18:00:08+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-      "pubDate": "2026-11-29T09:00:44+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "【ドル円予想2026/11/27】1ドル=160円手前の攻防!円高が進みにくい理由は?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=CwX-B4Me9VE",
+      "pubDate": "2026-11-29T12:30:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "卵価格が高止まり 年末の需要増でさらなる値上がり懸念 養鶏場コスト増、円安響く",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zNTl4X0lUVmQ5UjFNTDYxdzhPRWg2RVMtbjBPMTZMTEVfTUF1Q1lRT3RBcDA4Tl9ULTdGYXpfbWN1R2xRQkhXcFVaUks3SFpfazVweERXZ0c2emZlWWVlakdDREZlN2dSRWVURVVPZnhJUQ?oc=5",
+      "pubDate": "2026-11-29T12:12:00+09:00",
+      "source": "テレ朝NEWS"
+    },
+    {
+      "title": "「強いドル」のトランプ政権がなぜ円買いに協力？円安を放置できないアメリカの事情（ダイヤモンド・オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQamIxM1NGNGZ6WFZxVUhmZHhyMzVMaXQzbWQ5NmNmUVpSZHpvclRNd1hMalROSW1sQVR3X3dpWEJualpGZGJQLUpuSHFrSVZBQl95dmtPbWNVV0p6M0NyRUhaVkhVQnV6Qm5BdDk0RHlCNkdtNi1tZWlpNkRGVm1NNTN0RkFGV0dX?oc=5",
+      "pubDate": "2026-11-29T11:00:34+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "ビッグマックで計算すると「1ドル＝78円」なのに、なぜ160円？円高に戻らない納得のワケ | ニュースな本",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tZ1FMOG1CMU5rSl9fRDVzeVNrLUdpQ0VlUzRuZkNlQ3FIeEhJTzFMc1YzWE8tNDRvSGVKUTJFRklHYnBFdjVXSXBXZHc?oc=5",
+      "pubDate": "2026-11-29T11:00:00+09:00",
+      "source": "ダイヤモンド・オンライン"
     },
     {
       "title": "【円相場160円の攻防】植田総裁が30日に名古屋で講演、12月利上げをどう判断するか",
@@ -48,28 +66,10 @@
       "source": "ひまわり証券"
     },
     {
-      "title": "【連載：アントワープ留学記】高騰する学費や円安に立ち向かう日本人学生の留学体験記",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CMjBDc1AwelJvbmhaQUloLXdnVU9QN3FvOHk3cEllNEtwMlR2X3QxR1Z6MkdVc09mazF0SmFrTTZJVG5sejIwUUJXWW4zbHlITkJfZHk1c0hrUENZcFJmR0M2S28?oc=5",
-      "pubDate": "2026-11-28T21:00:00+09:00",
-      "source": "Fashionsnap.com"
-    },
-    {
-      "title": "協調為替介入を受け利上げペースは加速するか 高市政権から9月利上げ容認メッセージが出るかに注目 野村證券・宍戸知暁",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5dXlZVjZyWmdQUHpqNGx1TXFnUS04aG00amJvMTJLbE5QMGVGMjUwZzJKSXlDbWw3aXJNLVpBeHN2QjhJbTFXamZXbjFMYjVUOG41Q1pCVF93bWpndHVN?oc=5",
-      "pubDate": "2026-11-28T18:05:54+09:00",
-      "source": "野村證券"
-    },
-    {
       "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
       "pubDate": "2026-11-28T17:45:51+09:00",
       "source": "野村證券"
-    },
-    {
-      "title": "【ドル円予想2026/11/27】1ドル=160円手前の攻防!円高が進みにくい理由は?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=CwX-B4Me9VE",
-      "pubDate": "2026-11-28T17:28:00+09:00",
-      "source": "ひまわり証券"
     },
     {
       "title": "FX個人投資家の円安見通し後退、クロス円は円高予想優位に。為替介入は160円台との見方も【外為短観 第210回】",
