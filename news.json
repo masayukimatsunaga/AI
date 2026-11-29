@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-11-29T20:02:42+09:00",
+  "updatedAt": "2026-11-30T04:19:08+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
+      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
+      "pubDate": "2026-11-30T01:51:11+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
       "title": "ドル円、上値が重いのか、下値が堅いのか",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WcE1ycE9wNmViWnJOQXB1d0pFTVdoeFVlZmdMQm5ESVRNN2ZRR2p5QUZ4WlFDc1ZkU0htMWlGS1NKNThtMHpmY0otb2hRcElfdlZNUkpCX1VuT2lOOUJsUg?oc=5",
       "pubDate": "2026-11-29T18:38:00+09:00",
       "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
-    },
-    {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-11-29T18:00:08+09:00",
-      "source": "Yahoo!ファイナンス"
     },
     {
       "title": "【ドル円予想2026/11/27】1ドル=160円手前の攻防!円高が進みにくい理由は?★分かり易いFX情報番組",
@@ -54,22 +54,10 @@
       "source": "外為どっとコム"
     },
     {
-      "title": "《モヤモヤ経済クリアファイル》「脱リフレ」なぜ宣言 円安是正へイメージ払拭",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11SzQzQTRGNERvY3Bfa1FqTGdUMmM5YUNaWGNhbjlwOVFkRjJvSVZnUHlubGlqbVk3SnF5ZzNMaXM4YkdQdG5XZDFQTU5hVXlDV1d2U3lBWEF1Zw?oc=5",
-      "pubDate": "2026-11-29T05:00:00+09:00",
-      "source": "上毛新聞電子版"
-    },
-    {
       "title": "【ドル円予想2026/11/26】ドル円は方向感に欠ける?感謝祭の薄商いに警戒!★分かり易いFX情報番組",
       "link": "https://www.youtube.com/watch?v=-0FXM5j9oiM",
       "pubDate": "2026-11-28T22:24:00+09:00",
       "source": "ひまわり証券"
-    },
-    {
-      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
-      "pubDate": "2026-11-28T17:45:51+09:00",
-      "source": "野村證券"
     },
     {
       "title": "FX個人投資家の円安見通し後退、クロス円は円高予想優位に。為替介入は160円台との見方も【外為短観 第210回】",
@@ -78,16 +66,28 @@
       "source": "外為どっとコム"
     },
     {
-      "title": "ユーロ週間見通し：弱含みか、為替介入や株式市場の混乱に警戒感(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1FGdlRRdUlKOXY4ZUFROHZRNG5iM05Zd3BTOE5DbGJQcUtQcDJRbTJzTWZiYU9oZm1uTnZTeHhET0xTNEVDZm9TQjdyMzlaUnFfX2Z5TG9qbTg1aG5ISGw1N1dSOU1kUFE4bF9QTjNFNDdHdnZJa2xTb0h4c19JcDJCcnAwUkU?oc=5",
-      "pubDate": "2026-11-28T12:28:33+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
       "title": "ユーロ週間見通し:弱含みか、為替介入や株式市場の混乱に警戒感",
       "link": "https://www.zaikei.co.jp/article/20261128/879562.html",
       "pubDate": "2026-11-28T12:28:00+09:00",
       "source": "財経新聞"
+    },
+    {
+      "title": "ドル円159円台で膠着、世界株5.6％高でも動かぬ理由",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdTkzVGNmZzdoNTVvNmRLSWVfQzFvd1lEckJIdDNXN3RMTExBS2hkZ25iT1JNMGY0Rzc2RjRCaXA1LTV1R3pMNG83djJNX3JmZjFNbXVaYnVIZWtUM2J4eUstd2ltR3BZVGVFaG9lM0tVU3g2?oc=5",
+      "pubDate": "2026-11-28T11:25:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
+      "title": "ドル円見通し｜なぜ159円台から大きく動かない？ S&P500週間5.6％高、日米の利上げ観測【相場の現在地】2026/11/28",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PWnhJcXRZT0dDWUdtaC1Sd3JRZWhsYmk2TWI1dG9rTldBWDMweTZkd1hRemxaanhpM0JMNzZwemF6S3lIRFlNUkVVQWFHVUpXYVVMVU9HajZLY01ReVRibG1VRQ?oc=5",
+      "pubDate": "2026-11-28T11:00:00+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "50兆円規模の円買い？片山さつき財務相の「年金基金は国内投資を」発言でも円安が止まらないワケ | ニュースな本",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qWXFYU0VfTGlhVDcxNXE1NVZqUEJPNm5pekFNMURfcFhaTUgzXy1sTzd1cjhfcWNxb3ZmUmxIS3NCWlNTZ2VxTkdrNWk?oc=5",
+      "pubDate": "2026-11-28T11:00:00+09:00",
+      "source": "ダイヤモンド・オンライン"
     }
   ]
 }
