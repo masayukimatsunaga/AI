@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-11-30T10:38:40+09:00",
+  "updatedAt": "2026-11-30T19:39:29+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "植田日銀総裁 このところ円安方向の動きが進んでいる、動向を注視していきたい",
-      "link": "https://fx.minkabu.jp/news/385699",
-      "pubDate": "2026-11-30T10:32:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "外為：ブラジルレアル、28円68銭前後とレアル高・円安で推移(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTMtdWtsR29lVzlsWC1HMGxMZGdmay1uQXRYUkc5bGpiVTNuN05IdmZ5VXJFajR1YURJRks1cThyUFprMmNJM0pzWEk2bmV4WnJJbGVJRzVnSU1wZ2EzQ1AxNWJxR0hyeUdFQ2xHb2dIX1laYTVyZEY3MEp6cElHN1VJRmtCNk0?oc=5",
-      "pubDate": "2026-11-30T10:31:34+09:00",
+      "title": "欧州為替：ドル・円は伸び悩み、ユーロ・ドルは節目付近(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0lwODhPY1VmdzRPUEJTTmNUamx6alRyWWpycGx4dUlqTnV6OGpQaTRnc2hGVXZlcVZDaXcwWU5EbU96ajQxanEwSGZYSTVnVnQ5N0V4dGNUVXFMXzZoTnFTMVlhMFpDdXJPQ2hJMFozNFpscnk0QzFlY1JLeWJiTi12R24ySms?oc=5",
+      "pubDate": "2026-11-30T19:18:24+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "外為：ブラジルレアル、28円68銭前後とレアル高・円安で推移 投稿日時： 2026/11/30 10:31[株探]",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ON3BNaW9Bc2Z6UF9yYVBoZTd6YmpaVU1CSHNwR1BIYVV6cURkX2xwV1lreXczOXNLYzJYT0NyQWhuSWRQRWRfSg?oc=5",
-      "pubDate": "2026-11-30T10:31:06+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "ドル円予想レンジ158.00～160.00円 注目通貨は豪ドル（11/30週）",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05c1ZmWElwMTU1cHhKN1JqVGZnOXhYbHEzX1BtMG1zeWM5UHVzUC1HcUFYajRCa1VwdVNjS3RoMWpWaU1NWlFSWElkTmVtaWltQTN0Yg?oc=5",
-      "pubDate": "2026-11-30T10:24:17+09:00",
-      "source": "日経CNBC online"
-    },
-    {
-      "title": "30日のドル・円、売り・買い要因＆支持抵抗ライン(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXpSUWNhZ0hXRU5oakNfcnpDdXNzeWR6dE5McWxFdkhOMkNCZGRGdURfXzVzVm1pMkhBdHQtREd3eWM5MjVkZHVic3ZsOVRWOVVDQ0JsUi1lNEpIODZwbDBRUE5vY0w0Z1ZDZExwWlk5bWJ6ZW1kZmNyU0xhN3I3bkxxcTMzVWc?oc=5",
-      "pubDate": "2026-11-30T10:23:56+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ドル円、159.40円台で小動き 日銀総裁発言には反応薄",
-      "link": "https://zai.diamond.jp/articles/-/499859",
-      "pubDate": "2026-11-30T10:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、159.40円台で小動き 日銀総裁発言には反応薄｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3TnAxSlRrT1JVUzRxUFNLNUc5bmU3bmdBY2FnYzBOYzZJb0Q1aXlDT3BzZ1NvZUExdHhEUEF3cWxDU3dIcWxuVHBaSHlkZWFMTFE?oc=5",
-      "pubDate": "2026-11-30T10:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "東京外国為替市場概況・10時 ドル円、伸び悩み(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHVmZHkzamF4SWNpaFJtQXZrLVhLQUkzUTl0NE9EWUI4TE9VWW5MaUZkdWtOVmNNVDEzSDd0X1JSVWVCdnN6S1pRSnhSMGJSd2R6aC1ZbVRlbE1NY0xVMlNKVFFFdmxhZTlIdGlJSWpaWFRzZVRtalNOT1ZVQmFIM3VVU3VIODQ?oc=5",
-      "pubDate": "2026-11-30T10:04:48+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "東京為替:ドル・円は159円51銭付近に下落、植田日銀総裁の発言控え上値重い",
-      "link": "https://www.zaikei.co.jp/article/20261130/879675.html",
-      "pubDate": "2026-11-30T10:03:00+09:00",
+      "title": "欧州為替:ドル・円は伸び悩み、ユーロ・ドルは節目付近",
+      "link": "https://www.zaikei.co.jp/article/20261130/879791.html",
+      "pubDate": "2026-11-30T19:18:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ドル・円：159円66銭まで上昇、日経平均は大幅高｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFTzlHY2JYOEh4ckdyWDJsbVZhWUxwcDlFZW1GV0pGOC1CRks2TWVFS3JzMVljOVVsT0JhcUc3TUJIZmlqQ0F0ZDBtQ3lQR3VPaFE?oc=5",
-      "pubDate": "2026-11-30T10:02:00+09:00",
+      "title": "外為：1ドル159円75銭前後とドル高・円安で推移(株探ニュース)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEFZbm84aFliYjBMaF95QUp6UnVJMVM3TmRCN29maVlTTDNVWVdWNlNRcVNkRXdMRUd5VDVnVmQtdU1sUlFEakpUQVhTNS1Ubm1KMTY3MUQ1d2s4Mm5DaVU0RTRiZUdfYjRhNGJVSUhOOXNOVnJQdGhFcXotNGt6VGdfVUZzSVE?oc=5",
+      "pubDate": "2026-11-30T19:01:40+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "欧州為替:ドル・円は小じっかり、ドルに買戻し",
+      "link": "https://zai.diamond.jp/articles/-/499888",
+      "pubDate": "2026-11-30T19:01:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "外為：1ドル159円51銭前後とドル高・円安で推移(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeGtRd18yUFo0R19rZ0tCRFRJYXRhNWVHWGY0cUFQRkIwT28wS2JZYy1GU3AwUS0zaC1wdG84Vm9hcVItQzRwdmc3V3d5cGRyamY0LTBEMGVqVHFHWFhrd3Zya0FlVS1keVUwT1lUOERUblFHeWdOTHZqOUFDYXlSdVM5TTA4cU0?oc=5",
-      "pubDate": "2026-11-30T10:01:54+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "欧州為替：ドル・円は小じっかり、ドルに買戻し｜FX・為替ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TMUJvbkRCZ0hsZWJVbURnUjRoVlJ3endjUDNjSTZRWE1SYlNESHNlQ19RWnhqSDZ3YWpRLTJROWtXdnZxalZydmF5NjU2NktEZGc?oc=5",
+      "pubDate": "2026-11-30T19:01:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "ドル円仲値、159.52円 三菱UFJ銀行(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGxYQnRMVFZQR19QaVp0Njh0amxDZjNQTHQ3eThCdGJTNElxZDluVFducm55OGtLRmJrTXNONVRYV1Y0cWJWQVo4a3J5Q3ZLb1pia0dFbkV1LVpYOFZLWmVCT3dUNnY0NEEtV1JsNk9CaExrc01GYllqMlpvZ05BNHdkMVh0Umc?oc=5",
-      "pubDate": "2026-11-30T09:59:05+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "円相場 値下がり",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyaFVDbzRJLVNjZmM1V0xTUHA2aFFaWE43RkNBaGQ1d0MxRnFBb01RbFlhZWJtUGlYRWs0bGpBR1lNdmpwQWp1ZXNIeF9BdXFKaC1KQ3dXdkl0YXF6U29R?oc=5",
+      "pubDate": "2026-11-30T18:53:54+09:00",
+      "source": "NHKニュース"
     },
     {
-      "title": "三菱ＵＦＪ銀 ドル円 公表仲値 １５９．５２",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHWXdVODZLQklTbnB5T1dTVzB1dWU4aTBVUXZJOHprOURpdTRoTHZ6dmk4N1VJaXNPSkhnSFZzbEQ0TXpSUWJwbw?oc=5",
-      "pubDate": "2026-11-30T09:56:50+09:00",
-      "source": "みんかぶ FX/為替"
+      "title": "東京為替概況:ドル・円は切り返し、上値は重い",
+      "link": "https://zai.diamond.jp/articles/-/499887",
+      "pubDate": "2026-11-30T17:51:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "東京為替：ドル・円は159円66銭まで上昇、日経平均は大幅高",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GSnhOc1JwLXBEZGFsTHlxZVhoVHJ6SUNEVE9YMmttNHE2emZJLUtRdVZMOHhRV2NrWTZMUjIyLWdZby10eUliZlJxdzA3bnkza3c?oc=5",
-      "pubDate": "2026-11-30T09:32:36+09:00",
+      "title": "日銀為替市況（ドル円・午後５時）",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oYjNSVXNxd25zSVNFeDBabEJ2dnd3Szc3aW9yVlRfYUlMU1hoM2RMUi1JaTNXVDk5SXZJalB4V3Q4VHRPYXpxWg?oc=5",
+      "pubDate": "2026-11-30T17:46:05+09:00",
+      "source": "みんかぶ"
+    },
+    {
+      "title": "日銀為替市況 午後５時時点、１５９円６２～６３銭のドル高・円安",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RU1hPSjFqYW9RR0o2bVp1c2JydVdxYzJWanNibEpIdWRWYW5mM0ZpRGMteDZyNHQzUnVkajJydDRwZkxzaUpsZEhndElWejdGRHc?oc=5",
+      "pubDate": "2026-11-30T17:46:00+09:00",
       "source": "株探"
+    },
+    {
+      "title": "人民元、対ドルで3日続伸 16時30分時点は6.6527元",
+      "link": "https://www.nikkei.com/article/DGXZQOFL307C60Q6A131C2000000/",
+      "pubDate": "2026-11-30T17:45:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替：ドル・円は切り返し、上値は重い 執筆 Fisco",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EZ0kxa1NmbTdBdDlJMUp4NXotNjlQY0tDSVFLVlYxZkczdS1fVURDTVZmS3ZZQTQ5TGYyMkdfOS1SZHlhUnJqM0c1OUJ2SEVXVVI4ZkRHSFMwN2xpZWhrTUNoaGRJN1E?oc=5",
+      "pubDate": "2026-11-30T17:45:00+09:00",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+    },
+    {
+      "title": "外為17時 円相場、続落 159円台後半 株高でリスク選好の売り",
+      "link": "https://www.nikkei.com/article/DGXZQOFL304Z10Q6A131C2000000/",
+      "pubDate": "2026-11-30T17:32:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は切り返し、上値は重い",
+      "link": "https://www.zaikei.co.jp/article/20261130/879784.html",
+      "pubDate": "2026-11-30T17:31:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "欧米為替見通し:ドル・円は伸び悩みか、160円を視野に上値の重さを意識",
+      "link": "https://www.zaikei.co.jp/article/20261130/879783.html",
+      "pubDate": "2026-11-30T17:25:00+09:00",
+      "source": "財経新聞"
     }
   ]
 }
