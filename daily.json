@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T13:00:08+09:00",
+  "updatedAt": "2026-11-30T12:15:17+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,28 +9,39 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "ブラックフライデーで動意薄？ドル円は159円台前半が中心",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜ブラックフライデーで動意薄？ドル円は159円台前半が中心」 外為どっとコム トゥデイ 2026年11月27日号",
-    "url": "https://www.gaitame.com/media/entry/2026/11/27/084012",
-    "publishedAt": "2026-11-27T08:40:12+09:00",
-    "createdAt": "2026-11-27T08:30:00+09:00",
+    "headline": "続伸も上値重い　日銀総裁発言に注目",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜続伸も上値重い　日銀総裁発言に注目」 外為どっとコム トゥデイ 2026年11月30日号",
+    "url": "https://www.gaitame.com/media/entry/2026/11/30/082219",
+    "publishedAt": "2026-11-30T08:22:19+09:00",
+    "createdAt": "2026-11-30T08:15:00+09:00",
     "forecastRange": {
       "low": 158.8,
-      "high": 159.6
+      "high": 160.2
     },
-    "outlook": "159円台前半を中心とした値動き",
+    "outlook": "今月高値の上抜けは難しそう",
     "factors": [
-      "田村日銀審議委員 早期利上げの必要性訴える",
-      "ECB議事要旨「利上げはタイミングだけの問題」",
-      "次期ECB総裁に元スペイン中銀総裁 報道"
+      "東京コアCPI 伸びが加速",
+      "ECB調査インフレ予想 上昇"
     ],
     "events": [
+      {
+        "text": "10:05 ◎ (日) 植田日銀総裁講演",
+        "importance": "high"
+      },
+      {
+        "text": "22:00 〇 (独) 11月消費者物価指数",
+        "importance": "medium"
+      },
+      {
+        "text": "23:30 ◎ (ユーロ圏) ラガルドECB総裁講演",
+        "importance": "high"
+      },
       {
         "text": "※時間は日本時間での表示になります。 ※「注目の経済指標」「注目のイベント」は注目度が高い順に「◎」「○」「無印」で表示しております。 ※発表時刻は予告なく変更される場合があります。また、予定一覧は信憑性の高いと思われる情報を元にまとめておりますが、内容の正確性を保証するものではございませんので、事前にご留意くださいますようお願いいたします。",
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261127/20261127082744.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261130/20261130081433.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
