@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:44:33+09:00",
+  "updatedAt": "2026-12-01T21:19:17+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "ドル円 159.60円付近、SGX日経225先物は60010円でスタート",
-      "link": "https://zai.diamond.jp/articles/-/499942",
-      "publishedAt": "2026-12-01T08:36:00+09:00",
+      "title": "欧州為替、ドル円は159円台で上値重く 株高でユーロに買い戻し - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZ3dMTXZRUjVqaUg0WUF2Mjk1TnN6TWw5NFRUbFZieHBGMjlJMXVzTndhaEEzLUF1R1F0X2V4M2ZEUWRjcmxaZHZHNmpzVm9NcXZkMnZTOXhlaVV0OHc2b2M5WTBqME1nOURPWnducGFiakRG?oc=5",
+      "publishedAt": "2026-12-01T20:35:00+09:00",
+      "source": "Google"
+    },
+    {
+      "title": "欧州外国為替市場概況・20時 ユーロドル、底堅い",
+      "link": "https://zai.diamond.jp/articles/-/499982",
+      "publishedAt": "2026-12-01T20:05:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "シンガポール・日経平均先物=寄り付き6万10円(前日比150円安)",
-      "link": "https://finance.yahoo.co.jp/news/detail/99bce80e47e2e01185e443d7c81f8455b5cf8928",
-      "publishedAt": "2026-12-01T08:31:00+09:00",
-      "source": "ウエルスアドバイザー"
+      "title": "欧州為替:ドル・円は戻りが鈍い、ユーロに買戻し",
+      "link": "https://www.zaikei.co.jp/article/20261201/879988.html",
+      "publishedAt": "2026-12-01T20:02:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "東京為替見通し=ドル円、AI株反発で底堅さもエヌビディア聴取巡る米議会対立に警戒",
-      "link": "https://zai.diamond.jp/articles/-/499938",
-      "publishedAt": "2026-12-01T08:00:00+09:00",
+      "title": "NY為替見通し=ドル円、ISM製造業景気指数などに注目 利上げ観測が下支えも上値重い展開か",
+      "link": "https://zai.diamond.jp/articles/-/499981",
+      "publishedAt": "2026-12-01T19:43:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "1日の東京外国為替市場見通し=ドル・円、159円台半ばを軸にもみ合いか",
-      "link": "https://finance.yahoo.co.jp/news/detail/053931efa67b2b85a4805a8e497fe95b549c55fc",
-      "publishedAt": "2026-12-01T07:50:00+09:00",
-      "source": "ウエルスアドバイザー"
+      "title": "欧州為替:ドル・円は底堅い、戻りは限定的",
+      "link": "https://www.zaikei.co.jp/article/20261201/879982.html",
+      "publishedAt": "2026-12-01T19:01:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "円建てCME先物は30日の225先物比240円安の59990円で推移",
-      "link": "https://zai.diamond.jp/articles/-/499936",
-      "publishedAt": "2026-12-01T07:39:00+09:00",
+      "title": "欧州為替:ドル・円は伸び悩み、節目の水準を意識",
+      "link": "https://www.zaikei.co.jp/article/20261201/879981.html",
+      "publishedAt": "2026-12-01T18:22:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替概況:ドル・円は伸び悩み、160円接近も失速",
+      "link": "https://zai.diamond.jp/articles/-/499975",
+      "publishedAt": "2026-12-01T17:33:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・30日 ユーロドル、3日続落",
-      "link": "https://zai.diamond.jp/articles/-/499934",
-      "publishedAt": "2026-12-01T07:03:00+09:00",
-      "source": "ザイFX！"
+      "title": "外為17時 円相場、3日続落 159円台後半 根強い米利上げ観測で",
+      "link": "https://www.nikkei.com/article/DGXZQOFL017B10R01C26A2000000/",
+      "publishedAt": "2026-12-01T17:23:00+09:00",
+      "source": "日経新聞"
     },
     {
-      "title": "米11月ダラス連銀製造業活動指数は予想以上に低下、新規受注はマイナスも雇用底堅く賃金上昇圧力強まる",
-      "link": "https://zai.diamond.jp/articles/-/499932",
-      "publishedAt": "2026-12-01T06:57:00+09:00",
-      "source": "ザイFX！"
+      "title": "円相場、159円75~76銭 1日午後5時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026120100807&g=eco",
+      "publishedAt": "2026-12-01T17:08:00+09:00",
+      "source": "時事ドットコム"
     },
     {
-      "title": "大証ナイト終値60010円、通常取引終値比220円安",
-      "link": "https://zai.diamond.jp/articles/-/499930",
-      "publishedAt": "2026-12-01T06:10:00+09:00",
-      "source": "ザイFX！"
+      "title": "東京為替:ドル・円は伸び悩み、160円接近も失速",
+      "link": "https://www.zaikei.co.jp/article/20261201/879971.html",
+      "publishedAt": "2026-12-01T17:06:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "NY外為市場=ドル上昇、AI関連株回復で買い優勢 雇用統計に注目",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3VfcUxfejNSUUZXcmhOTldOSWpubHZmVFJSMkMtS2luLXp6eEFNWVdrSzlnV3REXzJIemNpY0JQYzhXN1VQS1ZJc18yRFBzTzNzTV9JRU11OE1MalRGLVJpdGxoT1VUTF9mU1pMLW4xUmctTlowVTdIVjRTclhEaTZZdldxdw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-01T05:31:00+09:00",
-      "source": "reuters"
+      "title": "【ドル円予想2026/11/30】米景況感とラガルド総裁の発言に注目!ドル円を動かすには材料不足?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=lhOj9Vgr6o0",
+      "publishedAt": "2026-12-01T16:49:00+09:00",
+      "source": "ひまわり証券"
     },
     {
-      "title": "NY外為:ドル売り優勢、米10年債利回りは上昇幅を縮小",
-      "link": "https://zai.diamond.jp/articles/-/499927",
-      "publishedAt": "2026-12-01T04:35:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円159.56円まで下落、米10年債利回りも低下",
-      "link": "https://zai.diamond.jp/articles/-/499925",
-      "publishedAt": "2026-12-01T04:14:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･4時 ドル円 伸び悩み",
-      "link": "https://zai.diamond.jp/articles/-/499924",
-      "publishedAt": "2026-12-01T04:06:00+09:00",
-      "source": "ザイFX！"
+      "title": "ドル円今週の予想(11月30日)サンワード証券の陳氏",
+      "link": "https://www.zaikei.co.jp/article/20261201/879969.html",
+      "publishedAt": "2026-12-01T16:49:00+09:00",
+      "source": "財経新聞"
     }
   ],
   "recentIndicators": [
@@ -323,12 +323,10 @@
     }
   ],
   "fundamental": {
-    "score": 4,
+    "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "シンガポール・日経平均先物=寄り付き6万10円(前日比150円安)",
-      "円建てCME先物は30日の225先物比240円安の59990円で推移",
-      "大証ナイト終値60010円、通常取引終値比220円安",
+      "外為17時 円相場、3日続落 159円台後半 根強い米利上げ観測で",
       "日本 10月 鉱工業生産[前年比]：結果 -1.1%／予想 2.8%",
       "米国 11月 シカゴ購買部協会景気指数（PMI）：結果 57.4／予想 55.1"
     ],
@@ -336,9 +334,9 @@
       "日本 10月 完全雇用統計（失業率）：結果 2.4%／予想 2.5%"
     ],
     "neutralFactors": [
-      "ドル円 159.60円付近、SGX日経225先物は60010円でスタート",
-      "東京為替見通し=ドル円、AI株反発で底堅さもエヌビディア聴取巡る米議会対立に警戒",
-      "1日の東京外国為替市場見通し=ドル・円、159円台半ばを軸にもみ合いか"
+      "欧州為替、ドル円は159円台で上値重く 株高でユーロに買い戻し - BigGo ファイナンス",
+      "欧州外国為替市場概況・20時 ユーロドル、底堅い",
+      "欧州為替:ドル・円は戻りが鈍い、ユーロに買戻し"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
