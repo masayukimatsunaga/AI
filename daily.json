@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:33:16+09:00",
+  "updatedAt": "2026-12-03T02:20:44+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,67 +9,51 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "「月初の円安アノマリー」で160円突破なるか",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜「月初の円安アノマリー」で160円突破なるか」 外為どっとコム トゥデイ 2026年12月1日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/01/083404",
-    "publishedAt": "2026-12-01T08:34:04+09:00",
-    "createdAt": "2026-12-01T08:30:00+09:00",
+    "headline": "強い米経済指標で160円突破 ADP次第でドル高加速？",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜強い米経済指標で160円突破 ADP次第でドル高加速？」 外為どっとコム トゥデイ 2026年12月2日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/02/083836",
+    "publishedAt": "2026-12-02T08:38:36+09:00",
+    "createdAt": "2026-12-02T08:30:00+09:00",
     "forecastRange": {
-      "low": 158.9,
-      "high": 160.3
+      "low": 160.2,
+      "high": 161.8
     },
-    "outlook": "160円台へ続伸する可能性",
+    "outlook": "東京時間は上値が抑えられる",
     "factors": [
-      "豪家計支出 予想を下回る",
-      "日銀総裁「次回会合を含め適切に判断」",
-      "日銀総裁 具体的な言及避ける"
+      "豪経常赤字 過去最大規模に拡大",
+      "日銀観測報道",
+      "ユーロ圏HICP 5か月ぶりに伸びが鈍化"
     ],
     "events": [
       {
-        "text": "17:15 ◎ (豪) ブロックRBA総裁講演",
+        "text": "17:40 ◎ (ユーロ圏) ラガルドECB総裁講演",
         "importance": "high"
       },
       {
-        "text": "19:00 〇 (ユーロ圏) 11月消費者物価指数",
-        "importance": "medium"
-      },
-      {
-        "text": "24:00 ◎ (米) 11月ISM製造業景況指数",
+        "text": "22:15 ◎ (米) 11月ADP全国雇用者数",
         "importance": "high"
-      },
-      {
-        "text": "24:00 〇 (米) 10月JOLTS求人件数",
-        "importance": "medium"
-      },
-      {
-        "text": "09:30 〇 (豪) 7-9月期GDP",
-        "importance": "medium"
       },
       {
         "text": "※時間は日本時間での表示になります。 ※「注目の経済指標」「注目のイベント」は注目度が高い順に「◎」「○」「無印」で表示しております。 ※発表時刻は予告なく変更される場合があります。また、予定一覧は信憑性の高いと思われる情報を元にまとめておりますが、内容の正確性を保証するものではございませんので、事前にご留意くださいますようお願いいたします。",
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261201/20261201082745.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261202/20261202083252.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "ドル売りオーダーは160.00円に集まり始める、ドル円の押し目買い意欲も強い",
-    "sourceTitle": "ドル売りオーダーは160.00円に集まり始める、ドル円の押し目買い意欲も強い　今日の外為注文情報　2026/12/1 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/01/172010",
-    "publishedAt": "2026-12-01T17:20:10+09:00",
-    "createdAt": "2026-12-01T17:10:00+09:00",
-    "summary": "現行水準の上側では159.950円、160.000円、160.050円、160.100円、160.200円、160.250円に売りオーダーが並んでいる。一方、下方向では159.250円、159.400円、159.500円、159.550円、159.600円に買いオーダーが観測される。",
+    "headline": "ドル円161.00円手前まで上昇、押し目買いが160.40円に並ぶ",
+    "sourceTitle": "ドル円161.00円手前まで上昇、押し目買いが160.40円に並ぶ　今日の外為注文情報　2026/12/2 17:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/02/171426",
+    "publishedAt": "2026-12-02T17:14:26+09:00",
+    "createdAt": "2026-12-02T17:10:00+09:00",
+    "summary": "現行水準の上側では160.850円（恐らくすでに約定済）、161.000円に売りオーダーが観測される。一方、下方向では160.400円にまとまった買いオーダーが観測される。",
     "sellLevels": [
-      159.95,
-      160.0,
-      160.05,
-      160.1,
-      160.2,
-      160.25
+      160.85,
+      161.0
     ],
     "buyLevels": [],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261201/20261201170747.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261202/20261202171019.png",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
