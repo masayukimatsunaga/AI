@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:25:54+09:00",
+  "updatedAt": "2026-12-04T09:56:57+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,44 +9,44 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "一時161円台　米財務長官のメッセージに注目",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜一時161円台　米財務長官のメッセージに注目」 外為どっとコム トゥデイ 2026年12月3日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/03/084954",
-    "publishedAt": "2026-12-03T08:49:54+09:00",
-    "createdAt": "2026-12-03T08:30:00+09:00",
+    "headline": "日米財務相会談はノーサプライズ 雇用統計次第で高値更新狙う",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜日米財務相会談はノーサプライズ 雇用統計次第で高値更新狙う」 外為どっとコム トゥデイ 2026年12月4日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/04/084402",
+    "publishedAt": "2026-12-04T08:44:02+09:00",
+    "createdAt": "2026-12-04T08:30:00+09:00",
     "forecastRange": {
-      "low": 160.0,
-      "high": 161.9
+      "low": 160.1,
+      "high": 161.7
     },
-    "outlook": "再び円安が進んでもおかしくない",
+    "outlook": "一気に162円台を窺う展開にはならない",
     "factors": [
-      "豪GDP予想を下回る",
-      "片山財務相 円安けん制",
-      "ADP全国雇用者数 予想を下回る"
+      "豪貿易収支 予想を僅かに上回る",
+      "米新規失業保険申請件数 57年振り低水準",
+      "日米財務相オンライン会談開催"
     ],
     "events": [
       {
-        "text": "18:00 ◎ (ユーロ圏) ラガルドECB総裁講演",
+        "text": "22:30 ◎ (米) 11月非農業部門雇用者数",
         "importance": "high"
       },
       {
-        "text": "22:30 〇 (米) 新規失業保険申請件数",
+        "text": "22:30 ◎ (米) 11月失業率",
+        "importance": "high"
+      },
+      {
+        "text": "22:30 ◎ (米) 11月平均時給",
+        "importance": "high"
+      },
+      {
+        "text": "24:00 〇 (米) 12月ミシガン大消費者態度指数・速報値",
         "importance": "medium"
-      },
-      {
-        "text": "23:00 ◎ 日米財務相会談",
-        "importance": "high"
-      },
-      {
-        "text": "24:00 ◎ (米) 11月ISM非製造業景況指数",
-        "importance": "high"
       },
       {
         "text": "※時間は日本時間での表示になります。 ※「注目の経済指標」「注目のイベント」は注目度が高い順に「◎」「○」「無印」で表示しております。 ※発表時刻は予告なく変更される場合があります。また、予定一覧は信憑性の高いと思われる情報を元にまとめておりますが、内容の正確性を保証するものではございませんので、事前にご留意くださいますようお願いいたします。",
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261203/20261203084023.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261204/20261204083500.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
