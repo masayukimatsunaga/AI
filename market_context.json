@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:38:26+09:00",
+  "updatedAt": "2026-12-05T02:27:54+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,118 +12,79 @@
   },
   "news": [
     {
-      "title": "東京為替:ドル・円は底堅い、夕方に161円付近に戻す",
-      "link": "https://www.zaikei.co.jp/article/20261204/880659.html",
-      "publishedAt": "2026-12-04T17:28:00+09:00",
+      "title": "ニューヨーク外国為替市場概況･2時 ドル円 小動き",
+      "link": "https://zai.diamond.jp/articles/-/500265",
+      "publishedAt": "2026-12-05T02:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、下落",
+      "link": "https://zai.diamond.jp/articles/-/500263",
+      "publishedAt": "2026-12-05T00:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "米雇用統計、11月は6000人減と予想外のマイナス―市場予想は8万6000人増",
+      "link": "https://www.zaikei.co.jp/article/20261204/880692.html",
+      "publishedAt": "2026-12-04T23:49:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "欧米為替見通し:ドル・円は伸び悩みか、米雇用統計受けドル買いも上値は重い",
-      "link": "https://www.zaikei.co.jp/article/20261204/880658.html",
-      "publishedAt": "2026-12-04T17:25:00+09:00",
-      "source": "財経新聞"
+      "title": "【NY為替オープニング】米雇用統計悪化、来年の追加利上げ観測後退でドル反落",
+      "link": "https://zai.diamond.jp/articles/-/500259",
+      "publishedAt": "2026-12-04T23:22:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "円相場、160円93~93銭 4日午後5時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026120404295&g=eco",
-      "publishedAt": "2026-12-04T17:07:00+09:00",
-      "source": "時事ドットコム"
+      "title": "米11月雇用6000人減 予想下回る",
+      "link": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
+      "publishedAt": "2026-12-04T23:08:00+09:00",
+      "source": "Yahoo!"
     },
     {
-      "title": "米FOMCが0.25ポイントの追加利上げを決断へ 2027年も漂う利上げ気配 (上野泰也の先読みマーケット)",
-      "link": "https://business.nikkei.com/atcl/seminar/19/00122/00309/",
-      "publishedAt": "2026-12-04T17:00:00+09:00",
-      "source": "日経ビジネス電子版"
+      "title": "【市場反応】米11月雇用統計、雇用者数は予想外の減少、来年の利上げ観測後退でドル売りに拍車",
+      "link": "https://zai.diamond.jp/articles/-/500258",
+      "publishedAt": "2026-12-04T23:03:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "【ドル円予想2026/12/4】注目の米雇用統計!1ドル=161円の壁は厚い?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=0ChLuAkrErI",
-      "publishedAt": "2026-12-04T16:53:00+09:00",
-      "source": "ひまわり証券"
+      "title": "米11月雇用統計、雇用者数6,000人減で予想下回る|失業率は4.0%に低下、BTCは小幅高",
+      "link": "https://crypto-times.jp/news-us-november-jobs-report-payrolls-decline-bitcoin/",
+      "publishedAt": "2026-12-04T23:00:00+09:00",
+      "source": "CRYPTO TIMES"
     },
     {
-      "title": "今晩のNY株の読み筋=米雇用統計に注目、オープンAI巡る報道でハイテク株は軟調か",
-      "link": "https://finance.yahoo.co.jp/news/detail/4222ea9df08d3f2a6249f82c7dad5e3846f85e05",
-      "publishedAt": "2026-12-04T16:30:00+09:00",
-      "source": "ウエルスアドバイザー"
+      "title": "NY外為:ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復",
+      "link": "https://zai.diamond.jp/articles/-/500257",
+      "publishedAt": "2026-12-04T22:49:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り",
-      "link": "https://www.nikkei.com/article/DGXZQOUB03CK8TT01C26A2000000/",
-      "publishedAt": "2026-12-04T16:29:00+09:00",
-      "source": "日経新聞"
+      "title": "11月米雇用統計 詳細 労働参加率は61.8%",
+      "link": "https://fx.minkabu.jp/news/386301",
+      "publishedAt": "2026-12-04T22:43:00+09:00",
+      "source": "みんかぶ"
     },
     {
-      "title": "(まとめ)日経平均は1,665円安の59,944円で7日ぶりに反落 今晩は米雇用統計",
-      "link": "https://media.monex.co.jp/articles/-/30645",
-      "publishedAt": "2026-12-04T16:27:00+09:00",
-      "source": "monex"
+      "title": "米経済指標【雇用統計】",
+      "link": "https://fx.minkabu.jp/news/386300",
+      "publishedAt": "2026-12-04T22:40:00+09:00",
+      "source": "みんかぶ"
     },
     {
-      "title": "4日の米国債券市場見通し=11月雇用統計に注目",
-      "link": "https://finance.yahoo.co.jp/news/detail/2fec166f3bd38984ea36c57b952226cacf0a105c",
-      "publishedAt": "2026-12-04T16:25:00+09:00",
-      "source": "ウエルスアドバイザー"
+      "title": "米雇用統計受けてドル売り、ドル円は160.45円まで急落",
+      "link": "https://zai.diamond.jp/articles/-/500256",
+      "publishedAt": "2026-12-04T22:35:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "欧州外為早朝 ユーロ、対ドルで下落 1.08ドルちょうど近辺",
-      "link": "https://www.nikkei.com/article/DGXZQOFL047B40U6A201C2000000/",
-      "publishedAt": "2026-12-04T16:20:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は反落、株安にらみ円買い",
-      "link": "https://www.zaikei.co.jp/article/20261204/880651.html",
-      "publishedAt": "2026-12-04T16:03:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は安値もみ合い、ドル売り後退",
-      "link": "https://www.zaikei.co.jp/article/20261204/880644.html",
-      "publishedAt": "2026-12-04T15:36:00+09:00",
-      "source": "財経新聞"
+      "title": "【速報】ドル・円160.40円まで急落、米11月雇用者数は予想外の減少、平均時給も伸び鈍化",
+      "link": "https://zai.diamond.jp/articles/-/500255",
+      "publishedAt": "2026-12-04T22:34:00+09:00",
+      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-03T22:30:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/22 - 11/28 新規失業保険申請件数",
-      "result": "18.1万件",
-      "forecast": "19.1万件",
-      "previous": "18.9万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-03T22:30:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/15 - 11/21 失業保険継続受給者数",
-      "result": "173.0万件",
-      "forecast": "170.7万件",
-      "previous": "169.7万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-03T23:45:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "23:45",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11月 サービス業PMI（購買担当者景気指数）",
-      "result": "53.8",
-      "forecast": "54.7",
-      "previous": "54.7",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-03T23:45:00+09:00",
       "dateLabel": "12/3",
@@ -188,9 +149,7 @@
       "forecast": "0.5%",
       "previous": "0.5%",
       "url": "https://nikkei225jp.com/schedule/"
-    }
-  ],
-  "upcomingIndicators": [
+    },
     {
       "scheduledAt": "2026-12-04T22:30:00+09:00",
       "dateLabel": "12/4",
@@ -199,7 +158,7 @@
       "country": "米国",
       "importance": 5,
       "title": "11月 雇用統計（非農業部門雇用者数）[前月比]",
-      "result": "",
+      "result": "-0.6万人",
       "forecast": "9.0万人",
       "previous": "16.5万人",
       "url": "https://nikkei225jp.com/schedule/"
@@ -212,7 +171,7 @@
       "country": "米国",
       "importance": 3,
       "title": "11月 雇用統計（平均時給）[前月比]",
-      "result": "",
+      "result": "0.2%",
       "forecast": "0.3%",
       "previous": "0.4%",
       "url": "https://nikkei225jp.com/schedule/"
@@ -225,7 +184,7 @@
       "country": "米国",
       "importance": 3,
       "title": "11月 雇用統計（平均時給）[前年比]",
-      "result": "",
+      "result": "3.0%",
       "forecast": "3.0%",
       "previous": "3.1%",
       "url": "https://nikkei225jp.com/schedule/"
@@ -238,7 +197,7 @@
       "country": "米国",
       "importance": 5,
       "title": "11月 雇用統計（失業率）",
-      "result": "",
+      "result": "4.0%",
       "forecast": "4.1%",
       "previous": "4.1%",
       "url": "https://nikkei225jp.com/schedule/"
@@ -251,11 +210,13 @@
       "country": "米国",
       "importance": 4,
       "title": "12月 ミシガン大学消費者信頼感指数",
-      "result": "",
+      "result": "55.7",
       "forecast": "52.8",
       "previous": "51.5",
       "url": "https://nikkei225jp.com/schedule/"
-    },
+    }
+  ],
+  "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-08T22:30:00+09:00",
       "dateLabel": "12/8",
@@ -362,24 +323,23 @@
     }
   ],
   "fundamental": {
-    "score": 2,
-    "label": "ドル高・円安材料が優勢",
+    "score": 1,
+    "label": "材料は拮抗",
     "upFactors": [
-      "米FOMCが0.25ポイントの追加利上げを決断へ 2027年も漂う利上げ気配 (上野泰也の先読みマーケット)",
-      "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り",
-      "(まとめ)日経平均は1,665円安の59,944円で7日ぶりに反落 今晩は米雇用統計",
-      "米国 11/22 - 11/28 新規失業保険申請件数：結果 18.1万件／予想 19.1万件",
-      "米国 11月 ISM非製造業景気指数：結果 55.8／予想 54.6"
+      "【NY為替オープニング】米雇用統計悪化、来年の追加利上げ観測後退でドル反落",
+      "【市場反応】米11月雇用統計、雇用者数は予想外の減少、来年の利上げ観測後退でドル売りに拍車",
+      "米国 11月 ISM非製造業景気指数：結果 55.8／予想 54.6",
+      "米国 11月 雇用統計（失業率）：結果 4.0%／予想 4.1%"
     ],
     "downFactors": [
-      "米国 11/15 - 11/21 失業保険継続受給者数：結果 173.0万件／予想 170.7万件",
-      "米国 11月 サービス業PMI（購買担当者景気指数）：結果 53.8／予想 54.7",
-      "米国 11月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）：結果 53.7／予想 54.6"
+      "米国 11月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）：結果 53.7／予想 54.6",
+      "米国 11月 雇用統計（非農業部門雇用者数）[前月比]：結果 -0.6万人／予想 9.0万人",
+      "米国 11月 雇用統計（平均時給）[前月比]：結果 0.2%／予想 0.3%"
     ],
     "neutralFactors": [
-      "東京為替:ドル・円は底堅い、夕方に161円付近に戻す",
-      "欧米為替見通し:ドル・円は伸び悩みか、米雇用統計受けドル買いも上値は重い",
-      "円相場、160円93~93銭 4日午後5時現在"
+      "ニューヨーク外国為替市場概況･2時 ドル円 小動き",
+      "ニューヨーク外国為替市場概況・24時 ドル円、下落",
+      "米雇用統計、11月は6000人減と予想外のマイナス―市場予想は8万6000人増"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
