@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:27:54+09:00",
+  "updatedAt": "2026-12-05T09:13:36+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,54 @@
     ]
   },
   "news": [
+    {
+      "title": "【小倉正男の経済コラム】円安が止まらない 背景に日米金利差 円売り・国債売りの一方で日本株は上昇",
+      "link": "https://kabu-ir.com/article/522208201.html",
+      "publishedAt": "2026-12-05T07:48:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "米11月雇用統計は予想外の減少、賃金や期待インフレ率も鈍化、来年のFRB追加利上げ観測後退",
+      "link": "https://zai.diamond.jp/articles/-/500274",
+      "publishedAt": "2026-12-05T07:32:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY為替:米11月非農業部門雇用者数が予想外の減少",
+      "link": "https://www.zaikei.co.jp/article/20261205/880711.html",
+      "publishedAt": "2026-12-05T07:27:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "日米財務相会談、市場に響かず 根強い円安圧力、背景に金利差拡大",
+      "link": "https://www.jiji.com/jc/article?k=2026120404470&g=eco",
+      "publishedAt": "2026-12-05T07:07:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
+      "link": "https://zai.diamond.jp/articles/-/500273",
+      "publishedAt": "2026-12-05T07:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "大証ナイト終値60150円、通常取引終値比100円安",
+      "link": "https://zai.diamond.jp/articles/-/500272",
+      "publishedAt": "2026-12-05T06:24:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為市場=ドル下落、来年の米利上げ観測後退 雇用統計下振れ",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0N3UHdzLWVlRHdOOGY3SVprM3ZheDFRX08zNkpoUU9NRzM5dHpBVjhQRXNPLXVhem1EQ052Y0VtWGY4YndIam15ZXNCQjVtaGVFRWNIT1o1RzBrQ3o2NDVlcEpIdDliRzloenBPN1V4T0lUdldiUUFCLU1DbTZMUW43cVdOZw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-05T05:47:00+09:00",
+      "source": "reuters"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･4時 ドル円 もみ合い",
+      "link": "https://zai.diamond.jp/articles/-/500268",
+      "publishedAt": "2026-12-05T04:06:00+09:00",
+      "source": "ザイFX！"
+    },
     {
       "title": "ニューヨーク外国為替市場概況･2時 ドル円 小動き",
       "link": "https://zai.diamond.jp/articles/-/500265",
@@ -24,132 +72,19 @@
       "source": "ザイFX！"
     },
     {
-      "title": "米雇用統計、11月は6000人減と予想外のマイナス―市場予想は8万6000人増",
-      "link": "https://www.zaikei.co.jp/article/20261204/880692.html",
-      "publishedAt": "2026-12-04T23:49:00+09:00",
-      "source": "財経新聞"
-    },
-    {
       "title": "【NY為替オープニング】米雇用統計悪化、来年の追加利上げ観測後退でドル反落",
       "link": "https://zai.diamond.jp/articles/-/500259",
       "publishedAt": "2026-12-04T23:22:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "米11月雇用6000人減 予想下回る",
-      "link": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
-      "publishedAt": "2026-12-04T23:08:00+09:00",
-      "source": "Yahoo!"
-    },
-    {
       "title": "【市場反応】米11月雇用統計、雇用者数は予想外の減少、来年の利上げ観測後退でドル売りに拍車",
       "link": "https://zai.diamond.jp/articles/-/500258",
       "publishedAt": "2026-12-04T23:03:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "米11月雇用統計、雇用者数6,000人減で予想下回る|失業率は4.0%に低下、BTCは小幅高",
-      "link": "https://crypto-times.jp/news-us-november-jobs-report-payrolls-decline-bitcoin/",
-      "publishedAt": "2026-12-04T23:00:00+09:00",
-      "source": "CRYPTO TIMES"
-    },
-    {
-      "title": "NY外為:ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復",
-      "link": "https://zai.diamond.jp/articles/-/500257",
-      "publishedAt": "2026-12-04T22:49:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "11月米雇用統計 詳細 労働参加率は61.8%",
-      "link": "https://fx.minkabu.jp/news/386301",
-      "publishedAt": "2026-12-04T22:43:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "米経済指標【雇用統計】",
-      "link": "https://fx.minkabu.jp/news/386300",
-      "publishedAt": "2026-12-04T22:40:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "米雇用統計受けてドル売り、ドル円は160.45円まで急落",
-      "link": "https://zai.diamond.jp/articles/-/500256",
-      "publishedAt": "2026-12-04T22:35:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円160.40円まで急落、米11月雇用者数は予想外の減少、平均時給も伸び鈍化",
-      "link": "https://zai.diamond.jp/articles/-/500255",
-      "publishedAt": "2026-12-04T22:34:00+09:00",
-      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-03T23:45:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "23:45",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）",
-      "result": "53.7",
-      "forecast": "54.6",
-      "previous": "54.6",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-04T00:00:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 5,
-      "title": "11月 ISM非製造業景気指数",
-      "result": "55.8",
-      "forecast": "54.6",
-      "previous": "54.5",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-04T00:00:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "10月 製造業新規受注[前月比]",
-      "result": "1.0%",
-      "forecast": "0.4%",
-      "previous": "1.8%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-04T00:00:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "10月 耐久財受注[前月比]",
-      "result": "0.2%",
-      "forecast": "0.2%",
-      "previous": "0.2%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-04T00:00:00+09:00",
-      "dateLabel": "12/3",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "10月 耐久財受注（輸送除くコア）[前月比]",
-      "result": "0.5%",
-      "forecast": "0.5%",
-      "previous": "0.5%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-04T22:30:00+09:00",
       "dateLabel": "12/4",
@@ -218,6 +153,58 @@
   ],
   "upcomingIndicators": [
     {
+      "scheduledAt": "2026-12-08T08:50:00+09:00",
+      "dateLabel": "12/8",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第3四半期 実質GDP[前期比年率]",
+      "result": "",
+      "forecast": "-0.1%",
+      "previous": "-0.1%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-08T08:50:00+09:00",
+      "dateLabel": "12/8",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "10月 国際収支―経常収支",
+      "result": "",
+      "forecast": "27800.0億円",
+      "previous": "23723.0億円",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-08T08:50:00+09:00",
+      "dateLabel": "12/8",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第3四半期 実質GDP[前期比]",
+      "result": "",
+      "forecast": "0.0%",
+      "previous": "0.0%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-08T08:50:00+09:00",
+      "dateLabel": "12/8",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "10月 国際収支―貿易収支",
+      "result": "",
+      "forecast": "-2110.0億円",
+      "previous": "-1875.0億円",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-08T22:30:00+09:00",
       "dateLabel": "12/8",
       "timeLabel": "22:30",
@@ -228,6 +215,19 @@
       "result": "",
       "forecast": "-1200.0億ドル",
       "previous": "-1050.0億ドル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-08T22:30:00+09:00",
+      "dateLabel": "12/8",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "第3四半期 非農業部門労働生産性指数[前期比]",
+      "result": "",
+      "forecast": "3.6%",
+      "previous": "3.6%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -323,23 +323,23 @@
     }
   ],
   "fundamental": {
-    "score": 1,
-    "label": "材料は拮抗",
+    "score": 4,
+    "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "【NY為替オープニング】米雇用統計悪化、来年の追加利上げ観測後退でドル反落",
-      "【市場反応】米11月雇用統計、雇用者数は予想外の減少、来年の利上げ観測後退でドル売りに拍車",
-      "米国 11月 ISM非製造業景気指数：結果 55.8／予想 54.6",
-      "米国 11月 雇用統計（失業率）：結果 4.0%／予想 4.1%"
+      "【小倉正男の経済コラム】円安が止まらない 背景に日米金利差 円売り・国債売りの一方で日本株は上昇",
+      "米11月雇用統計は予想外の減少、賃金や期待インフレ率も鈍化、来年のFRB追加利上げ観測後退",
+      "日米財務相会談、市場に響かず 根強い円安圧力、背景に金利差拡大",
+      "大証ナイト終値60150円、通常取引終値比100円安",
+      "NY外為市場=ドル下落、来年の米利上げ観測後退 雇用統計下振れ"
     ],
     "downFactors": [
-      "米国 11月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）：結果 53.7／予想 54.6",
       "米国 11月 雇用統計（非農業部門雇用者数）[前月比]：結果 -0.6万人／予想 9.0万人",
       "米国 11月 雇用統計（平均時給）[前月比]：結果 0.2%／予想 0.3%"
     ],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況･2時 ドル円 小動き",
-      "ニューヨーク外国為替市場概況・24時 ドル円、下落",
-      "米雇用統計、11月は6000人減と予想外のマイナス―市場予想は8万6000人増"
+      "NY為替:米11月非農業部門雇用者数が予想外の減少",
+      "ニューヨーク外国為替市場概況・4日 ドル円、反落",
+      "ニューヨーク外国為替市場概況･4時 ドル円 もみ合い"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
