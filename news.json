@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-05T16:58:21+09:00",
+  "updatedAt": "2026-12-06T02:15:16+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "円が161割れ！日銀の「明示」利上げは効果薄、野村は「米側が165まで単独介入を黙認」と指摘",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsUG84eFk1aDJEWTFhV3podW5oY2NqNnlSZ1ljYkRFeTVfZXdhUzdEUmRXdWs1TFRVQ1hTQm92UjZHOTQzRVh3cDhsZFNGTTVyUFhaSnd1OVVFZ2dtOHVuWVlnTlBWZE9uUktpTXF4Y0QxSXJ5?oc=5",
+      "pubDate": "2026-12-05T18:55:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
     {
       "title": "米ドル/円は一気に161円台へ！ 構造的な円安の流れが再び始まったか。米雇用統計が強ければ一段高も、為替介入リスクを考えると162円台以上での買いは危険！(ザイＦＸ！)",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTlZUHlnWDN4dnF2bFFsLUpRa1NZdGl3cXFZVk93ZE03eWRwM010bEFGbDZDY2RTQ3pXVk1XMW1CX3lKdVE2bmxMVDF0a2hwN0ZaTG84LXAwQ3MwSVAxaHRzLXBjQ2xDS0JCenpVQzk2RFNxb21BeF92X2o3ZnRSWmx0LWlQSEE?oc=5",
@@ -18,24 +24,6 @@
       "source": "東洋経済オンライン"
     },
     {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-05T15:37:00+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "米ドル/円は巨額の円買い越しでも161円台へ！ 円安が止まらない2つの理由とは？ 為替介入はむしろ押し目買いの好機に!?",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTJOUEowYnh5VTRockxrV09HbzdmdXhpMTROT1kwbFRJR1BQVmJQLTRZa1ZTV3JnUXEzeVZJZGgxalZ5WWJMLW1QNlRLWHY1RUtZcllmelFHWnQzTmVuRlRGYVRXZC1mNnA0OXJ1MTdMTF9vX0xCM0ExQVhfUTdzQVo5WUo1OTg?oc=5",
-      "pubDate": "2026-12-05T14:06:23+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "【ドル円・週間まとめ】一時161円台半ば、7月末以来の高値 来週はFOMCと米CPI、介入への警戒も（12/7〜11）",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WNGgwcjdxNHhrVEJ4b2Z1cDU4T3BHbnRDQl9LTXo2bkJ1T0NWcEIwTU56cWR2dXp3bVdhUTlDc0Z0WFZVYkJoNnFTdjZueGhSTW50bkh3eHY3bjhCQjNBMnQ3Nk5nV0MwblA4Z18xeUpzQmNFYXdWbEVn?oc=5",
-      "pubDate": "2026-12-05T13:19:17+09:00",
-      "source": "OANDA証券"
-    },
-    {
       "title": "ドル円見通し｜米雇用6,000人減でも160円台 円安の流れは変わる？ AI株急落、FOMCの焦点【相場の現在地】2026/12/5",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ic3ROVUNBalVacUR5ZU81S1IwTng3dng2azJOUFZnZzJTdFdkaDBvMGdpTHdWRkdwV0dTbG4wLWlwQWdPVm5zanR5YmFmN3B4eGhzR0YtZWFVMWd2ejVjencxSQ?oc=5",
       "pubDate": "2026-12-05T11:00:00+09:00",
@@ -46,12 +34,6 @@
       "link": "https://zai.diamond.jp/articles/-/500277",
       "pubDate": "2026-12-05T10:12:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "くやしい…円安・インフレで預貯金が目減りしていく！〈これから起こるかもしれない危機〉を織り込んだ、資産形成術とは【経済評論家が指南】（THE GOLD ONLINE（ゴールドオンライン））",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GX1B4dktxV3ZtaVBoaTlaTzRJX09JUmJxUDhZcGtxbUtnRmFTX2x6MGl2NlRHazkzdmhCUEtlUFRWQnJtSU5xcDBtcGlvWjUwcjBZS2FsbkJYUFlzRzYyd1I2dEFrMjBTdmxobEtLSkJOb3ZWMDFTcGNYUFdmQjA?oc=5",
-      "pubDate": "2026-12-05T09:00:38+09:00",
-      "source": "Yahoo!ニュース"
     },
     {
       "title": "円高転換に立ちふさがる5つのハードル【モーサテサタデープレミアム】＃321",
@@ -88,6 +70,24 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSW5OVGlUOTg0a1JCWXVNMEtkNFdMYURHZ09JaXhtVnNROWhtLU5WY045ejUyd1ZEZEYwMjJsX1N2TElucXdhMzZ4SFA4eFVoWnBrdDEtbk0yS2VMVDR5VzdrVU1aZG4zeVNOeGNjWHpzTUxidXJtdWZ4cGF5NDA?oc=5",
       "pubDate": "2026-12-05T07:08:33+09:00",
       "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
+      "link": "https://zai.diamond.jp/articles/-/500273",
+      "pubDate": "2026-12-05T07:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ドル円、１６０円台半ばに下落 米雇用統計の予想外の減少にドル安の反応＝ＮＹ為替概況 -",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12ZmRTM0VBMm1hc3plRzYwZVV3WWo4YWZ4SlZIbHNJckVhZVBTSy1QMTR1Y0FHcHNQcVV2aXdaVFhRUDR6UjU2ag?oc=5",
+      "pubDate": "2026-12-05T06:36:43+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "FOMC利上げ確実？政策金利の最終到達点は＿来週のドル円見通しと注目経済 指標（12/7～12/13）",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qTjdsU1dkNUNDdUtiQ1dfMUlXWmp4X0l1bEhMRDdJdFFkaVBNMDNybjkzT3dNUzZmdnBUZEFXVXd0bnFrX2drOVhGQjFUdjZZdkVDeU5ncS1RRUw4UExncnZ2Yw?oc=5",
+      "pubDate": "2026-12-05T06:31:28+09:00",
+      "source": "外為どっとコム"
     }
   ]
 }
