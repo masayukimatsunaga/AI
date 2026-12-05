@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:13:36+09:00",
+  "updatedAt": "2026-12-05T16:58:21+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,9 +12,45 @@
   },
   "news": [
     {
-      "title": "【小倉正男の経済コラム】円安が止まらない 背景に日米金利差 円売り・国債売りの一方で日本株は上昇",
-      "link": "https://kabu-ir.com/article/522208201.html",
-      "publishedAt": "2026-12-05T07:48:00+09:00",
+      "title": "今こそ学びたい｢円高の歴史｣､プラザ合意､ルーブル合意の交渉当事者による克明な記録 行天豊雄『円の興亡』を読む(上) | ライフ | 東洋経…",
+      "link": "https://toyokeizai.net/articles/-/966604?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "publishedAt": "2026-12-05T16:00:00+09:00",
+      "source": "東洋経済オンライン"
+    },
+    {
+      "title": "国内外の注目経済指標:主要中銀の政策判断と米CPIに注目、為替の方向感を探る展開",
+      "link": "https://www.zaikei.co.jp/article/20261205/880714.html",
+      "publishedAt": "2026-12-05T14:47:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "為替週間見通し:161円台乗せも米雇用統計後は160円台半ばへ反落",
+      "link": "https://www.zaikei.co.jp/article/20261205/880715.html",
+      "publishedAt": "2026-12-05T14:45:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "米国株式市場見通し:来週はFOMCやブロードコムの決算が注目材料に",
+      "link": "https://www.zaikei.co.jp/article/20261205/880718.html",
+      "publishedAt": "2026-12-05T14:42:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "【米雇用統計に異変】11月の雇用者数6000人減、FRBの追加利上げと今後の政策方針に注目",
+      "link": "https://kabu-ir.com/article/522208485.html",
+      "publishedAt": "2026-12-05T13:00:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "NY金先物は3日続伸、米雇用統計の下振れで来年の追加利上げ観測後退",
+      "link": "https://zai.diamond.jp/articles/-/500275",
+      "publishedAt": "2026-12-05T10:10:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【日米AI関連株急落】日経平均1665円安で6万円割れ、エヌビディアは四半期報告書の提出延期",
+      "link": "https://kabu-ir.com/article/522208732.html",
+      "publishedAt": "2026-12-05T10:00:00+09:00",
       "source": "日本インタビュ新聞"
     },
     {
@@ -22,18 +58,6 @@
       "link": "https://zai.diamond.jp/articles/-/500274",
       "publishedAt": "2026-12-05T07:32:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "NY為替:米11月非農業部門雇用者数が予想外の減少",
-      "link": "https://www.zaikei.co.jp/article/20261205/880711.html",
-      "publishedAt": "2026-12-05T07:27:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "日米財務相会談、市場に響かず 根強い円安圧力、背景に金利差拡大",
-      "link": "https://www.jiji.com/jc/article?k=2026120404470&g=eco",
-      "publishedAt": "2026-12-05T07:07:00+09:00",
-      "source": "時事ドットコム"
     },
     {
       "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
@@ -48,12 +72,6 @@
       "source": "ザイFX！"
     },
     {
-      "title": "NY外為市場=ドル下落、来年の米利上げ観測後退 雇用統計下振れ",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0N3UHdzLWVlRHdOOGY3SVprM3ZheDFRX08zNkpoUU9NRzM5dHpBVjhQRXNPLXVhem1EQ052Y0VtWGY4YndIam15ZXNCQjVtaGVFRWNIT1o1RzBrQ3o2NDVlcEpIdDliRzloenBPN1V4T0lUdldiUUFCLU1DbTZMUW43cVdOZw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-05T05:47:00+09:00",
-      "source": "reuters"
-    },
-    {
       "title": "ニューヨーク外国為替市場概況･4時 ドル円 もみ合い",
       "link": "https://zai.diamond.jp/articles/-/500268",
       "publishedAt": "2026-12-05T04:06:00+09:00",
@@ -63,24 +81,6 @@
       "title": "ニューヨーク外国為替市場概況･2時 ドル円 小動き",
       "link": "https://zai.diamond.jp/articles/-/500265",
       "publishedAt": "2026-12-05T02:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、下落",
-      "link": "https://zai.diamond.jp/articles/-/500263",
-      "publishedAt": "2026-12-05T00:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【NY為替オープニング】米雇用統計悪化、来年の追加利上げ観測後退でドル反落",
-      "link": "https://zai.diamond.jp/articles/-/500259",
-      "publishedAt": "2026-12-04T23:22:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【市場反応】米11月雇用統計、雇用者数は予想外の減少、来年の利上げ観測後退でドル売りに拍車",
-      "link": "https://zai.diamond.jp/articles/-/500258",
-      "publishedAt": "2026-12-04T23:03:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -323,23 +323,24 @@
     }
   ],
   "fundamental": {
-    "score": 4,
+    "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "【小倉正男の経済コラム】円安が止まらない 背景に日米金利差 円売り・国債売りの一方で日本株は上昇",
+      "【米雇用統計に異変】11月の雇用者数6000人減、FRBの追加利上げと今後の政策方針に注目",
+      "NY金先物は3日続伸、米雇用統計の下振れで来年の追加利上げ観測後退",
+      "【日米AI関連株急落】日経平均1665円安で6万円割れ、エヌビディアは四半期報告書の提出延期",
       "米11月雇用統計は予想外の減少、賃金や期待インフレ率も鈍化、来年のFRB追加利上げ観測後退",
-      "日米財務相会談、市場に響かず 根強い円安圧力、背景に金利差拡大",
-      "大証ナイト終値60150円、通常取引終値比100円安",
-      "NY外為市場=ドル下落、来年の米利上げ観測後退 雇用統計下振れ"
+      "米国 11月 雇用統計（失業率）：結果 4.0%／予想 4.1%"
     ],
     "downFactors": [
+      "今こそ学びたい｢円高の歴史｣､プラザ合意､ルーブル合意の交渉当事者による克明な記録 行天豊雄『円の興亡』を読む(上) | ライフ | 東洋経…",
       "米国 11月 雇用統計（非農業部門雇用者数）[前月比]：結果 -0.6万人／予想 9.0万人",
       "米国 11月 雇用統計（平均時給）[前月比]：結果 0.2%／予想 0.3%"
     ],
     "neutralFactors": [
-      "NY為替:米11月非農業部門雇用者数が予想外の減少",
-      "ニューヨーク外国為替市場概況・4日 ドル円、反落",
-      "ニューヨーク外国為替市場概況･4時 ドル円 もみ合い"
+      "国内外の注目経済指標:主要中銀の政策判断と米CPIに注目、為替の方向感を探る展開",
+      "為替週間見通し:161円台乗せも米雇用統計後は160円台半ばへ反落",
+      "米国株式市場見通し:来週はFOMCやブロードコムの決算が注目材料に"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
