@@ -1,21 +1,27 @@
 {
-  "updatedAt": "2026-12-06T08:17:54+09:00",
+  "updatedAt": "2026-12-06T13:18:38+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
+      "title": "19年ぶりのウォン高円安を受け「ブランド品は日本で」…緊張する韓国百貨店業界（朝鮮日報日本語版）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84bTUwOFhHblBITmlDQlZaV0NNWWp1ZkVOWERHNUZoTmlacDBfd3dxbFM4bFhsN091a3I1NlN1M3VqQWNXbGtFM1hyZ2JMdUU3Y2Nzc0xhTEt5Y2tQVzJVZkZuVHVFWUZXRXlkYnZrcGtqRTliR1RjLWFPTFFUWWM?oc=5",
+      "pubDate": "2026-12-06T11:05:00+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "2027年のドル円シナリオ【フィスコ・コラム】",
+      "link": "https://www.zaikei.co.jp/article/20261206/880757.html",
+      "pubDate": "2026-12-06T09:00:00+09:00",
+      "source": "財経新聞"
+    },
+    {
       "title": "来週のドル円相場はどうなる？12/7週のイベント予定「12月FOMC・米CPIでFRBの追加利上げ観測は強まるか？」 2026年12月6日",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzWjB2OV92bGh3YnVQdGlnZ0RxT2NSVW1YNV9ZWHk4cmlTcUp4UFRYcGtJcXpBY3ZYUDlpZmZidk4zZnBVaTBiUF84UkpaYVRNQmZQOF9LWGFTSkMycXdqcTZLUQ?oc=5",
       "pubDate": "2026-12-06T07:02:39+09:00",
       "source": "外為どっとコム"
-    },
-    {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-06T05:14:11+09:00",
-      "source": "Yahoo!ファイナンス"
     },
     {
       "title": "米ドル/円は一気に161円台へ！ 構造的な円安の流れが再び始まったか。米雇用統計が強ければ一段高も、為替介入リスクを考えると162円台以上での買いは危険！(ザイＦＸ！)",
@@ -48,16 +54,16 @@
       "source": "ザイFX！"
     },
     {
+      "title": "【ドル円予想2026/12/02】1ドル=160円突破!米ADPが強くても上値余地は限られる?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=U340kS-gRaU",
+      "pubDate": "2026-12-05T07:17:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
       "title": "４日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuNXNVQjFMSmN2SUdJZmRJMHRIbmhoYlE5V1lzWU5FNTQtQkMxWkphX0J5cFFwS3l3SG1KLXNWM1hNc2IxMW1zMA?oc=5",
       "pubDate": "2026-12-05T07:10:43+09:00",
       "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "日米財務相会談、市場に響かず 根強い円安圧力、背景に金利差拡大（時事通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSW5OVGlUOTg0a1JCWXVNMEtkNFdMYURHZ09JaXhtVnNROWhtLU5WY045ejUyd1ZEZEYwMjJsX1N2TElucXdhMzZ4SFA4eFVoWnBrdDEtbk0yS2VMVDR5VzdrVU1aZG4zeVNOeGNjWHpzTUxidXJtdWZ4cGF5NDA?oc=5",
-      "pubDate": "2026-12-05T07:08:33+09:00",
-      "source": "Yahoo!ニュース"
     },
     {
       "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
@@ -70,12 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12ZmRTM0VBMm1hc3plRzYwZVV3WWo4YWZ4SlZIbHNJckVhZVBTSy1QMTR1Y0FHcHNQcVV2aXdaVFhRUDR6UjU2ag?oc=5",
       "pubDate": "2026-12-05T06:36:43+09:00",
       "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル円、FOMC前に160円台攻防 ゴールデンクロス成立で163円試す余地",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oem1CdjZwN0ZVcU9oNXQzaC01eURXT0htU0IwM2szallxM2ZvV0FaaWFfeDM1Q1R0VjZKbElfckVuMWd0YmF0TENjS0IzSlNxUVRXa0c4RlhjLXVhZHZuWTdwdllmbktqbldvNEVENXlzT2p0?oc=5",
-      "pubDate": "2026-12-05T06:25:00+09:00",
-      "source": "BigGo ファイナンス"
     },
     {
       "title": "市場牽制、なお続く円安 日米財務相会談「警戒感持ち連携」",

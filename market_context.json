@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:17:54+09:00",
+  "updatedAt": "2026-12-06T13:18:38+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,12 @@
   },
   "news": [
     {
+      "title": "2027年のドル円シナリオ【フィスコ・コラム】",
+      "link": "https://www.zaikei.co.jp/article/20261206/880757.html",
+      "publishedAt": "2026-12-06T09:00:00+09:00",
+      "source": "財経新聞"
+    },
+    {
       "title": "NY金先物は3日続伸、米雇用統計の下振れで来年の追加利上げ観測後退",
       "link": "https://zai.diamond.jp/articles/-/500275",
       "publishedAt": "2026-12-05T10:10:00+09:00",
@@ -21,6 +27,12 @@
       "link": "https://zai.diamond.jp/articles/-/500274",
       "publishedAt": "2026-12-05T07:32:00+09:00",
       "source": "ザイFX！"
+    },
+    {
+      "title": "【ドル円予想2026/12/02】1ドル=160円突破!米ADPが強くても上値余地は限られる?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=U340kS-gRaU",
+      "publishedAt": "2026-12-05T07:17:00+09:00",
+      "source": "ひまわり証券"
     },
     {
       "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
@@ -68,18 +80,6 @@
       "title": "NY外為:ドル全面安、米11月雇用者数が予想外の減少、ポンド・ドル1.30ドル台回復",
       "link": "https://zai.diamond.jp/articles/-/500257",
       "publishedAt": "2026-12-04T22:49:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米雇用統計受けてドル売り、ドル円は160.45円まで急落",
-      "link": "https://zai.diamond.jp/articles/-/500256",
-      "publishedAt": "2026-12-04T22:35:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円160.40円まで急落、米11月雇用者数は予想外の減少、平均時給も伸び鈍化",
-      "link": "https://zai.diamond.jp/articles/-/500255",
-      "publishedAt": "2026-12-04T22:34:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -319,16 +319,41 @@
       "forecast": "2.9%",
       "previous": "",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 4,
+      "title": "第4四半期 日銀短観 [大企業製造業・業況判断]",
+      "result": "",
+      "forecast": "",
+      "previous": "24",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 4,
+      "title": "第4四半期 日銀短観 [大企業非製造業・業況判断]",
+      "result": "",
+      "forecast": "",
+      "previous": "35",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 3,
+    "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
       "NY金先物は3日続伸、米雇用統計の下振れで来年の追加利上げ観測後退",
       "米11月雇用統計は予想外の減少、賃金や期待インフレ率も鈍化、来年のFRB追加利上げ観測後退",
       "大証ナイト終値60150円、通常取引終値比100円安",
-      "【NY為替オープニング】米雇用統計悪化、来年の追加利上げ観測後退でドル反落",
       "米国 11月 雇用統計（失業率）：結果 4.0%／予想 4.1%"
     ],
     "downFactors": [
@@ -336,9 +361,9 @@
       "米国 11月 雇用統計（平均時給）[前月比]：結果 0.2%／予想 0.3%"
     ],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況・4日 ドル円、反落",
-      "ニューヨーク外国為替市場概況･4時 ドル円 もみ合い",
-      "ニューヨーク外国為替市場概況･2時 ドル円 小動き"
+      "2027年のドル円シナリオ【フィスコ・コラム】",
+      "【ドル円予想2026/12/02】1ドル=160円突破!米ADPが強くても上値余地は限られる?★分かり易いFX情報番組",
+      "ニューヨーク外国為替市場概況・4日 ドル円、反落"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
