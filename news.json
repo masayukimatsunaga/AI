@@ -1,10 +1,52 @@
 {
-  "updatedAt": "2026-12-06T22:58:45+09:00",
+  "updatedAt": "2026-12-07T06:54:43+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "レッドからブルーの衝撃 米中間選挙を受け円相場は？",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBha0NhMm9Ib0JhT0x2TF8yclZmT210U2x5WE5oMlZIVmM4em9QYkFkRXphNnJfVVpBZU5NT29nWnhqT1NvcmliOEFSOE1TRkQ1b0cyQkk2dVBUWlZtVF9tS01TeUJoZE16Qm5tQ3Rza200NExoVGl6NHhlOC1YRUU?oc=5",
+      "pubDate": "2026-12-07T06:30:00+09:00",
+      "source": "毎日新聞"
+    },
+    {
+      "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「160円台後半で方向感探る展開、米金利5％台の底堅さと「米国株23時間取引」開始の影響は？」 2026年12月7日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ueW52dnUyd0tmNE5uYWhlWUxVZDVocUItYkw3WGZSdDh2V1FTU1lWX2p6NE56eXhSMHNkUGhySEhSRWRreUdULXpjcWR4TGNfZHZZaS1vVGJFR0FTdlJwX1NHSQ?oc=5",
+      "pubDate": "2026-12-07T06:20:00+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "週明け早朝のドル円、小動き 160.70円付近で推移(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjkzbVlEVl9uS0FSdHB1blpqRm5fN3RRUDg3dXI4UFZHNVNjQjJWWXYxZkU3SjVXVFo0emk4eVBqR2tOUkRvMUY3dlZOc0J4bThCSzlRaVhOZ19HVTlFSXhHYWR6Z3FvSERVWHlGbFo4RFRib1d2ZG5DWDd2cjhhaFBCMzgwTDA?oc=5",
+      "pubDate": "2026-12-07T06:02:05+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "週明け早朝のドル円、小動き 160.70円付近で推移",
+      "link": "https://zai.diamond.jp/articles/-/500279",
+      "pubDate": "2026-12-07T06:02:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "週明け早朝のドル円、小動き 160.70円付近で推移｜FX・為替ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UGpRN0t2Si1IWmp1d2JCZzZkTHR0YlZ5MnpZMnFncXQzMl9yY0FlckJtUkdldXZZaml5ZjBYMGZQSUNoYTg1V2NDWVJZOFNnZFE?oc=5",
+      "pubDate": "2026-12-07T06:02:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUnp6Y2ZNSWZxOXVvUk5ORTdWSTA1NVpKUUtMeFpaTzJ2RktZQlh6aWt6NWlKRWRkYVU2cUs0UHc0RGZ3aGhYWEtvUnNleFRSenVTRGpSaTYybzdfQi14QWxIRTBhcTdqTDFEUw?oc=5",
+      "pubDate": "2026-12-07T05:00:00+09:00",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
+      "pubDate": "2026-12-07T04:43:00+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
     {
       "title": "日経平均は荒い値動き、為替介入の警戒根強く 今週の市場・予定",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVUF4ejZ0SzVhRlBqeEJSaUR0eVJNd1lzTmU2bWxYdHdoYmQ1b2R1V21hdHNJejlVWm1lVWF5NEMyMVRKOFlIcVNyZ0NNSm5iM2E5WUtaenFtQVZOa1VHQWgyWC1sdjdOZmdlZg?oc=5",
@@ -42,52 +84,10 @@
       "source": "Yahoo!ニュース"
     },
     {
-      "title": "2027年のドル円シナリオ【フィスコ・コラム】 執筆 Fisco",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hajJ2c2t0QUZrYTNHbkw3RWUxUVRLbS1iRmdFeHVtTmdWdGhtU2ZDbjNwaENnRHM4OF9mdDdETlgxSG1sRWF2SzAzZGRyNmplS1pMUFV5YmxPNnFldHp1eFFDLV8wWWc?oc=5",
-      "pubDate": "2026-12-06T09:15:00+09:00",
-      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
-    },
-    {
       "title": "2027年のドル円シナリオ【フィスコ・コラム】",
       "link": "https://www.zaikei.co.jp/article/20261206/880757.html",
       "pubDate": "2026-12-06T09:00:00+09:00",
       "source": "財経新聞"
-    },
-    {
-      "title": "来週のドル円相場はどうなる？12/7週のイベント予定「12月FOMC・米CPIでFRBの追加利上げ観測は強まるか？」 2026年12月6日",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzWjB2OV92bGh3YnVQdGlnZ0RxT2NSVW1YNV9ZWHk4cmlTcUp4UFRYcGtJcXpBY3ZYUDlpZmZidk4zZnBVaTBiUF84UkpaYVRNQmZQOF9LWGFTSkMycXdqcTZLUQ?oc=5",
-      "pubDate": "2026-12-06T07:02:39+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "ドル円見通し｜米雇用6,000人減でも160円台 円安の流れは変わる？ AI株急落、FOMCの焦点【相場の現在地】2026/12/5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ic3ROVUNBalVacUR5ZU81S1IwTng3dng2azJOUFZnZzJTdFdkaDBvMGdpTHdWRkdwV0dTbG4wLWlwQWdPVm5zanR5YmFmN3B4eGhzR0YtZWFVMWd2ejVjencxSQ?oc=5",
-      "pubDate": "2026-12-05T11:00:00+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "世界各国通貨に対する円:対ドル0.10%高、対ユーロ0.01%安",
-      "link": "https://zai.diamond.jp/articles/-/500277",
-      "pubDate": "2026-12-05T10:12:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米11月雇用統計は予想外の減少、賃金や期待インフレ率も鈍化、来年のFRB追加利上げ観測後退",
-      "link": "https://zai.diamond.jp/articles/-/500274",
-      "pubDate": "2026-12-05T07:32:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/02】1ドル=160円突破!米ADPが強くても上値余地は限られる?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=U340kS-gRaU",
-      "pubDate": "2026-12-05T07:17:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "４日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuNXNVQjFMSmN2SUdJZmRJMHRIbmhoYlE5V1lzWU5FNTQtQkMxWkphX0J5cFFwS3l3SG1KLXNWM1hNc2IxMW1zMA?oc=5",
-      "pubDate": "2026-12-05T07:10:43+09:00",
-      "source": "みんかぶ FX/為替"
     }
   ]
 }

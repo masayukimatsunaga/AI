@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:58:45+09:00",
+  "updatedAt": "2026-12-07T06:54:43+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,10 +12,16 @@
   },
   "news": [
     {
-      "title": "ビットコイン、暗号解読懸念で840万円台 来週のFOMC・CPIが焦点|bitbankアナリスト寄稿",
-      "link": "https://coinpost.jp/?p=750757",
-      "publishedAt": "2026-12-06T11:30:00+09:00",
-      "source": "CoinPost"
+      "title": "週明け早朝のドル円、小動き 160.70円付近で推移",
+      "link": "https://zai.diamond.jp/articles/-/500279",
+      "publishedAt": "2026-12-07T06:02:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "米CPIは日経先物12月限の取引終了後に出る──FOMCとメジャーSQが ...",
+      "link": "https://note.com/junwatanabe72/n/n33ac4dcfb70e",
+      "publishedAt": "2026-12-06T18:32:00+09:00",
+      "source": "bing"
     },
     {
       "title": "2027年のドル円シナリオ【フィスコ・コラム】",
@@ -40,12 +46,6 @@
       "link": "https://www.youtube.com/watch?v=U340kS-gRaU",
       "publishedAt": "2026-12-05T07:17:00+09:00",
       "source": "ひまわり証券"
-    },
-    {
-      "title": "NY外為市場=ドル下落、来年の米利上げ観測後退 雇用統計下振れ",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vdXI3VXJBY3ZfUVoySkdWZmJJckU0S0xUZzFmcEhpUXJnS3UydUp3X29PMV81bXdiUVVHZmpMcUNGWV9PVTI1RXhtWWhLU0Yxam4wSVoxeTRTOVhjRTZDS1FKQkQ3NTVGbnlMUW9NY0xKMzBvME5MeTE5dV9Vdw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-05T07:10:00+09:00",
-      "source": "reuters"
     },
     {
       "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
@@ -349,12 +349,11 @@
     }
   ],
   "fundamental": {
-    "score": 3,
+    "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
       "NY金先物は3日続伸、米雇用統計の下振れで来年の追加利上げ観測後退",
       "米11月雇用統計は予想外の減少、賃金や期待インフレ率も鈍化、来年のFRB追加利上げ観測後退",
-      "NY外為市場=ドル下落、来年の米利上げ観測後退 雇用統計下振れ",
       "大証ナイト終値60150円、通常取引終値比100円安",
       "米国 11月 雇用統計（失業率）：結果 4.0%／予想 4.1%"
     ],
@@ -363,9 +362,9 @@
       "米国 11月 雇用統計（平均時給）[前月比]：結果 0.2%／予想 0.3%"
     ],
     "neutralFactors": [
-      "ビットコイン、暗号解読懸念で840万円台 来週のFOMC・CPIが焦点|bitbankアナリスト寄稿",
-      "2027年のドル円シナリオ【フィスコ・コラム】",
-      "【ドル円予想2026/12/02】1ドル=160円突破!米ADPが強くても上値余地は限られる?★分かり易いFX情報番組"
+      "週明け早朝のドル円、小動き 160.70円付近で推移",
+      "米CPIは日経先物12月限の取引終了後に出る──FOMCとメジャーSQが ...",
+      "2027年のドル円シナリオ【フィスコ・コラム】"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
