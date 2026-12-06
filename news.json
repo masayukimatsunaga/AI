@@ -1,15 +1,51 @@
 {
-  "updatedAt": "2026-12-06T13:18:38+09:00",
+  "updatedAt": "2026-12-06T22:58:45+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
+      "title": "日経平均は荒い値動き、為替介入の警戒根強く 今週の市場・予定",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVUF4ejZ0SzVhRlBqeEJSaUR0eVJNd1lzTmU2bWxYdHdoYmQ1b2R1V21hdHNJejlVWm1lVWF5NEMyMVRKOFlIcVNyZ0NNSm5iM2E5WUtaenFtQVZOa1VHQWgyWC1sdjdOZmdlZg?oc=5",
+      "pubDate": "2026-12-06T18:00:00+09:00",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "師走の円安どう動く 今年最後の日米金融政策会合 注目される「金利差」（FNNプライムオンライン（フジテレビ系））",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyMXVRaVZBNDZRdk04bzV6bHhpQV80c0FsTnEzSWp4RU10LTVPMndEMEtQQ0lUTkNPd2MxQVFiSGloYk1nQWpKS0RwZXdFb0NKOUFveERENS1GbEpDQnhORlRCQnpaRFd6aEl4dzh1cG1OT1BNeUowaFdzMjVnblU?oc=5",
+      "pubDate": "2026-12-06T17:00:41+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "師走の円安どう動く 今年最後の日米金融政策会合 注目される「金利差」",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wSUl5aEo5N2l5MW5UMHlnRUlRbU1lbkZ3STVLY1FUSTFFaFdOMnllc294SEtRQ0FQVUJKNnJMWFNYYVI3Nml1NU1zUDV1UQ?oc=5",
+      "pubDate": "2026-12-06T17:00:00+09:00",
+      "source": "FNNプライムオンライン"
+    },
+    {
+      "title": "円安で観光に明暗 訪日客は単月過去最高、日本国内旅行は冷え込み",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMGlraW83c3UzVDJXNGhXTi1tR0lqZklDVWJEQXRQNUNBZ0JtaFN1cG5xUFpaOGF6R0Q3NGg3NF9zVEQ4Z0xNeURlSm1QSF9GOF81SVVENzdFTFNoZ3lRNmtfV0dHdjJnUU0xVEQ0cmtuWjJr?oc=5",
+      "pubDate": "2026-12-06T15:55:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
+      "title": "ドル円再び161円台 今後の相場をどう読む？【明日への投資戦略 12/7～12/11】",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuaXRqZHJQb0FfRk9iWGJjUFlDenJNeTZrYmdDZGtSUUNLUkdDcFhUdEFOYmZEc0xfYmJRMDBSWTNNcTBzZC1UenVYZThCbUl0UXlvWDJUS2JiNl9ZTWdQSWFlVW45UQ?oc=5",
+      "pubDate": "2026-12-06T12:00:00+09:00",
+      "source": "テレ東BIZ"
+    },
+    {
       "title": "19年ぶりのウォン高円安を受け「ブランド品は日本で」…緊張する韓国百貨店業界（朝鮮日報日本語版）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84bTUwOFhHblBITmlDQlZaV0NNWWp1ZkVOWERHNUZoTmlacDBfd3dxbFM4bFhsN091a3I1NlN1M3VqQWNXbGtFM1hyZ2JMdUU3Y2Nzc0xhTEt5Y2tQVzJVZkZuVHVFWUZXRXlkYnZrcGtqRTliR1RjLWFPTFFUWWM?oc=5",
       "pubDate": "2026-12-06T11:05:00+09:00",
       "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "2027年のドル円シナリオ【フィスコ・コラム】 執筆 Fisco",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hajJ2c2t0QUZrYTNHbkw3RWUxUVRLbS1iRmdFeHVtTmdWdGhtU2ZDbjNwaENnRHM4OF9mdDdETlgxSG1sRWF2SzAzZGRyNmplS1pMUFV5YmxPNnFldHp1eFFDLV8wWWc?oc=5",
+      "pubDate": "2026-12-06T09:15:00+09:00",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
     },
     {
       "title": "2027年のドル円シナリオ【フィスコ・コラム】",
@@ -22,18 +58,6 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzWjB2OV92bGh3YnVQdGlnZ0RxT2NSVW1YNV9ZWHk4cmlTcUp4UFRYcGtJcXpBY3ZYUDlpZmZidk4zZnBVaTBiUF84UkpaYVRNQmZQOF9LWGFTSkMycXdqcTZLUQ?oc=5",
       "pubDate": "2026-12-06T07:02:39+09:00",
       "source": "外為どっとコム"
-    },
-    {
-      "title": "米ドル/円は一気に161円台へ！ 構造的な円安の流れが再び始まったか。米雇用統計が強ければ一段高も、為替介入リスクを考えると162円台以上での買いは危険！(ザイＦＸ！)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTlZUHlnWDN4dnF2bFFsLUpRa1NZdGl3cXFZVk93ZE03eWRwM010bEFGbDZDY2RTQ3pXVk1XMW1CX3lKdVE2bmxMVDF0a2hwN0ZaTG84LXAwQ3MwSVAxaHRzLXBjQ2xDS0JCenpVQzk2RFNxb21BeF92X2o3ZnRSWmx0LWlQSEE?oc=5",
-      "pubDate": "2026-12-05T16:06:21+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "今こそ学びたい｢円高の歴史｣､プラザ合意､ルーブル合意の交渉当事者による克明な記録 行天豊雄『円の興亡』を読む(上)",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zOGkwNG1yRk1IVUJvSDM0N3NUcjdTYW5tbk1EakhVTWVWRkl5YllGUXlaTm4xYlV2TktQNnVZN2xYbVh4S2ViS2FMVjFVLUM4dEhmTDVKT1M4QWZMeGFB?oc=5",
-      "pubDate": "2026-12-05T16:00:00+09:00",
-      "source": "東洋経済オンライン"
     },
     {
       "title": "ドル円見通し｜米雇用6,000人減でも160円台 円安の流れは変わる？ AI株急落、FOMCの焦点【相場の現在地】2026/12/5",
@@ -64,30 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuNXNVQjFMSmN2SUdJZmRJMHRIbmhoYlE5V1lzWU5FNTQtQkMxWkphX0J5cFFwS3l3SG1KLXNWM1hNc2IxMW1zMA?oc=5",
       "pubDate": "2026-12-05T07:10:43+09:00",
       "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・4日 ドル円、反落",
-      "link": "https://zai.diamond.jp/articles/-/500273",
-      "pubDate": "2026-12-05T07:03:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、１６０円台半ばに下落 米雇用統計の予想外の減少にドル安の反応＝ＮＹ為替概況 -",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12ZmRTM0VBMm1hc3plRzYwZVV3WWo4YWZ4SlZIbHNJckVhZVBTSy1QMTR1Y0FHcHNQcVV2aXdaVFhRUDR6UjU2ag?oc=5",
-      "pubDate": "2026-12-05T06:36:43+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "市場牽制、なお続く円安 日米財務相会談「警戒感持ち連携」",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Xdjc0Sm5qRllWU1BvT0thUm5kTnBfVmVOa2VoSS1jTGJBYVltejF4M0ZuTFp1bXVQREVKQnRmalRLenNDcTRNRWlZT0lCUEVCUVZ2Q01KbVVjMC1p?oc=5",
-      "pubDate": "2026-12-05T05:00:00+09:00",
-      "source": "朝日新聞"
-    },
-    {
-      "title": "【テクニカル】乖離ランク＝首位のドル円 プラス幅縮小",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DaGJDOGV0Vi04RHNfLWtoVjV2ZEFpM05zWE01aGNaTFJfLUx5ZFB4N1h0MDJPcmlqRXVkM1p6c0xNd2VoUlB3LXZBRDJzY0Y2Q0V2eGZiVGxHUFJ1dUpldzh5UQ?oc=5",
-      "pubDate": "2026-12-05T04:42:52+09:00",
-      "source": "外為どっとコム"
     }
   ]
 }
