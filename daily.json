@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:11:48+09:00",
+  "updatedAt": "2026-12-08T16:29:42+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,24 +9,28 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "米雇用統計はネガティブサプライズも下値は限定的",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜米雇用統計はネガティブサプライズも下値は限定的」 外為どっとコム トゥデイ 2026年12月7日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/07/084809",
-    "publishedAt": "2026-12-07T08:48:09+09:00",
-    "createdAt": "2026-12-07T08:30:00+09:00",
+    "headline": "FOMC金利見通しに関心集中",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜FOMC金利見通しに関心集中」 外為どっとコム トゥデイ 2026年12月8日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/08/084229",
+    "publishedAt": "2026-12-08T08:42:29+09:00",
+    "createdAt": "2026-12-08T08:30:00+09:00",
     "forecastRange": {
-      "low": 160.0,
-      "high": 161.2
+      "low": 159.8,
+      "high": 160.9
     },
-    "outlook": "下値は限定的",
+    "outlook": "下値追及の動きにはなりにくい",
     "factors": [
-      "米株先物が急落",
-      "米雇用統計 予想外の減少",
-      "ミシガン大消費者信頼感指数 上昇"
+      "独連銀総裁「来週利上げしても驚くべきことではない」",
+      "テスラ・スペースX 経営統合協議打ち切り",
+      "NY連銀インフレ期待低下"
     ],
     "events": [
       {
-        "text": "18:15 ◎ (英) ベイリーBOE総裁講演",
+        "text": "12:30 ◎ (豪) RBA政策金利",
+        "importance": "high"
+      },
+      {
+        "text": "13:30 ◎ (豪) ブロックRBA総裁講演",
         "importance": "high"
       },
       {
@@ -34,7 +38,7 @@
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261207/20261207083853.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261208/20261208083803.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
