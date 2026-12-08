@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-08T12:38:15+09:00",
+  "updatedAt": "2026-12-08T23:56:19+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "円相場、160円37~38銭 8日正午現在",
-      "link": "https://www.jiji.com/jc/article?k=2026120800480&g=eco",
-      "pubDate": "2026-12-08T12:06:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "円相場、１６０円３７～３８銭＝８日正午現在",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RQ3pCM2FQMkRDTzZ5bmNxZWQwOWprZTVMcG5rYmJEbnR1QU9pZFNnT2oxTDRrT2tEc09lTEdJOU4yUGk5R1F4TGkwU19TbVU3RDBtWQ?oc=5",
-      "pubDate": "2026-12-08T12:06:00+09:00",
-      "source": "時事通信ニュース"
-    },
-    {
-      "title": "外為：1ドル160円39銭前後とドル安・円高で推移(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0E3cW5CN05XMU5yMzBvM0JCSDNPQnpROU5zeUNHQ1AtMVhMaXh4QUtWNXAwb3E2c1BzdUw5cWVHZmw4Y2dyMzE0dFQtRGd1amRobVBmZzRtWUF1YllXOFJRMEZIWkQzNU1fb2V0aWNraEhNcEp2TlFyeEt2eUJnTVpkLUJwRXc?oc=5",
-      "pubDate": "2026-12-08T12:01:43+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ドル円動意薄、今年最後のＦＯＭＣを控えて＝東京為替前場概況",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MY1BWd0pXMUd5VzlwQU5Sa0ZLQnhsX1VzYXpBajRDcWhMN2F6YnI2U0xOSG1BMUg2bHlQNE84NTdZRk9LWHdfbg?oc=5",
-      "pubDate": "2026-12-08T11:43:43+09:00",
+      "title": "ドル円、１６０円台で膠着した展開 ＦＯＭＣの結果待ち＝ＮＹ為替序盤",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lbTZlU2NjY0UtUjNhNHZ0QUxCZGxNOHUwdG1Eb0huM3QxRFN3eXJmZnp2ZlBWVUp1UktJUnlSRXQ5VldjaWp0Mw?oc=5",
+      "pubDate": "2026-12-08T23:28:43+09:00",
       "source": "みんかぶ FX/為替"
     },
     {
-      "title": "ドル円、下値堅い 160.47円まで持ち直し",
-      "link": "https://zai.diamond.jp/articles/-/500368",
-      "pubDate": "2026-12-08T11:35:00+09:00",
+      "title": "NY外為:円売り・ユーロ買い優勢、リスク回避後退やECB追加利上げ観測",
+      "link": "https://zai.diamond.jp/articles/-/500415",
+      "pubDate": "2026-12-08T23:27:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "【FX】12/8 FOMC初日、ドル円160円を守れるか？利上げ後の焦点は ｜為替市場ニュースの振り返り、今日の見通し",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoblBMVURJeHpWUXlGU1ZuUG5aTXJHOGNwQVdzTHlhM2dweUFncjBMYVVCamJNMkdvOTNEYXZmRUN5LWpDTnRPTjI3dmMyY3VQWEZvZXVrQ2x5V0xKV3pZLU1jdw?oc=5",
-      "pubDate": "2026-12-08T11:30:00+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "【テクニカル】日足テクニカル・ドル円＝転換線前後の攻防に",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50cllCVl9oTnhYRXRneHdCaW5DVmd4eFdabXp4NlAtaTFKb204d0k0dW4tOGZvVDhiLS1VQVlFUFlrVGlEdUVjT3pMcUx4RXdLSXptSVFFaEFKcW5sY2pMSDY3OA?oc=5",
-      "pubDate": "2026-12-08T11:23:13+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "東京為替：ドル・円は戻り一服(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRXBPdm5PbHpDNU4yNnpiVjUyckh6RXVIUWowVXZwWkFoWTMyaUhhZGZLU2NlMk5wUjZRY1pjdVlGM01uNWlHOVJYWFJuSjFqV3NXZ1lCSDA3V0VCUGtxMlliTFJQeFRvTEhvRGVFcGJxbUhseG50dndrazdMd3gwRnd4RFVjSmc?oc=5",
-      "pubDate": "2026-12-08T11:09:53+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "外為：1ドル160円28銭前後とドル安・円高で推移(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNkNNVGtkNW9yVUFENWdnaGNGb1Y5ZlQyLUJfcUxJSC1SQnNJblpyU3dQVjBkbzdTTHdnMjlPMzN3NFVBaTNlTlZXeDBUamxSNEdZdEQ1VDBOckt3NWtsVzdQVE15Y29hX1QxRG1hUlF5OGhZaHdmT0Z1ZEJVbDlVWkZDMjV0TnM?oc=5",
-      "pubDate": "2026-12-08T11:01:54+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "通貨オプション ボラティリティー ドル円１週間物７％台後半",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xZDIyczd6VnFrbnB4b0wyaXNKcnBpeGk1WDJYbjEtT0k2Z3BCZkhmY2dJOWs3UmdJNUcycEpILXNoelhXeGNoMQ?oc=5",
-      "pubDate": "2026-12-08T11:00:43+09:00",
+      "title": "ドル円のピボットは１６０．５０円付近＝ＮＹ為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5iYm1UY0duLXRacUJjeEpkeUp4cEJRSms1eW5aeGtYaWlRZWcydTRRclowWHFiVzQ3eVlCSFI4ODFTZC12U0d4eg?oc=5",
+      "pubDate": "2026-12-08T23:22:43+09:00",
       "source": "みんかぶ FX/為替"
     },
     {
-      "title": "8日のドル・円、売り・買い要因＆支持抵抗ライン(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEdmM1FsekNBRW5RbHZVN0tZVllHZHZ5MnBrcVFpaXlzTVhxT1E3M1ZTd0FOOG9WM2xORDI5N2Y0RHVNRndFTVBtRG9rWllmWW4yaUxQQ0NvT1doNDhnRmNiWHRxNW4zTW5zUTByNEVJYWRRRzRJMTRKUjBieEppRFMzdGd0MDQ?oc=5",
-      "pubDate": "2026-12-08T10:44:51+09:00",
+      "title": "【NY為替オープニング】FOMCの来年の利上げ見通しに注目、米労働コスト低下、AI関連株反発",
+      "link": "https://zai.diamond.jp/articles/-/500414",
+      "pubDate": "2026-12-08T23:21:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【ドル円予想2026/12/8】米10年債入札に注目!深夜にドル円の流れは変わる?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=5t3QyXYVsuI",
+      "pubDate": "2026-12-08T23:12:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "ドル円は160円台後半で小高い、ユーロは対ドルで軟調推移",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jRWcwYldsUzcxNkQtMGZsYmdYOTlzc3NjN2tzS3JmaTlZR29HU2xPVEdmODFkY1hOTjg3cFFta25MQmVCbGt1dDBMTEk2RkdpRTJiNlAzZmJGSnZrLXN4SF9kb1FkNDJUQjZFVmZmTVB4dEIz?oc=5",
+      "pubDate": "2026-12-08T22:25:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
+      "title": "欧州外国為替市場概況・22時 ドル円、小高い(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVlF5aURjUEU4QU9OczdtZjhVS0dBelBCQU5MR1QzUXNRSXVaai11c2N6SVBYdmJrT3d2UG1SS2FETVg4a2U1UmMwZ1JzaHlBdjBnRTlsemRlRlVKdC1LWDZRWDR6Um5id3NnUkNaUjZCN1dLZU1uYWowOE9RSmZCWlFjRnZRUnc?oc=5",
+      "pubDate": "2026-12-08T22:06:04+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "東京為替：ドル・円は160円30銭台での推移(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFZ1X2RLcmpfaVBGTUR6OUhOQlZPdzhKOGlEeHJEbXg3c1ZDWkMwYTRaQ3BibTVpQVU5SmREQ1BtMzdOSDhkLTNPcGFmQURZVERGUXpZM0xKMERlZzNfU1NPTXM2VHVqNzdMQU5uc1ZvcTJVb0h6Zm1LWS1hTDRRWUJtVUMyQXc?oc=5",
-      "pubDate": "2026-12-08T10:35:33+09:00",
+      "title": "欧州外国為替市場概況・22時 ドル円、小高い",
+      "link": "https://zai.diamond.jp/articles/-/500401",
+      "pubDate": "2026-12-08T22:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ドル高の動き継続、ドル円一時１６０．７０レベル＝ロンドン為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSdnFpcTdfRTNGTFN1eVpWWE45dnRtYjZNcDlaMWN1TDVHWFUwNklHcloweFBzYVRMbzVMWWU2V1BxVi03ZklGbA?oc=5",
+      "pubDate": "2026-12-08T21:36:43+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "ドル・円は小動き、豪ドルに買戻し｜FX・為替ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KSFVzci1pdGQ0Y24xMU1vbVNHSTJWOTZ0NUZqSEdmMGp4SlRfbVFZNkdIdTNxcVl2d2tfajZqNzlZUGlITlo0d0JQX0VkQUJOV3c?oc=5",
+      "pubDate": "2026-12-08T20:07:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "欧州外国為替市場概況・20時 ドル円、高止まり(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVZfSWk2Wl9CRGZWXzJsWDVENnpfVUpiVnpQMjAzOFpWaWN1UHZmSHdHU3NPaGR3WjFGX1c0a3FLQ2ZCLXE1YzRHbDMzWVZobXBMdDRsQVJGWFNiamdCeEcxbXM2YUVpUXBhQ09CY0dWeTRKSDZ1bEd2dzhUbGt1WTVqMEFuNms?oc=5",
+      "pubDate": "2026-12-08T20:06:33+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "外為：スイスフラン、188円17銭前後とフラン安・円高で推移(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLXdUTVV0d015aGtqNHhDS3hfaklJVXA2UndsQXAzbzB3MDJkeUVJVlhPODNRRGxaVTBCTWNFWkpXODZjX1dpVGI5dWtUMkoxbG9PMTBLcmZVRm96ZGtHdGxrRmp1OXRTc0ExOXFrclYxWDBwRnJqRG9xWVRhek5RUUlKeUFDQVU?oc=5",
-      "pubDate": "2026-12-08T10:31:51+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "欧州外国為替市場概況・20時 ドル円、高止まり",
+      "link": "https://zai.diamond.jp/articles/-/500399",
+      "pubDate": "2026-12-08T20:06:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "外為10時 円相場、堅調 160円台前半 中値「ドル買い優勢」の声",
-      "link": "https://www.nikkei.com/article/DGXZQOFL081790Y6A201C2000000/",
-      "pubDate": "2026-12-08T10:25:00+09:00",
-      "source": "日経新聞"
+      "title": "FX実践解説、相場分析＆リアルトレード、ドル円などの注目材料（2026年12月8日）",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1N3lGdUw1dG1XVkVFOVRiVTlQd1VjdjNsRGdGZ2t1TmJKeXVNVXlnX1k2QWVmVjlvV2ZDQTF4TnNPUGJrZDNtV29EVnJrY1ZUdGVMNUFJT0FOQndtTktXR0dpVQ?oc=5",
+      "pubDate": "2026-12-08T20:00:00+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "欧州為替：ドル・円は小動き、豪ドルに買戻し(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWFOUC1kTTlQNDBqSDlNMTg3X3FzUmp6d0NNX3BlcE9tMXhPVldvX2NRemgtaVRUV3pIYkNPdmcwSEJhcTlJSzVyVmpGX2FVOHlOdUxrYnloOWduYWJIUlhPYVUxV0JfRkRsX2tuWTBQTFNLM3RYWVlTeTRGaGFZTmhqaHdOS28?oc=5",
+      "pubDate": "2026-12-08T19:57:25+09:00",
+      "source": "Yahoo!ファイナンス"
     }
   ]
 }
