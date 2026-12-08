@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:29:42+09:00",
+  "updatedAt": "2026-12-08T19:47:57+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -42,19 +42,23 @@
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "ドル円、アジア時間の安値下抜けで短期勢の円買い戻しが加速も",
-    "sourceTitle": "ドル円、アジア時間の安値下抜けで短期勢の円買い戻しが加速も　今日の外為注文情報　2026/12/3 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/03/171416",
-    "publishedAt": "2026-12-03T17:14:16+09:00",
-    "createdAt": "2026-12-03T17:10:00+09:00",
-    "summary": "行現行水準の上側では161.050円、161.100円、161.300円に売りオーダーが観測される。一方、下方向では160.600円に買いオーダーが観測されるほか、160.550円にストップ売りが確認できる。本日のアジア時間の安値を下抜けると、短期勢の円買い戻しが進む可能性がある。",
+    "headline": "FX個人投資家、ドル円の161.00円にかけて売りオーダーを設定",
+    "sourceTitle": "FX個人投資家、ドル円の161.00円にかけて売りオーダーを設定　今日の外為注文情報　2026/12/8 17:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/08/171715",
+    "publishedAt": "2026-12-08T17:17:15+09:00",
+    "createdAt": "2026-12-08T17:10:00+09:00",
+    "summary": "現行水準の上側では160.700円、160.750円、160.800円、160.850円、160.900円、160.950円、161.000円に売りオーダーが観測される。一方、下方向では160.000円に買いオーダーが観測される。",
     "sellLevels": [
-      161.05,
-      161.1,
-      161.3
+      160.7,
+      160.75,
+      160.8,
+      160.85,
+      160.9,
+      160.95,
+      161.0
     ],
     "buyLevels": [],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261203/20261203170746.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261208/20261208171124.png",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
