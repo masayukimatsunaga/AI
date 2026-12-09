@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:47:57+09:00",
+  "updatedAt": "2026-12-09T15:33:24+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,28 +9,40 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "FOMC金利見通しに関心集中",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜FOMC金利見通しに関心集中」 外為どっとコム トゥデイ 2026年12月8日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/08/084229",
-    "publishedAt": "2026-12-08T08:42:29+09:00",
-    "createdAt": "2026-12-08T08:30:00+09:00",
+    "headline": "FOMC 利上げは織り込み済み ドットチャートに注目集まる",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜FOMC 利上げは織り込み済み ドットチャートに注目集まる」 外為どっとコム トゥデイ 2026年12月9日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/09/083000",
+    "publishedAt": "2026-12-09T08:30:00+09:00",
+    "createdAt": "2026-12-09T08:30:00+09:00",
     "forecastRange": {
-      "low": 159.8,
-      "high": 160.9
+      "low": 159.5,
+      "high": 161.5
     },
-    "outlook": "下値追及の動きにはなりにくい",
+    "outlook": "FOMC次第で反落も",
     "factors": [
-      "独連銀総裁「来週利上げしても驚くべきことではない」",
-      "テスラ・スペースX 経営統合協議打ち切り",
-      "NY連銀インフレ期待低下"
+      "日本の実質賃金 10カ月連続プラス",
+      "RBA 政策金利を据え置く",
+      "独鉱工業生産 大幅な落ち込み"
     ],
     "events": [
       {
-        "text": "12:30 ◎ (豪) RBA政策金利",
+        "text": "10:30 〇 (中) 11月消費者物価指数",
+        "importance": "medium"
+      },
+      {
+        "text": "18:10 ◎ (ユーロ圏) ラガルドECB総裁講演",
         "importance": "high"
       },
       {
-        "text": "13:30 ◎ (豪) ブロックRBA総裁講演",
+        "text": "28:00 ◎ (米) FOMC政策金利",
+        "importance": "high"
+      },
+      {
+        "text": "28:00 ◎ (米) FOMC経済・政策見通し",
+        "importance": "high"
+      },
+      {
+        "text": "28:30 ◎ (米) ウォーシュFRB議長講演",
         "importance": "high"
       },
       {
@@ -38,7 +50,7 @@
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261208/20261208083803.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261209/20261209082336.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
