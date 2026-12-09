@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:19:20+09:00",
+  "updatedAt": "2026-12-09T22:41:44+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "8日の米国株、4営業日ぶり反発―FOMCの利上げ判断に注目集まる",
-      "link": "https://www.zaikei.co.jp/article/20261209/881297.html",
-      "publishedAt": "2026-12-09T10:09:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は堅調推移",
-      "link": "https://www.zaikei.co.jp/article/20261209/881296.html",
-      "publishedAt": "2026-12-09T10:07:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "「株式」ADR日本株ランキング~全般売り優勢、シカゴは大阪日中比310円安の59620円",
-      "link": "https://www.zaikei.co.jp/article/20261209/881295.html",
-      "publishedAt": "2026-12-09T10:03:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は160円80銭台へ",
-      "link": "https://www.zaikei.co.jp/article/20261209/881288.html",
-      "publishedAt": "2026-12-09T09:33:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落",
-      "link": "https://www.zaikei.co.jp/article/20261209/881287.html",
-      "publishedAt": "2026-12-09T09:32:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "ドル円、一時160.88円まで上昇 昨日高値上抜け",
-      "link": "https://zai.diamond.jp/articles/-/500447",
-      "publishedAt": "2026-12-09T09:24:00+09:00",
+      "title": "欧州外国為替市場概況・22時 ドル円、小安い",
+      "link": "https://zai.diamond.jp/articles/-/500482",
+      "publishedAt": "2026-12-09T22:07:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "【為替】株安はFOMCにどう影響するか?",
-      "link": "https://media.monex.co.jp/articles/-/30669",
-      "publishedAt": "2026-12-09T09:10:00+09:00",
-      "source": "吉田恒の為替デイリー"
+      "title": "欧州外国為替市場概況・20時 ドル円、底堅い",
+      "link": "https://zai.diamond.jp/articles/-/500480",
+      "publishedAt": "2026-12-09T20:08:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "円相場、160円73~74銭 9日午前9時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026120900377&g=eco",
-      "publishedAt": "2026-12-09T09:06:00+09:00",
+      "title": "欧州為替:ドル・円は小高い、米金利は低下",
+      "link": "https://www.zaikei.co.jp/article/20261209/881422.html",
+      "publishedAt": "2026-12-09T20:03:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ビットコイン780万円台を一時回復、FOMCの焦点は2027年の利上げ",
+      "link": "https://crypto-times.jp/news-bitcoin-780man-fomc-2027-dots-1209/",
+      "publishedAt": "2026-12-09T20:00:00+09:00",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "NY為替見通し=ドル円、FOMCで利上げペースとFRB議長の会見に注目",
+      "link": "https://zai.diamond.jp/articles/-/500479",
+      "publishedAt": "2026-12-09T19:34:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "欧州為替:ドル・円は下げづらい、米金利は低下",
+      "link": "https://www.zaikei.co.jp/article/20261209/881421.html",
+      "publishedAt": "2026-12-09T19:10:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "【ドル円予想2026/12/8】米10年債入札に注目!深夜にドル円の流れは変わる?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=5t3QyXYVsuI",
+      "publishedAt": "2026-12-09T18:49:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "欧州為替:ドル・円は底堅い、161円台を維持",
+      "link": "https://www.zaikei.co.jp/article/20261209/881420.html",
+      "publishedAt": "2026-12-09T18:19:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "9日の香港市場概況:ハンセン指数は3日ぶり反落、米FOMC結果公表を控え慎重ムード",
+      "link": "https://www.zaikei.co.jp/article/20261209/881419.html",
+      "publishedAt": "2026-12-09T18:18:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替概況: ドル・円は上げ渋り、午後は161円台",
+      "link": "https://zai.diamond.jp/articles/-/500476",
+      "publishedAt": "2026-12-09T18:14:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ガソリン、前週比1.8円高 補助縮小で8カ月ぶり上げ幅―経産省",
+      "link": "https://www.jiji.com/jc/article?k=2026120901089&g=eco",
+      "publishedAt": "2026-12-09T17:51:00+09:00",
       "source": "時事ドットコム"
     },
     {
-      "title": "日経平均寄り付き:前日比456.14円安の59556.19円",
-      "link": "https://zai.diamond.jp/articles/-/500446",
-      "publishedAt": "2026-12-09T09:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "東京為替:ドル・円は160円70銭台へ持ち直す",
-      "link": "https://www.zaikei.co.jp/article/20261209/881281.html",
-      "publishedAt": "2026-12-09T09:05:00+09:00",
+      "title": "東京為替:ドル・円は上げ渋り、午後は161円台",
+      "link": "https://www.zaikei.co.jp/article/20261209/881413.html",
+      "publishedAt": "2026-12-09T17:25:00+09:00",
       "source": "財経新聞"
-    },
-    {
-      "title": "日経平均は605円安、寄り後は下げ幅拡大",
-      "link": "https://www.zaikei.co.jp/article/20261209/881282.html",
-      "publishedAt": "2026-12-09T09:05:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "ドル円 160.75円付近、SGX日経225先物は59385円でスタート",
-      "link": "https://zai.diamond.jp/articles/-/500444",
-      "publishedAt": "2026-12-09T08:31:00+09:00",
-      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
@@ -401,20 +401,17 @@
     }
   ],
   "fundamental": {
-    "score": 5,
+    "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "8日の米国株、4営業日ぶり反発―FOMCの利上げ判断に注目集まる",
-      "「株式」ADR日本株ランキング~全般売り優勢、シカゴは大阪日中比310円安の59620円",
-      "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落",
       "日本 第3四半期 実質GDP[前期比年率]：結果 -0.8%／予想 -0.1%",
       "日本 第3四半期 実質GDP[前期比]：結果 -0.2%／予想 0.0%"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "東京為替:ドル・円は堅調推移",
-      "東京為替:ドル・円は160円80銭台へ",
-      "ドル円、一時160.88円まで上昇 昨日高値上抜け"
+      "欧州外国為替市場概況・22時 ドル円、小安い",
+      "欧州外国為替市場概況・20時 ドル円、底堅い",
+      "欧州為替:ドル・円は小高い、米金利は低下"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
