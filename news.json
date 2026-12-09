@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-08T23:56:19+09:00",
+  "updatedAt": "2026-12-09T10:19:20+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "ドル円、１６０円台で膠着した展開 ＦＯＭＣの結果待ち＝ＮＹ為替序盤",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lbTZlU2NjY0UtUjNhNHZ0QUxCZGxNOHUwdG1Eb0huM3QxRFN3eXJmZnp2ZlBWVUp1UktJUnlSRXQ5VldjaWp0Mw?oc=5",
-      "pubDate": "2026-12-08T23:28:43+09:00",
-      "source": "みんかぶ FX/為替"
+      "title": "東京為替:ドル・円は堅調推移",
+      "link": "https://www.zaikei.co.jp/article/20261209/881296.html",
+      "pubDate": "2026-12-09T10:07:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "NY外為:円売り・ユーロ買い優勢、リスク回避後退やECB追加利上げ観測",
-      "link": "https://zai.diamond.jp/articles/-/500415",
-      "pubDate": "2026-12-08T23:27:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円のピボットは１６０．５０円付近＝ＮＹ為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5iYm1UY0duLXRacUJjeEpkeUp4cEJRSms1eW5aeGtYaWlRZWcydTRRclowWHFiVzQ3eVlCSFI4ODFTZC12U0d4eg?oc=5",
-      "pubDate": "2026-12-08T23:22:43+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "【NY為替オープニング】FOMCの来年の利上げ見通しに注目、米労働コスト低下、AI関連株反発",
-      "link": "https://zai.diamond.jp/articles/-/500414",
-      "pubDate": "2026-12-08T23:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/8】米10年債入札に注目!深夜にドル円の流れは変わる?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=5t3QyXYVsuI",
-      "pubDate": "2026-12-08T23:12:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "ドル円は160円台後半で小高い、ユーロは対ドルで軟調推移",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jRWcwYldsUzcxNkQtMGZsYmdYOTlzc3NjN2tzS3JmaTlZR29HU2xPVEdmODFkY1hOTjg3cFFta25MQmVCbGt1dDBMTEk2RkdpRTJiNlAzZmJGSnZrLXN4SF9kb1FkNDJUQjZFVmZmTVB4dEIz?oc=5",
-      "pubDate": "2026-12-08T22:25:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、小高い(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVlF5aURjUEU4QU9OczdtZjhVS0dBelBCQU5MR1QzUXNRSXVaai11c2N6SVBYdmJrT3d2UG1SS2FETVg4a2U1UmMwZ1JzaHlBdjBnRTlsemRlRlVKdC1LWDZRWDR6Um5id3NnUkNaUjZCN1dLZU1uYWowOE9RSmZCWlFjRnZRUnc?oc=5",
-      "pubDate": "2026-12-08T22:06:04+09:00",
+      "title": "外為：1ドル160円88銭前後とドル高・円安で推移(株探ニュース)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc08xOUN5TnRCcjdmTHBPNDd2Z2t2UHdMLXZnZi1aVndnTjBTbEpYOGtoaU5saEwxUmk0ZWxFc1NxS0Y5RzdiMF9JYzlobTNPWldsNHFMWHBLTEZxUWJNN1hlRHlORjVSZ3F5VXdHV2w3NWp3Z0ZlVlVlaHJkcEV6OTVaZjA3eWs?oc=5",
+      "pubDate": "2026-12-09T10:01:48+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "欧州外国為替市場概況・22時 ドル円、小高い",
-      "link": "https://zai.diamond.jp/articles/-/500401",
-      "pubDate": "2026-12-08T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル高の動き継続、ドル円一時１６０．７０レベル＝ロンドン為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSdnFpcTdfRTNGTFN1eVpWWE45dnRtYjZNcDlaMWN1TDVHWFUwNklHcloweFBzYVRMbzVMWWU2V1BxVi03ZklGbA?oc=5",
-      "pubDate": "2026-12-08T21:36:43+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル・円は小動き、豪ドルに買戻し｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KSFVzci1pdGQ0Y24xMU1vbVNHSTJWOTZ0NUZqSEdmMGp4SlRfbVFZNkdIdTNxcVl2d2tfajZqNzlZUGlITlo0d0JQX0VkQUJOV3c?oc=5",
-      "pubDate": "2026-12-08T20:07:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ドル円、高止まり(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVZfSWk2Wl9CRGZWXzJsWDVENnpfVUpiVnpQMjAzOFpWaWN1UHZmSHdHU3NPaGR3WjFGX1c0a3FLQ2ZCLXE1YzRHbDMzWVZobXBMdDRsQVJGWFNiamdCeEcxbXM2YUVpUXBhQ09CY0dWeTRKSDZ1bEd2dzhUbGt1WTVqMEFuNms?oc=5",
-      "pubDate": "2026-12-08T20:06:33+09:00",
+      "title": "ドル円仲値、160.98円 三菱UFJ銀行(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMXBOdEZGYzRwSXR3R3d0bTB0anJRN1pDZXdvUTZlckVfbjVfc0VWZ1JjakpoWDk3eExXR0lBY1J4MnByeEdJRlo0ejBRc2JCZVpVaXZZVkROZGc2d0JnQ3BpRVRxbW9XYkE5VDd4Z2QtcE8zdWZ0bC1ta0MyMTRydDdORURzWFE?oc=5",
+      "pubDate": "2026-12-09T09:58:04+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "欧州外国為替市場概況・20時 ドル円、高止まり",
-      "link": "https://zai.diamond.jp/articles/-/500399",
-      "pubDate": "2026-12-08T20:06:00+09:00",
+      "title": "三菱ＵＦＪ銀 ドル円 公表仲値 １６０．９８",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85cWhSWWdscVBncXN1RnZoNG03WEJRbkt5eHRJZ1lYSW1DaUthQ2s1Rlo5UUlWMDg0OWpPdkRHWUwweUgyUlNhcA?oc=5",
+      "pubDate": "2026-12-09T09:56:43+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "東京為替：ドル・円は160円80銭台へ(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUE10N2xVZEg2aHhBRUwxVDhCNGNBWGxPeU9YQzJrNjM1QmVJY0xpYjdZa1dKU0RBUGJ5M2lRdWtLN0dvNVh2cGRWczYxX0tNdXhwSkhTa2hXaVVRZFJ6dWVrR2hGb3FjblNEeld5a3NJQzE0TEsxTF95aDN2eWtrV1cyTC0yVFE?oc=5",
+      "pubDate": "2026-12-09T09:33:46+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "東京為替:ドル・円は160円80銭台へ",
+      "link": "https://www.zaikei.co.jp/article/20261209/881288.html",
+      "pubDate": "2026-12-09T09:33:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル円、一時160.88円まで上昇 昨日高値上抜け",
+      "link": "https://zai.diamond.jp/articles/-/500447",
+      "pubDate": "2026-12-09T09:24:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "FX実践解説、相場分析＆リアルトレード、ドル円などの注目材料（2026年12月8日）",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1N3lGdUw1dG1XVkVFOVRiVTlQd1VjdjNsRGdGZ2t1TmJKeXVNVXlnX1k2QWVmVjlvV2ZDQTF4TnNPUGJrZDNtV29EVnJrY1ZUdGVMNUFJT0FOQndtTktXR0dpVQ?oc=5",
-      "pubDate": "2026-12-08T20:00:00+09:00",
+      "title": "ドル円理論価格 1ドル＝159.88円（前日比+0.46円）",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjUm1Wc25UN2FNdkxoTmFGZU94eTBQQjRJeHFEcElYNGdlaU9RbWdYRmVYQkVIOEZXZjRlZVY1OEVudXpEWW9mRg?oc=5",
+      "pubDate": "2026-12-09T09:15:43+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "【為替】株安はFOMCにどう影響するか?",
+      "link": "https://media.monex.co.jp/articles/-/30669",
+      "pubDate": "2026-12-09T09:10:00+09:00",
+      "source": "吉田恒の為替デイリー"
+    },
+    {
+      "title": "今日のFX予想：ドル円反発 FOMCの注目点は？ 2026/12/9",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZTlY2MTFrbGo5SExKZGdqdFRtZzNsXzdJVlhSbWNQdkZ3bVZKQjdVaE9XdlZVOTBaY1FkWWQtWmcwTDROOHBpc0UyRTR2VXhQN3dzbDhyXzU3SE10bW1hN3o2WQ?oc=5",
+      "pubDate": "2026-12-09T09:08:00+09:00",
       "source": "外為どっとコム"
     },
     {
-      "title": "欧州為替：ドル・円は小動き、豪ドルに買戻し(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWFOUC1kTTlQNDBqSDlNMTg3X3FzUmp6d0NNX3BlcE9tMXhPVldvX2NRemgtaVRUV3pIYkNPdmcwSEJhcTlJSzVyVmpGX2FVOHlOdUxrYnloOWduYWJIUlhPYVUxV0JfRkRsX2tuWTBQTFNLM3RYWVlTeTRGaGFZTmhqaHdOS28?oc=5",
-      "pubDate": "2026-12-08T19:57:25+09:00",
+      "title": "円相場、１６０円７３～７４銭＝９日午前９時現在",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtVDNzcXdlejVQR25TU1lHcWlCUE5lc1VGVTlaV0E3MDA2MUx1bDZVNUV3Rlczb1RwQXFfeW4yQ0tFRWpCZjh5VllNdXNaN1M4N2lqS2s3RExUYjF6UzQybk1XdFBKQdIBa0FVX3lxTE5fblkyRW1OLWlXZDNSNTVBSTFyTkNYNjU2dlZaUXVBSFcxS2pUNmgxZDhlbDhKX1UzLS1KYVVlWUs3eXpIamNWQVRXQzBYY0VVREszM3h5TXhGalFXallVWkhtZWtOdm04QnRB?oc=5",
+      "pubDate": "2026-12-09T09:06:39+09:00",
+      "source": "Infoseek"
+    },
+    {
+      "title": "円相場、160円73~74銭 9日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026120900377&g=eco",
+      "pubDate": "2026-12-09T09:06:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "東京為替：ドル・円は160円70銭台へ持ち直す(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHpCNHo5S3NZd2gxTnVTSWlaRnpJVHk0cFg3dWpBd3NnQklocnp1aDF3SXNGX0VWS05SU19ab2R0WlBJcnkxY1lsOTBicmdXdGxzcVI5RnRwNEJzRFNlNm1ObkZiUE5rZjhKSWhkTFhlV2JRaDVBU0dhRmw2QS1fWTY1M1VidVU?oc=5",
+      "pubDate": "2026-12-09T09:05:01+09:00",
       "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "東京為替:ドル・円は160円70銭台へ持ち直す",
+      "link": "https://www.zaikei.co.jp/article/20261209/881281.html",
+      "pubDate": "2026-12-09T09:05:00+09:00",
+      "source": "財経新聞"
     }
   ]
 }

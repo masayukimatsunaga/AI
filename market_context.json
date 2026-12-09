@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:56:19+09:00",
+  "updatedAt": "2026-12-09T10:19:20+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,75 +12,75 @@
   },
   "news": [
     {
-      "title": "FRB、9日に追加利上げへ―市場は春までにもう1回を予想",
-      "link": "https://www.zaikei.co.jp/article/20261208/881219.html",
-      "publishedAt": "2026-12-08T23:48:00+09:00",
+      "title": "8日の米国株、4営業日ぶり反発―FOMCの利上げ判断に注目集まる",
+      "link": "https://www.zaikei.co.jp/article/20261209/881297.html",
+      "publishedAt": "2026-12-09T10:09:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "NY外為:円売り・ユーロ買い優勢、リスク回避後退やECB追加利上げ観測",
-      "link": "https://zai.diamond.jp/articles/-/500415",
-      "publishedAt": "2026-12-08T23:27:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【NY為替オープニング】FOMCの来年の利上げ見通しに注目、米労働コスト低下、AI関連株反発",
-      "link": "https://zai.diamond.jp/articles/-/500414",
-      "publishedAt": "2026-12-08T23:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/8】米10年債入札に注目!深夜にドル円の流れは変わる?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=5t3QyXYVsuI",
-      "publishedAt": "2026-12-08T23:12:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "【市場反応】米週次ADP雇用統計は伸び鈍化、ドル下げ渋る",
-      "link": "https://zai.diamond.jp/articles/-/500411",
-      "publishedAt": "2026-12-08T23:01:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米ADP民間雇用者数、週平均9000人増加 11月21日までの4週間",
-      "link": "https://fx.minkabu.jp/news/386562",
-      "publishedAt": "2026-12-08T22:34:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "【速報】米・週次ADP雇用統計は+0.9万人",
-      "link": "https://zai.diamond.jp/articles/-/500406",
-      "publishedAt": "2026-12-08T22:16:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、小高い",
-      "link": "https://zai.diamond.jp/articles/-/500401",
-      "publishedAt": "2026-12-08T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【まもなく】米・週次ADP雇用統計の発表です(日本時間22:15)",
-      "link": "https://zai.diamond.jp/articles/-/500400",
-      "publishedAt": "2026-12-08T22:00:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ドル円、高止まり",
-      "link": "https://zai.diamond.jp/articles/-/500399",
-      "publishedAt": "2026-12-08T20:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替:ドル・円は小動き、豪ドルに買戻し",
-      "link": "https://www.zaikei.co.jp/article/20261208/881212.html",
-      "publishedAt": "2026-12-08T19:57:00+09:00",
+      "title": "東京為替:ドル・円は堅調推移",
+      "link": "https://www.zaikei.co.jp/article/20261209/881296.html",
+      "publishedAt": "2026-12-09T10:07:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "NY為替見通し=ドル円、FOMC前の持ち高調整が中心か",
-      "link": "https://zai.diamond.jp/articles/-/500397",
-      "publishedAt": "2026-12-08T19:34:00+09:00",
+      "title": "「株式」ADR日本株ランキング~全般売り優勢、シカゴは大阪日中比310円安の59620円",
+      "link": "https://www.zaikei.co.jp/article/20261209/881295.html",
+      "publishedAt": "2026-12-09T10:03:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は160円80銭台へ",
+      "link": "https://www.zaikei.co.jp/article/20261209/881288.html",
+      "publishedAt": "2026-12-09T09:33:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落",
+      "link": "https://www.zaikei.co.jp/article/20261209/881287.html",
+      "publishedAt": "2026-12-09T09:32:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル円、一時160.88円まで上昇 昨日高値上抜け",
+      "link": "https://zai.diamond.jp/articles/-/500447",
+      "publishedAt": "2026-12-09T09:24:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【為替】株安はFOMCにどう影響するか?",
+      "link": "https://media.monex.co.jp/articles/-/30669",
+      "publishedAt": "2026-12-09T09:10:00+09:00",
+      "source": "吉田恒の為替デイリー"
+    },
+    {
+      "title": "円相場、160円73~74銭 9日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026120900377&g=eco",
+      "publishedAt": "2026-12-09T09:06:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "日経平均寄り付き:前日比456.14円安の59556.19円",
+      "link": "https://zai.diamond.jp/articles/-/500446",
+      "publishedAt": "2026-12-09T09:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "東京為替:ドル・円は160円70銭台へ持ち直す",
+      "link": "https://www.zaikei.co.jp/article/20261209/881281.html",
+      "publishedAt": "2026-12-09T09:05:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "日経平均は605円安、寄り後は下げ幅拡大",
+      "link": "https://www.zaikei.co.jp/article/20261209/881282.html",
+      "publishedAt": "2026-12-09T09:05:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル円 160.75円付近、SGX日経225先物は59385円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/500444",
+      "publishedAt": "2026-12-09T08:31:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -257,6 +257,32 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2026-12-10T08:50:00+09:00",
+      "dateLabel": "12/10",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 景況判断BSI大企業全産業[前期比]",
+      "result": "",
+      "forecast": "",
+      "previous": "5.3",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-10T08:50:00+09:00",
+      "dateLabel": "12/10",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 景況判断BSI大企業製造業[前期比]",
+      "result": "",
+      "forecast": "",
+      "previous": "7.6",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-10T22:30:00+09:00",
       "dateLabel": "12/10",
       "timeLabel": "22:30",
@@ -309,6 +335,32 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2026-12-10T22:30:00+09:00",
+      "dateLabel": "12/10",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11/29 - 12/05 新規失業保険申請件数",
+      "result": "",
+      "forecast": "19.4万件",
+      "previous": "18.1万件",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-10T22:30:00+09:00",
+      "dateLabel": "12/10",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11/22 - 11/28 失業保険継続受給者数",
+      "result": "",
+      "forecast": "170.6万件",
+      "previous": "173.0万件",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-14T08:50:00+09:00",
       "dateLabel": "12/14",
       "timeLabel": "08:50",
@@ -346,72 +398,23 @@
       "forecast": "",
       "previous": "",
       "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-16T22:30:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 5,
-      "title": "11月 小売売上高 [自動車除くコア・前月比]",
-      "result": "",
-      "forecast": "",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-16T23:15:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "23:15",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 鉱工業生産指数 [前月比]",
-      "result": "",
-      "forecast": "",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-16T23:15:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "23:15",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 鉱工業生産指数 [設備稼働率]",
-      "result": "",
-      "forecast": "",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-16T23:45:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "23:45",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 5,
-      "title": "12月 製造業PMI（購買担当者景気指数・速報値）",
-      "result": "",
-      "forecast": "",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 2,
+    "score": 5,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
+      "8日の米国株、4営業日ぶり反発―FOMCの利上げ判断に注目集まる",
+      "「株式」ADR日本株ランキング~全般売り優勢、シカゴは大阪日中比310円安の59620円",
+      "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落",
       "日本 第3四半期 実質GDP[前期比年率]：結果 -0.8%／予想 -0.1%",
       "日本 第3四半期 実質GDP[前期比]：結果 -0.2%／予想 0.0%"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "FRB、9日に追加利上げへ―市場は春までにもう1回を予想",
-      "NY外為:円売り・ユーロ買い優勢、リスク回避後退やECB追加利上げ観測",
-      "【NY為替オープニング】FOMCの来年の利上げ見通しに注目、米労働コスト低下、AI関連株反発"
+      "東京為替:ドル・円は堅調推移",
+      "東京為替:ドル・円は160円80銭台へ",
+      "ドル円、一時160.88円まで上昇 昨日高値上抜け"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
