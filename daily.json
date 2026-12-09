@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:33:24+09:00",
+  "updatedAt": "2026-12-09T20:03:58+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -54,23 +54,19 @@
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "FX個人投資家、ドル円の161.00円にかけて売りオーダーを設定",
-    "sourceTitle": "FX個人投資家、ドル円の161.00円にかけて売りオーダーを設定　今日の外為注文情報　2026/12/8 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/08/171715",
-    "publishedAt": "2026-12-08T17:17:15+09:00",
-    "createdAt": "2026-12-08T17:10:00+09:00",
-    "summary": "現行水準の上側では160.700円、160.750円、160.800円、160.850円、160.900円、160.950円、161.000円に売りオーダーが観測される。一方、下方向では160.000円に買いオーダーが観測される。",
+    "headline": "ドル円の161.35円付近に売り散見、個人投資家はイベント前で様子見ムード強い",
+    "sourceTitle": "ドル円の161.35円付近に売り散見、個人投資家はイベント前で様子見ムード強い　今日の外為注文情報　2026/12/9 17:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/09/171538",
+    "publishedAt": "2026-12-09T17:15:38+09:00",
+    "createdAt": "2026-12-09T17:10:00+09:00",
+    "summary": "現行水準の上側では161.350円、161.400円、161.500円に売りオーダーが観測される。一方、下方向では161.150円に買いオーダーが散見される。",
     "sellLevels": [
-      160.7,
-      160.75,
-      160.8,
-      160.85,
-      160.9,
-      160.95,
-      161.0
+      161.35,
+      161.4,
+      161.5
     ],
     "buyLevels": [],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261208/20261208171124.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261209/20261209170730.png",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
