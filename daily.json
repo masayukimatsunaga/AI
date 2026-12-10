@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:03:58+09:00",
+  "updatedAt": "2026-12-10T10:26:23+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,48 +9,40 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "FOMC 利上げは織り込み済み ドットチャートに注目集まる",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜FOMC 利上げは織り込み済み ドットチャートに注目集まる」 外為どっとコム トゥデイ 2026年12月9日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/09/083000",
-    "publishedAt": "2026-12-09T08:30:00+09:00",
-    "createdAt": "2026-12-09T08:30:00+09:00",
+    "headline": "FOMC通過で関心は「次の利上げ時期」へ　米CPIはコアに注目",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜FOMC通過で関心は「次の利上げ時期」へ　米CPIはコアに注目」 外為どっとコム トゥデイ 2026年12月10日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/10/083604",
+    "publishedAt": "2026-12-10T08:36:04+09:00",
+    "createdAt": "2026-12-10T08:30:00+09:00",
     "forecastRange": {
-      "low": 159.5,
-      "high": 161.5
+      "low": 160.4,
+      "high": 161.9
     },
-    "outlook": "FOMC次第で反落も",
+    "outlook": "カギはコアCPI",
     "factors": [
-      "日本の実質賃金 10カ月連続プラス",
-      "RBA 政策金利を据え置く",
-      "独鉱工業生産 大幅な落ち込み"
+      "中国CPI 伸びが鈍化",
+      "日銀総裁答弁",
+      "FOMC 予想通りの利上げ"
     ],
     "events": [
       {
-        "text": "10:30 〇 (中) 11月消費者物価指数",
+        "text": "22:30 ◎ (米) 11月消費者物価指数",
+        "importance": "high"
+      },
+      {
+        "text": "22:30 ◎ (米) 11月消費者物価指数・コア",
+        "importance": "high"
+      },
+      {
+        "text": "22:30 〇 (米) 新規失業保険申請件数",
         "importance": "medium"
-      },
-      {
-        "text": "18:10 ◎ (ユーロ圏) ラガルドECB総裁講演",
-        "importance": "high"
-      },
-      {
-        "text": "28:00 ◎ (米) FOMC政策金利",
-        "importance": "high"
-      },
-      {
-        "text": "28:00 ◎ (米) FOMC経済・政策見通し",
-        "importance": "high"
-      },
-      {
-        "text": "28:30 ◎ (米) ウォーシュFRB議長講演",
-        "importance": "high"
       },
       {
         "text": "※時間は日本時間での表示になります。 ※「注目の経済指標」「注目のイベント」は注目度が高い順に「◎」「○」「無印」で表示しております。 ※発表時刻は予告なく変更される場合があります。また、予定一覧は信憑性の高いと思われる情報を元にまとめておりますが、内容の正確性を保証するものではございませんので、事前にご留意くださいますようお願いいたします。",
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261209/20261209082336.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261210/20261210082723.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
