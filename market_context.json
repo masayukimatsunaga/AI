@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:38:56+09:00",
+  "updatedAt": "2026-12-11T05:17:57+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,144 +12,79 @@
   },
   "news": [
     {
-      "title": "東京為替:ドル・円は底堅い、161円台を維持",
-      "link": "https://www.zaikei.co.jp/article/20261210/881595.html",
-      "publishedAt": "2026-12-10T13:25:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "後場の日経平均は526円高でスタート、ソフトバンクGやメイコーなどが上昇",
-      "link": "https://www.zaikei.co.jp/article/20261210/881593.html",
-      "publishedAt": "2026-12-10T13:16:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "ドル円 160.75円OP前後で下げ渋り、複数の大きめOP観測161円前後で動き滞るか",
-      "link": "https://zai.diamond.jp/articles/-/500546",
-      "publishedAt": "2026-12-10T12:52:00+09:00",
+      "title": "[通貨オプション]OP売り優勢、円安進行も",
+      "link": "https://zai.diamond.jp/articles/-/500599",
+      "publishedAt": "2026-12-11T04:44:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "FRB利上げも米株は横ばい、半導体が支え|今夜はCPIに警戒",
-      "link": "https://crypto-times.jp/news-fed-hike-nikkei-cpi-20261210/",
-      "publishedAt": "2026-12-10T12:40:00+09:00",
-      "source": "CRYPTO TIMES"
-    },
-    {
-      "title": "日経平均午前281円高 玉虫色のFOMC、「リリーフラリー」は不発",
-      "link": "https://www.nikkei.com/article/DGXZQOUB1008WTQ6A211C2000000/",
-      "publishedAt": "2026-12-10T12:34:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "日経平均後場寄り付き:前日比526.34円高の59881.33円",
-      "link": "https://zai.diamond.jp/articles/-/500544",
-      "publishedAt": "2026-12-10T12:32:00+09:00",
+      "title": "NY外為:ドル買い根強い、ユーロやポンドが日中安値更新、株安で円買いも",
+      "link": "https://zai.diamond.jp/articles/-/500597",
+      "publishedAt": "2026-12-11T04:19:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "日経平均は反発、FOMC通過で買い先行も米株先物安で伸び悩む/後場の投資戦略",
-      "link": "https://www.zaikei.co.jp/article/20261210/881573.html",
-      "publishedAt": "2026-12-10T12:27:00+09:00",
+      "title": "ニューヨーク外国為替市場概況・4時 ユーロ円、弱含み",
+      "link": "https://zai.diamond.jp/articles/-/500595",
+      "publishedAt": "2026-12-11T04:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・2時 ドル円、伸び悩み",
+      "link": "https://zai.diamond.jp/articles/-/500588",
+      "publishedAt": "2026-12-11T02:09:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為:ドル・円反落、ドル買い一服",
+      "link": "https://zai.diamond.jp/articles/-/500587",
+      "publishedAt": "2026-12-11T02:04:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為:ドル・円強含み、FRBの追加利上げ観測根強く",
+      "link": "https://zai.diamond.jp/articles/-/500586",
+      "publishedAt": "2026-12-11T01:10:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【NY為替オープニング】米CPI予想通りも追加利上げ観測根強い、米中貿易休戦延長でドル・円上昇",
+      "link": "https://zai.diamond.jp/articles/-/500584",
+      "publishedAt": "2026-12-11T00:17:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
+      "link": "https://zai.diamond.jp/articles/-/500583",
+      "publishedAt": "2026-12-11T00:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【市場反応】トランプ米大統領、中国との貿易休戦延長へ、米長期金利上昇でドル・円続伸",
+      "link": "https://zai.diamond.jp/articles/-/500582",
+      "publishedAt": "2026-12-10T23:57:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ドル買い優勢、ユーロドルは1.08ドルに迫る 米金利が上昇",
+      "link": "https://zai.diamond.jp/articles/-/500581",
+      "publishedAt": "2026-12-10T23:41:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "米11月CPI、前月比0.1%低下―ガソリン急落で前年比は3.7%",
+      "link": "https://www.zaikei.co.jp/article/20261210/881684.html",
+      "publishedAt": "2026-12-10T23:37:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "後場に注目すべき3つのポイント~FOMC通過で買い先行も米株先物安で伸び悩む",
-      "link": "https://www.zaikei.co.jp/article/20261210/881572.html",
-      "publishedAt": "2026-12-10T12:24:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "日経平均は反発、FOMC通過で買い先行も米株先物安で伸び悩む/ランチタイムコメント",
-      "link": "https://www.zaikei.co.jp/article/20261210/881571.html",
-      "publishedAt": "2026-12-10T12:13:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "円相場、161円04~05銭 10日正午現在",
-      "link": "https://www.jiji.com/jc/article?k=2026121000708&g=eco",
-      "publishedAt": "2026-12-10T12:10:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "東京為替:ドル・円は底堅い、値を戻す展開",
-      "link": "https://www.zaikei.co.jp/article/20261210/881566.html",
-      "publishedAt": "2026-12-10T12:06:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "日経平均前場引け:前日比281.78円高の59636.77円",
-      "link": "https://zai.diamond.jp/articles/-/500538",
-      "publishedAt": "2026-12-10T11:33:00+09:00",
+      "title": "NY外為:ドル一段高、来年1月のFRB追加利上げ観測強まる",
+      "link": "https://zai.diamond.jp/articles/-/500580",
+      "publishedAt": "2026-12-10T23:26:00+09:00",
       "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-10T00:00:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 中古住宅販売件数",
-      "result": "349.0万件",
-      "forecast": "369.0万件",
-      "previous": "375.0万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T00:00:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "10月 卸売在庫[前月比]",
-      "result": "1.0%",
-      "forecast": "0.9%",
-      "previous": "0.9%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T00:30:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/28 - 12/04 原油在庫[前週比]",
-      "result": "236.1万バレル",
-      "forecast": "",
-      "previous": "328.8万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T00:30:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/28 - 12/04 ガソリン在庫[前週比]",
-      "result": "441.5万バレル",
-      "forecast": "",
-      "previous": "113.8万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T00:30:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/28 - 12/04 留出油在庫[前週比]",
-      "result": "589.4万バレル",
-      "forecast": "",
-      "previous": "119.3万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-10T04:00:00+09:00",
       "dateLabel": "12/9",
@@ -201,9 +136,7 @@
       "forecast": "",
       "previous": "7.6",
       "url": "https://nikkei225jp.com/schedule/"
-    }
-  ],
-  "upcomingIndicators": [
+    },
     {
       "scheduledAt": "2026-12-10T22:30:00+09:00",
       "dateLabel": "12/10",
@@ -212,8 +145,8 @@
       "country": "米国",
       "importance": 4,
       "title": "11月 消費者物価指数（CPI）[前月比]",
-      "result": "",
-      "forecast": "0.1%",
+      "result": "-0.1%",
+      "forecast": "-0.1%",
       "previous": "0.4%",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -225,7 +158,7 @@
       "country": "米国",
       "importance": 4,
       "title": "11月 消費者物価指数（CPIコア指数）[前月比]",
-      "result": "",
+      "result": "0.2%",
       "forecast": "0.2%",
       "previous": "0.3%",
       "url": "https://nikkei225jp.com/schedule/"
@@ -238,7 +171,7 @@
       "country": "米国",
       "importance": 4,
       "title": "11月 消費者物価指数（CPI）[前年比]",
-      "result": "",
+      "result": "3.7%",
       "forecast": "3.7%",
       "previous": "",
       "url": "https://nikkei225jp.com/schedule/"
@@ -251,7 +184,7 @@
       "country": "米国",
       "importance": 4,
       "title": "11月 消費者物価指数（CPIコア指数）[前年比]",
-      "result": "",
+      "result": "2.9%",
       "forecast": "2.9%",
       "previous": "",
       "url": "https://nikkei225jp.com/schedule/"
@@ -264,7 +197,7 @@
       "country": "米国",
       "importance": 3,
       "title": "11/29 - 12/05 新規失業保険申請件数",
-      "result": "",
+      "result": "19.3万件",
       "forecast": "19.4万件",
       "previous": "18.1万件",
       "url": "https://nikkei225jp.com/schedule/"
@@ -277,11 +210,13 @@
       "country": "米国",
       "importance": 3,
       "title": "11/22 - 11/28 失業保険継続受給者数",
-      "result": "",
+      "result": "166.1万件",
       "forecast": "170.6万件",
       "previous": "173.0万件",
       "url": "https://nikkei225jp.com/schedule/"
-    },
+    }
+  ],
+  "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-14T08:50:00+09:00",
       "dateLabel": "12/14",
@@ -291,7 +226,7 @@
       "importance": 4,
       "title": "第4四半期 日銀短観（大企業製造業・業況判断）",
       "result": "",
-      "forecast": "",
+      "forecast": "26.0",
       "previous": "24.0",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -304,7 +239,7 @@
       "importance": 4,
       "title": "第4四半期 日銀短観（大企業非製造業・業況判断）",
       "result": "",
-      "forecast": "",
+      "forecast": "35.0",
       "previous": "35.0",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -317,8 +252,8 @@
       "importance": 5,
       "title": "11月 小売売上高[前月比]",
       "result": "",
-      "forecast": "",
-      "previous": "",
+      "forecast": "0.0%",
+      "previous": "0.2%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -330,8 +265,8 @@
       "importance": 5,
       "title": "11月 小売売上高（自動車除くコア）[前月比]",
       "result": "",
-      "forecast": "",
-      "previous": "",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -343,8 +278,8 @@
       "importance": 4,
       "title": "11月 鉱工業生産指数[前月比]",
       "result": "",
-      "forecast": "",
-      "previous": "",
+      "forecast": "0.0%",
+      "previous": "-0.4%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -356,8 +291,8 @@
       "importance": 4,
       "title": "11月 設備稼働率",
       "result": "",
-      "forecast": "",
-      "previous": "",
+      "forecast": "76.7%",
+      "previous": "76.4%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -370,7 +305,7 @@
       "title": "12月 製造業PMI（購買担当者景気指数）",
       "result": "",
       "forecast": "",
-      "previous": "",
+      "previous": "53.8",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -383,7 +318,7 @@
       "title": "12月 サービス業PMI（購買担当者景気指数）",
       "result": "",
       "forecast": "",
-      "previous": "",
+      "previous": "53.8",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -396,20 +331,7 @@
       "title": "12月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）",
       "result": "",
       "forecast": "",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-17T22:30:00+09:00",
-      "dateLabel": "12/17",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "12月 フィラデルフィア連銀景況指数",
-      "result": "",
-      "forecast": "",
-      "previous": "",
+      "previous": "53.7",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -422,23 +344,37 @@
       "title": "11月 中古住宅販売成約指数 [前月比]",
       "result": "",
       "forecast": "",
-      "previous": "",
+      "previous": "-4.7%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-18T22:30:00+09:00",
+      "dateLabel": "12/18",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "第3四半期 経常収支",
+      "result": "",
+      "forecast": "",
+      "previous": "-2460億ドル",
       "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": -3,
-    "label": "ドル安・円高材料が優勢",
-    "upFactors": [],
-    "downFactors": [
-      "後場の日経平均は526円高でスタート、ソフトバンクGやメイコーなどが上昇",
-      "日経平均午前281円高 玉虫色のFOMC、「リリーフラリー」は不発",
-      "日経平均後場寄り付き:前日比526.34円高の59881.33円"
+    "score": 4,
+    "label": "ドル高・円安材料が優勢",
+    "upFactors": [
+      "[通貨オプション]OP売り優勢、円安進行も",
+      "【NY為替オープニング】米CPI予想通りも追加利上げ観測根強い、米中貿易休戦延長でドル・円上昇",
+      "米国 11/29 - 12/05 新規失業保険申請件数：結果 19.3万件／予想 19.4万件",
+      "米国 11/22 - 11/28 失業保険継続受給者数：結果 166.1万件／予想 170.6万件"
     ],
+    "downFactors": [],
     "neutralFactors": [
-      "東京為替:ドル・円は底堅い、161円台を維持",
-      "ドル円 160.75円OP前後で下げ渋り、複数の大きめOP観測161円前後で動き滞るか",
-      "FRB利上げも米株は横ばい、半導体が支え|今夜はCPIに警戒"
+      "NY外為:ドル買い根強い、ユーロやポンドが日中安値更新、株安で円買いも",
+      "ニューヨーク外国為替市場概況・4時 ユーロ円、弱含み",
+      "ニューヨーク外国為替市場概況・2時 ドル円、伸び悩み"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
