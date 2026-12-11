@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:16:07+09:00",
+  "updatedAt": "2026-12-11T20:28:28+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,32 +9,23 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "FOMC通過で関心は「次の利上げ時期」へ　米CPIはコアに注目",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜FOMC通過で関心は「次の利上げ時期」へ　米CPIはコアに注目」 外為どっとコム トゥデイ 2026年12月10日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/10/083604",
-    "publishedAt": "2026-12-10T08:36:04+09:00",
-    "createdAt": "2026-12-10T08:30:00+09:00",
+    "headline": "連続利上げを巡り投票権有する4名のFED高官発言に注目",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜連続利上げを巡り投票権有する4名のFED高官発言に注目」 外為どっとコム トゥデイ 2026年12月11日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/11/083644",
+    "publishedAt": "2026-12-11T08:36:44+09:00",
+    "createdAt": "2026-12-11T08:30:00+09:00",
     "forecastRange": {
-      "low": 160.4,
-      "high": 161.9
+      "low": 160.9,
+      "high": 162.3
     },
-    "outlook": "カギはコアCPI",
+    "outlook": "東京時間は上値が重い",
     "factors": [
-      "中国CPI 伸びが鈍化",
-      "日銀総裁答弁",
-      "FOMC 予想通りの利上げ"
+      "日本企業物価指数 予想を上回る",
+      "米CPI予想に一致"
     ],
     "events": [
       {
-        "text": "22:30 ◎ (米) 11月消費者物価指数",
-        "importance": "high"
-      },
-      {
-        "text": "22:30 ◎ (米) 11月消費者物価指数・コア",
-        "importance": "high"
-      },
-      {
-        "text": "22:30 〇 (米) 新規失業保険申請件数",
+        "text": "16:00 〇 (英) 10月GDP",
         "importance": "medium"
       },
       {
@@ -42,7 +33,7 @@
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261210/20261210082723.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261211/20261211082934.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
