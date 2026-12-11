@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:17:57+09:00",
+  "updatedAt": "2026-12-11T19:38:19+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,105 +12,79 @@
   },
   "news": [
     {
-      "title": "[通貨オプション]OP売り優勢、円安進行も",
-      "link": "https://zai.diamond.jp/articles/-/500599",
-      "publishedAt": "2026-12-11T04:44:00+09:00",
-      "source": "ザイFX！"
+      "title": "欧州株、3月以来の大幅下落-AI懸念にFRBの利上げ観測拡大が拍車 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnVGdFZsa2Q2aWVYbjdVRkZ5c09nUnVfallkcmdoQVFVcXM1REQxTmI0RVB2ZERaaGdHcmgzcncxVFpvZElNaVVwUl9uYWQ0Z3lhODFaTmNVdE1XTFc5S3J4VUNHZG85T1dhUURVZTBiTktfNml2ZUtFRTlROW1WWC1rSFktNU1kRUJUWkpB?oc=5",
+      "publishedAt": "2026-12-11T19:32:00+09:00",
+      "source": "Google"
     },
     {
-      "title": "NY外為:ドル買い根強い、ユーロやポンドが日中安値更新、株安で円買いも",
-      "link": "https://zai.diamond.jp/articles/-/500597",
-      "publishedAt": "2026-12-11T04:19:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・4時 ユーロ円、弱含み",
-      "link": "https://zai.diamond.jp/articles/-/500595",
-      "publishedAt": "2026-12-11T04:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・2時 ドル円、伸び悩み",
-      "link": "https://zai.diamond.jp/articles/-/500588",
-      "publishedAt": "2026-12-11T02:09:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ドル・円反落、ドル買い一服",
-      "link": "https://zai.diamond.jp/articles/-/500587",
-      "publishedAt": "2026-12-11T02:04:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ドル・円強含み、FRBの追加利上げ観測根強く",
-      "link": "https://zai.diamond.jp/articles/-/500586",
-      "publishedAt": "2026-12-11T01:10:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【NY為替オープニング】米CPI予想通りも追加利上げ観測根強い、米中貿易休戦延長でドル・円上昇",
-      "link": "https://zai.diamond.jp/articles/-/500584",
-      "publishedAt": "2026-12-11T00:17:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
-      "link": "https://zai.diamond.jp/articles/-/500583",
-      "publishedAt": "2026-12-11T00:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【市場反応】トランプ米大統領、中国との貿易休戦延長へ、米長期金利上昇でドル・円続伸",
-      "link": "https://zai.diamond.jp/articles/-/500582",
-      "publishedAt": "2026-12-10T23:57:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル買い優勢、ユーロドルは1.08ドルに迫る 米金利が上昇",
-      "link": "https://zai.diamond.jp/articles/-/500581",
-      "publishedAt": "2026-12-10T23:41:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米11月CPI、前月比0.1%低下―ガソリン急落で前年比は3.7%",
-      "link": "https://www.zaikei.co.jp/article/20261210/881684.html",
-      "publishedAt": "2026-12-10T23:37:00+09:00",
+      "title": "欧州為替:ドル・円は下げ渋り、ドル売りは継続",
+      "link": "https://www.zaikei.co.jp/article/20261211/881915.html",
+      "publishedAt": "2026-12-11T19:19:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "NY外為:ドル一段高、来年1月のFRB追加利上げ観測強まる",
-      "link": "https://zai.diamond.jp/articles/-/500580",
-      "publishedAt": "2026-12-10T23:26:00+09:00",
+      "title": "ドル円 161円割れ、前日ドル高の反動続く",
+      "link": "https://zai.diamond.jp/articles/-/500646",
+      "publishedAt": "2026-12-11T18:16:00+09:00",
       "source": "ザイFX！"
+    },
+    {
+      "title": "欧州為替:ドル・円は続落、ドル全面安",
+      "link": "https://www.zaikei.co.jp/article/20261211/881914.html",
+      "publishedAt": "2026-12-11T18:16:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替概況:ドル・円は反落、夕方にかけて下げ幅拡大",
+      "link": "https://zai.diamond.jp/articles/-/500645",
+      "publishedAt": "2026-12-11T18:08:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【ドル円予想2026/12/10】注目の米CPI!鈍化でもドル売りは限定的?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=dXVjmrHDEEE",
+      "publishedAt": "2026-12-11T17:35:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "【ドル円予想2026/12/11】日銀は来年7月までの政策金利2.0%達成に自信あり?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=e1NQR02_1M4",
+      "publishedAt": "2026-12-11T17:30:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "欧米為替見通し:ドル・円は底堅い値動きか、円買い先行もドル買い地合いは変わらず",
+      "link": "https://www.zaikei.co.jp/article/20261211/881903.html",
+      "publishedAt": "2026-12-11T17:25:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "外為17時 円相場、反落 161円台前半 米利上げ観測が重荷",
+      "link": "https://www.nikkei.com/article/DGXZQOFL115W00R11C26A2000000/",
+      "publishedAt": "2026-12-11T17:24:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は反落、夕方にかけて下げ幅拡大",
+      "link": "https://www.zaikei.co.jp/article/20261211/881902.html",
+      "publishedAt": "2026-12-11T17:16:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "円相場、161円21~22銭 11日午後5時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026121101148&g=eco",
+      "publishedAt": "2026-12-11T17:11:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "東京為替:ドル・円は反落、ドル買い一服",
+      "link": "https://www.zaikei.co.jp/article/20261211/881893.html",
+      "publishedAt": "2026-12-11T16:17:00+09:00",
+      "source": "財経新聞"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-10T04:00:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "28:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 5,
-      "title": "12月 FRB政策金利（上限金利）",
-      "result": "4.25%",
-      "forecast": "4.25%",
-      "previous": "4.0%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T04:00:00+09:00",
-      "dateLabel": "12/9",
-      "timeLabel": "28:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 5,
-      "title": "12月 FRB政策金利（下限金利）",
-      "result": "4.0%",
-      "forecast": "4.0%",
-      "previous": "3.75%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-10T08:50:00+09:00",
       "dateLabel": "12/10",
@@ -236,11 +210,76 @@
       "timeLabel": "08:50",
       "countryCode": "jp",
       "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 日銀短観（大企業製造業・先行き）",
+      "result": "",
+      "forecast": "23.0",
+      "previous": "21.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
       "importance": 4,
       "title": "第4四半期 日銀短観（大企業非製造業・業況判断）",
       "result": "",
       "forecast": "35.0",
       "previous": "35.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 日銀短観（大企業非製造業・先行き）",
+      "result": "",
+      "forecast": "31.0",
+      "previous": "30.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 日銀短観（大企業全産業・設備投資）",
+      "result": "",
+      "forecast": "11.4%",
+      "previous": "11.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T13:30:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "13:30",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "10月 設備稼働率[前月比]",
+      "result": "",
+      "forecast": "",
+      "previous": "1.6%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T13:30:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "13:30",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "10月 鉱工業生産[前年比]",
+      "result": "",
+      "forecast": "-1.1%",
+      "previous": "-1.1%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -335,6 +374,32 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2026-12-17T22:30:00+09:00",
+      "dateLabel": "12/17",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 フィラデルフィア連銀景況指数",
+      "result": "",
+      "forecast": "",
+      "previous": "6.3",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-18T00:00:00+09:00",
+      "dateLabel": "12/17",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 中古住宅販売成約指数[前月比]",
+      "result": "",
+      "forecast": "",
+      "previous": "-4.7%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-18T00:00:00+09:00",
       "dateLabel": "12/18",
       "timeLabel": "00:00",
@@ -362,19 +427,18 @@
     }
   ],
   "fundamental": {
-    "score": 4,
+    "score": 3,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "[通貨オプション]OP売り優勢、円安進行も",
-      "【NY為替オープニング】米CPI予想通りも追加利上げ観測根強い、米中貿易休戦延長でドル・円上昇",
+      "ドル円 161円割れ、前日ドル高の反動続く",
       "米国 11/29 - 12/05 新規失業保険申請件数：結果 19.3万件／予想 19.4万件",
       "米国 11/22 - 11/28 失業保険継続受給者数：結果 166.1万件／予想 170.6万件"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "NY外為:ドル買い根強い、ユーロやポンドが日中安値更新、株安で円買いも",
-      "ニューヨーク外国為替市場概況・4時 ユーロ円、弱含み",
-      "ニューヨーク外国為替市場概況・2時 ドル円、伸び悩み"
+      "欧州株、3月以来の大幅下落-AI懸念にFRBの利上げ観測拡大が拍車 - Bloomberg.com",
+      "欧州為替:ドル・円は下げ渋り、ドル売りは継続",
+      "欧州為替:ドル・円は続落、ドル全面安"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
