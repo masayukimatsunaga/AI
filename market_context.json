@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:38:19+09:00",
+  "updatedAt": "2026-12-12T12:46:01+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,184 +12,79 @@
   },
   "news": [
     {
-      "title": "欧州株、3月以来の大幅下落-AI懸念にFRBの利上げ観測拡大が拍車 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnVGdFZsa2Q2aWVYbjdVRkZ5c09nUnVfallkcmdoQVFVcXM1REQxTmI0RVB2ZERaaGdHcmgzcncxVFpvZElNaVVwUl9uYWQ0Z3lhODFaTmNVdE1XTFc5S3J4VUNHZG85T1dhUURVZTBiTktfNml2ZUtFRTlROW1WWC1rSFktNU1kRUJUWkpB?oc=5",
-      "publishedAt": "2026-12-11T19:32:00+09:00",
-      "source": "Google"
+      "title": "【円安時代の海外旅行、近場アジアに人気】HISは今期24%営業増益へ、大韓航空との協業で地方需要を開拓",
+      "link": "https://kabu-ir.com/article/522263078.html",
+      "publishedAt": "2026-12-12T11:00:00+09:00",
+      "source": "日本インタビュ新聞"
     },
     {
-      "title": "欧州為替:ドル・円は下げ渋り、ドル売りは継続",
-      "link": "https://www.zaikei.co.jp/article/20261211/881915.html",
-      "publishedAt": "2026-12-11T19:19:00+09:00",
+      "title": "NY金:小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
+      "link": "https://www.zaikei.co.jp/article/20261212/881943.html",
+      "publishedAt": "2026-12-12T08:50:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ドル円 161円割れ、前日ドル高の反動続く",
-      "link": "https://zai.diamond.jp/articles/-/500646",
-      "publishedAt": "2026-12-11T18:16:00+09:00",
+      "title": "NY金先物は小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
+      "link": "https://zai.diamond.jp/articles/-/500676",
+      "publishedAt": "2026-12-12T07:40:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "欧州為替:ドル・円は続落、ドル全面安",
-      "link": "https://www.zaikei.co.jp/article/20261211/881914.html",
-      "publishedAt": "2026-12-11T18:16:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替概況:ドル・円は反落、夕方にかけて下げ幅拡大",
-      "link": "https://zai.diamond.jp/articles/-/500645",
-      "publishedAt": "2026-12-11T18:08:00+09:00",
+      "title": "【来週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など",
+      "link": "https://zai.diamond.jp/articles/-/500674",
+      "publishedAt": "2026-12-12T07:16:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "【ドル円予想2026/12/10】注目の米CPI!鈍化でもドル売りは限定的?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=dXVjmrHDEEE",
-      "publishedAt": "2026-12-11T17:35:00+09:00",
-      "source": "ひまわり証券"
+      "title": "ニューヨーク外国為替市場概況・11日 ユーロドル、反発",
+      "link": "https://zai.diamond.jp/articles/-/500673",
+      "publishedAt": "2026-12-12T07:04:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "【ドル円予想2026/12/11】日銀は来年7月までの政策金利2.0%達成に自信あり?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=e1NQR02_1M4",
-      "publishedAt": "2026-12-11T17:30:00+09:00",
-      "source": "ひまわり証券"
+      "title": "大証ナイト終値58580円、通常取引終値比820円高",
+      "link": "https://zai.diamond.jp/articles/-/500672",
+      "publishedAt": "2026-12-12T06:02:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "欧米為替見通し:ドル・円は底堅い値動きか、円買い先行もドル買い地合いは変わらず",
-      "link": "https://www.zaikei.co.jp/article/20261211/881903.html",
-      "publishedAt": "2026-12-11T17:25:00+09:00",
-      "source": "財経新聞"
+      "title": "FRB、あと2─3回の利上げ必要 インフレ高止まり=クック理事",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG04dUZ5TC1MLVZsdDFlbFo4MmJSZTAwTGtHNzhJOWR6V2RqTDh3bEZCbHBxTTJ3OVloTGlIQlBLclJDLXZGUG5JdmIxRDJwU1hFb0FLR0ZrcGpNT0p1QzdpdHQ3N1hERnpZdnRZU2RlYnNSTW45bXJWZFFZcV9teE5vWS1UNG43cU1SWno5ajI3ZV9PaGo0aC1tcw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-12T05:40:00+09:00",
+      "source": "reuters"
     },
     {
-      "title": "外為17時 円相場、反落 161円台前半 米利上げ観測が重荷",
-      "link": "https://www.nikkei.com/article/DGXZQOFL115W00R11C26A2000000/",
-      "publishedAt": "2026-12-11T17:24:00+09:00",
-      "source": "日経新聞"
+      "title": "【速報】FRB、準備預金管理目的の資産購入を再開",
+      "link": "https://zai.diamond.jp/articles/-/500670",
+      "publishedAt": "2026-12-12T05:09:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "東京為替:ドル・円は反落、夕方にかけて下げ幅拡大",
-      "link": "https://www.zaikei.co.jp/article/20261211/881902.html",
-      "publishedAt": "2026-12-11T17:16:00+09:00",
-      "source": "財経新聞"
+      "title": "FRBウォラー理事、トランプ氏の利下げ要求メール「読んで削除」",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUxsdllUazdCTWxzU05JYXFFU1ZCUmtTQlhBWFlkUkF0ekd2TzZyQUtQUFc3dHRRb3Q1MC1kaWlXZDd5SGtTcWtuenVvS3o2RVNaSUFOSU1oSmxTcXBmbGxHemJmaEtGU0puV0wyOHRFRTcxTDZ4SlZDRlFWVFY4REV1UzBZRFpGcnEzdTU4U1FSelhhbXpGandMQQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-12T05:03:00+09:00",
+      "source": "reuters"
     },
     {
-      "title": "円相場、161円21~22銭 11日午後5時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026121101148&g=eco",
-      "publishedAt": "2026-12-11T17:11:00+09:00",
-      "source": "時事ドットコム"
+      "title": "ニューヨーク外国為替市場概況・4時 ドル円、小高い",
+      "link": "https://zai.diamond.jp/articles/-/500667",
+      "publishedAt": "2026-12-12T04:07:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "東京為替:ドル・円は反落、ドル買い一服",
-      "link": "https://www.zaikei.co.jp/article/20261211/881893.html",
-      "publishedAt": "2026-12-11T16:17:00+09:00",
+      "title": "NY外為:ドル・円続伸、ウォラーFRB理事らの発言に注目",
+      "link": "https://zai.diamond.jp/articles/-/500666",
+      "publishedAt": "2026-12-12T04:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為市場でドル・円は続伸した。米地区連銀総裁らのインフレを警戒する発言が相次ぎ、追加利上げ観測が根強い。ウォラー連邦",
+      "link": "https://www.zaikei.co.jp/article/20261212/881933.html",
+      "publishedAt": "2026-12-12T03:54:00+09:00",
       "source": "財経新聞"
     }
   ],
-  "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-10T08:50:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "第4四半期 景況判断BSI大企業全産業[前期比]",
-      "result": "5.3",
-      "forecast": "",
-      "previous": "5.3",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T08:50:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "第4四半期 景況判断BSI大企業製造業[前期比]",
-      "result": "7.5",
-      "forecast": "",
-      "previous": "7.6",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T22:30:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 消費者物価指数（CPI）[前月比]",
-      "result": "-0.1%",
-      "forecast": "-0.1%",
-      "previous": "0.4%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T22:30:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 消費者物価指数（CPIコア指数）[前月比]",
-      "result": "0.2%",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T22:30:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 消費者物価指数（CPI）[前年比]",
-      "result": "3.7%",
-      "forecast": "3.7%",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T22:30:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 消費者物価指数（CPIコア指数）[前年比]",
-      "result": "2.9%",
-      "forecast": "2.9%",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T22:30:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/29 - 12/05 新規失業保険申請件数",
-      "result": "19.3万件",
-      "forecast": "19.4万件",
-      "previous": "18.1万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-10T22:30:00+09:00",
-      "dateLabel": "12/10",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/22 - 11/28 失業保険継続受給者数",
-      "result": "166.1万件",
-      "forecast": "170.6万件",
-      "previous": "173.0万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    }
-  ],
+  "recentIndicators": [],
   "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-14T08:50:00+09:00",
@@ -283,6 +178,84 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2026-12-15T22:30:00+09:00",
+      "dateLabel": "12/15",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12月 ニューヨーク連銀製造業景気指数",
+      "result": "",
+      "forecast": "",
+      "previous": "7.8",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-15T22:30:00+09:00",
+      "dateLabel": "12/15",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11月 生産者物価指数（PPI）[前月比]",
+      "result": "",
+      "forecast": "-0.3%",
+      "previous": "0.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-15T22:30:00+09:00",
+      "dateLabel": "12/15",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11月 生産者物価指数（PPIコア指数）[前月比]",
+      "result": "",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-15T22:30:00+09:00",
+      "dateLabel": "12/15",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11月 生産者物価指数（PPI）[前年比]",
+      "result": "",
+      "forecast": "5.8%",
+      "previous": "6.5%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-15T22:30:00+09:00",
+      "dateLabel": "12/15",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11月 生産者物価指数（PPIコア指数）[前年比]",
+      "result": "",
+      "forecast": "5.0%",
+      "previous": "5.0%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-16T06:00:00+09:00",
+      "dateLabel": "12/15",
+      "timeLabel": "30:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "10月 対米証券投資",
+      "result": "",
+      "forecast": "",
+      "previous": "1553.0億ドル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-16T22:30:00+09:00",
       "dateLabel": "12/16",
       "timeLabel": "22:30",
@@ -346,99 +319,22 @@
       "forecast": "",
       "previous": "53.8",
       "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-16T23:45:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "23:45",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "12月 サービス業PMI（購買担当者景気指数）",
-      "result": "",
-      "forecast": "",
-      "previous": "53.8",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-16T23:45:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "23:45",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "12月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）",
-      "result": "",
-      "forecast": "",
-      "previous": "53.7",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-17T22:30:00+09:00",
-      "dateLabel": "12/17",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "12月 フィラデルフィア連銀景況指数",
-      "result": "",
-      "forecast": "",
-      "previous": "6.3",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-18T00:00:00+09:00",
-      "dateLabel": "12/17",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 中古住宅販売成約指数[前月比]",
-      "result": "",
-      "forecast": "",
-      "previous": "-4.7%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-18T00:00:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "00:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 中古住宅販売成約指数 [前月比]",
-      "result": "",
-      "forecast": "",
-      "previous": "-4.7%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-18T22:30:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "第3四半期 経常収支",
-      "result": "",
-      "forecast": "",
-      "previous": "-2460億ドル",
-      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 3,
-    "label": "ドル高・円安材料が優勢",
+    "score": -1,
+    "label": "材料は拮抗",
     "upFactors": [
-      "ドル円 161円割れ、前日ドル高の反動続く",
-      "米国 11/29 - 12/05 新規失業保険申請件数：結果 19.3万件／予想 19.4万件",
-      "米国 11/22 - 11/28 失業保険継続受給者数：結果 166.1万件／予想 170.6万件"
+      "【円安時代の海外旅行、近場アジアに人気】HISは今期24%営業増益へ、大韓航空との協業で地方需要を開拓"
     ],
-    "downFactors": [],
+    "downFactors": [
+      "【来週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など",
+      "大証ナイト終値58580円、通常取引終値比820円高"
+    ],
     "neutralFactors": [
-      "欧州株、3月以来の大幅下落-AI懸念にFRBの利上げ観測拡大が拍車 - Bloomberg.com",
-      "欧州為替:ドル・円は下げ渋り、ドル売りは継続",
-      "欧州為替:ドル・円は続落、ドル全面安"
+      "NY金:小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
+      "NY金先物は小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
+      "ニューヨーク外国為替市場概況・11日 ユーロドル、反発"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
