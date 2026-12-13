@@ -1,21 +1,39 @@
 {
-  "updatedAt": "2026-12-13T03:58:58+09:00",
+  "updatedAt": "2026-12-13T16:58:58+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-13T01:26:48+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "京都市バス「二重価格」導入へ オーバーツーリズム対策 海外で先行事例… 円安 外国人にとっては“手頃な価格”が日本人には“贅沢”に 【サンデーモーニング】",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93OC11LUdIQ0VZQ1UwVHBjUG1yWVdmeVFNUzNWSm9DRDJHTWM2S0xYeDIxV0kwMDdrbWVtT0Jrb1pBVUJXS09IUzlYekhQUmhOMzc4WXJhTQ?oc=5",
+      "pubDate": "2026-12-13T14:04:23+09:00",
+      "source": "TBS NEWS DIG"
     },
     {
-      "title": "防衛費66.3兆円、購入余力は伸び悩み 「固定費」と円安が圧迫",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yamItZXhfMzgxelhNVjMtWG5fWExtV1N2Ul9NX2pXTTlTTjBCdC01amxDeEJPbDV5VHhRUDFfTk9wMGRFWnpDa19VSnFub2xMOGh5Nk5XY3FBaUNtUHRjZkgyTUtXS1BzelZ5RA?oc=5",
-      "pubDate": "2026-12-12T18:00:00+09:00",
+      "title": "円安5年、着地点見えぬ介入の限界 2027年はさらなる剣が峰も",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16X1E0WmtRZHE1RkhZNFpIbTdvbVRQYlgzX2FNM1RiUzlBZlRiQUJlRFptUV94NHRoSFVzbE5CVS1iOHpHaFJ6UEZZdHlFZjhvVkczTmduM1ZERVpqOHRrOVQ5OE1qZ1FSYk11bQ?oc=5",
+      "pubDate": "2026-12-13T11:00:00+09:00",
       "source": "日本経済新聞"
+    },
+    {
+      "title": "【ドル円・週間まとめ】FOMC後に161円台後半、3週連続の上昇 来週は日銀会合（12/14〜18）",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zaXJ2X2wxczZtaVlvSDdhQlpqNlBiRzhhS2hyaVRMODFIZVduWk5yaDFrc2gxcFIwWGpCV3k3aHRRZzZDb2Y2Umh5THJ4cW9pQlpzNHZxOFIxNUNhZHV3TGpfSnBjejJqX2RVNDVVN1h3Q19aRnVpczVn?oc=5",
+      "pubDate": "2026-12-13T08:43:03+09:00",
+      "source": "OANDA証券"
+    },
+    {
+      "title": "来週のドル円相場はどうなる？12/14週のイベント予定「日銀利上げで円高は進むか？米PPIと植田総裁会見に注目」 2026年12月13日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uWGVpQ3hRQ2FmaWxuLU1xQXkwNGZJZUhBcWxhWUR3VkkwN3ZhZ2NFc25wd2VkSm05Mk9oOGNUS1NfcXZpTzNpYTViS282LWJCdHN2anRvRFJDVHBOZ1V2M1JJZw?oc=5",
+      "pubDate": "2026-12-13T07:02:47+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "日欧英が同時利上げへ、円相場は動くのか 日銀は37年ぶり年3回目視野",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80aFYzZVNjX1cxdmNVZk85bEVnU2cxX1JEOXZ3ZVdQckpGWXE2eUI4OXRmalprSVhIVm40M2M3Q2Z1Z0t6MDF1MzNDZGhCVW5JaTRVSDNrQUpWTlNPS0xfaFVOM09hZXU4TTBjYWRJSXBnWUcw?oc=5",
+      "pubDate": "2026-12-13T06:25:00+09:00",
+      "source": "BigGo ファイナンス"
     },
     {
       "title": "為替週間見通し:底堅いか、日銀利上げの公算もドル買いは変わらず",
@@ -24,28 +42,22 @@
       "source": "財経新聞"
     },
     {
-      "title": "HIS、20億9,200万円の最終赤字 円安と燃油高が旅行事業を圧迫、2026年10月期",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xY2FVeXlqT1FBZ3RWSHhZVks4OXBhd3RnbmZ1blIxOXo2QnE3M2gzVkt5d3R3b25odTVTTzdzUlg1aTdST0xma2lwcHZMeUc0Sk54N0ZxMA?oc=5",
-      "pubDate": "2026-12-12T12:26:41+09:00",
-      "source": "TRAICY（トライシー）"
-    },
-    {
       "title": "なぜ円高にならない？ 米金利低下でもドル円161円台 日銀利上げで流れは変わるか【相場の現在地】2026/12/12",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SR2lZT0NoZ0hScTI1REg4SGdxTm4yOHJMbUFEcjUzekx0VmJuOWgtTkxnTXpXbWFrSzdsV2djNjM5OVlhMDZZWnUxVzRqSDFqTWFGY2x3SkoybmRFVGY3TGgxbw?oc=5",
       "pubDate": "2026-12-12T11:00:00+09:00",
       "source": "外為どっとコム"
     },
     {
-      "title": "ドル円162円・日経平均5.7万円の攻防！日銀利上げ観測と米SQ前の需給の偏りまとめ",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NOXcxYll0bWIwVlg2Q1YxSlZzMG5qN0ptM0JaNk5WZVB3b1ZYNkR3YUhQRnNlanlHY2tpZElBbV9DTXNZRWd1UW4ySzliWEdWWF9DV3BB?oc=5",
-      "pubDate": "2026-12-12T09:11:33+09:00",
-      "source": "株探"
-    },
-    {
       "title": "NY金先物は小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
       "link": "https://zai.diamond.jp/articles/-/500676",
       "pubDate": "2026-12-12T07:40:00+09:00",
       "source": "ザイFX！"
+    },
+    {
+      "title": "円安基調変わらず、日米協調介入時の水準近辺－ゴールドマンなど警戒",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56dXBVaGUyZmNjeGk1elM5SVFscW9NLW5raFg0V2FiTkxyM182N1hvR2hMN2lVeVZaZmtEcENtQzBEcTAwN3V3M0NQMFpaZTFsRWN6WUlSLWliSHhZNUNPQV80SHUwbkJ4ZFhQVnRfZXJyak42?oc=5",
+      "pubDate": "2026-12-12T07:30:00+09:00",
+      "source": "TBS NEWS DIG"
     },
     {
       "title": "円相場161円台で推移、FRB高官の連続利上げ示唆でドル買い優勢続く",
@@ -66,12 +78,6 @@
       "source": "ザイFX！"
     },
     {
-      "title": "１１日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoZHdUdjZPNG9JU2h1M0pCR0psbDMzUEhBWjZhVnExdm1SUWhlNTZZUVN3R1VTUFlHUmJNQ21Ya2ZwOXpDWGY1dQ?oc=5",
-      "pubDate": "2026-12-12T07:02:43+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
       "title": "週末の調整売りでドル軟調も下値堅く ドル円は１６１円台前半で底堅い推移＝ＮＹ為替概況 -",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RMndwSW9pSERSNHpHZnNoNXBBTndKdDVuMm0yNTNGTC1FWEkwNkNGc19WOHJyWHk3Sm9TM3BZLVJWV1VUWGpmNw?oc=5",
       "pubDate": "2026-12-12T06:55:43+09:00",
@@ -81,12 +87,6 @@
       "title": "来週の為替予想（米ドル/円）日銀は年3回利上げへ！円高にはあと何回の利上げが必要なの… ハロンズFX 2026/12/12",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NUDdDSHBrbVBIM2d2aDFEeU1Sel9wc1I4V3JtQ1NCLS16TUxwNjZoRWVScGcwclh6NkNfUmZFNUpXRmFETEx3NUJsZjRwYk5MbE5VTHpWVHhBekJyYmg3Wmx1TQ?oc=5",
       "pubDate": "2026-12-12T06:02:50+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "日銀会合は利上げ確実視！焦点は「次回利上げ時期」と「中立金利」｜来週のドル円見通しと注目経済指標（12/14～12/20）",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYWN4enB6UTM1cHlHVW5xa01nUERaWEo4SnhLcHR5d2tkY3RKVUdQblRONlkxamJNUnZDdTN0QXM1TUQxOG94ZVVISmtua0RXWVF3UUNpRS1aU3BMNmU1S2owOA?oc=5",
-      "pubDate": "2026-12-12T05:54:14+09:00",
       "source": "外為どっとコム"
     }
   ]
