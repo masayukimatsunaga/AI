@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:58:58+09:00",
+  "updatedAt": "2026-12-14T08:51:04+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,145 +12,80 @@
   },
   "news": [
     {
-      "title": "スマホで支払いができるのに、なぜ「デジタル通貨」が必要なのか──デジタルユーロと日銀の動き【編集長コラム】",
-      "link": "https://www.nadanews.com/396077/",
-      "publishedAt": "2026-12-13T11:00:00+09:00",
-      "source": "NADANEWS"
+      "title": "まもなく日本日銀短観の発表",
+      "link": "https://fx.minkabu.jp/news/386993",
+      "publishedAt": "2026-12-14T08:40:00+09:00",
+      "source": "みんかぶ"
     },
     {
-      "title": "週刊仮想通貨ニュース(12/11)|量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
-      "link": "https://coinpost.jp/?p=751709",
-      "publishedAt": "2026-12-13T09:25:00+09:00",
-      "source": "CoinPost"
+      "title": "ドル円、161.47円前後 SGX日経225先物は58890円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/500684",
+      "publishedAt": "2026-12-14T08:37:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "FRB利上げでアメリカ人の生活はどうなるのか──クレジットカード債務と破産への不安、それでも見え始めた希望【サンフランシスコレポート】",
-      "link": "https://www.nadanews.com/396182/",
-      "publishedAt": "2026-12-13T09:00:00+09:00",
-      "source": "NADANEWS"
+      "title": "シンガポール・日経平均先物=寄り付き5万8890円(前週末比1120円高)",
+      "link": "https://finance.yahoo.co.jp/news/detail/0da73b369339c3780977bca803eeab2aa7a65763",
+      "publishedAt": "2026-12-14T08:32:00+09:00",
+      "source": "ウエルスアドバイザー"
     },
     {
-      "title": "【米国・カナダが同日利上げ】銀行の利ざやは広がるか、日銀会合を前に読む日本企業の金利負担",
-      "link": "https://kabu-ir.com/article/522270542.html",
-      "publishedAt": "2026-12-13T08:07:00+09:00",
+      "title": "今日の為替市場ポイント:利上げの有無や植田総裁の発言を巡る思惑が円相場を大きく左右しそう",
+      "link": "https://www.zaikei.co.jp/article/20261214/882046.html",
+      "publishedAt": "2026-12-14T08:21:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替見通し=ドル円、日銀短観と原油急落をにらみ神経質な値動きか",
+      "link": "https://zai.diamond.jp/articles/-/500682",
+      "publishedAt": "2026-12-14T08:00:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【本日の東京株式市場見通し】日経平均反発へ、米半導体株高と原油急落が追い風、日銀短観に注目",
+      "link": "https://kabu-ir.com/article/522278339.html",
+      "publishedAt": "2026-12-14T07:54:00+09:00",
       "source": "日本インタビュ新聞"
     },
     {
-      "title": "為替週間見通し:底堅いか、日銀利上げの公算もドル買いは変わらず",
-      "link": "https://www.zaikei.co.jp/article/20261212/881947.html",
-      "publishedAt": "2026-12-12T15:18:00+09:00",
+      "title": "14日の東京外国為替市場見通し=ドル・円、161円台前半で上値重いか",
+      "link": "https://finance.yahoo.co.jp/news/detail/2c9dc42bff653e50543c2d6404a5f6eaee59f9a0",
+      "publishedAt": "2026-12-14T07:51:00+09:00",
+      "source": "ウエルスアドバイザー"
+    },
+    {
+      "title": "NYの視点:【今週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など",
+      "link": "https://www.zaikei.co.jp/article/20261214/882036.html",
+      "publishedAt": "2026-12-14T07:35:00+09:00",
       "source": "財経新聞"
+    },
+    {
+      "title": "ドル/円は日米金融政策のスタンス見極め、株価がかく乱要因=今週の外為市場",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zM0pVb2tmTHJqR2tQNXRQb29ERUNDYnd0aURBSzN3YVRuVGVLbVZmQXNXZ25pbHdDSVFfLUNaeUEtbVZCcENJOFhxRjBaRjFNaEptYmhROFZMaHlpd2lfNEtva2V2eW9KXzU3S3dqUUhpY3VURG1HT1JsWUpTUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-14T07:34:00+09:00",
+      "source": "reuters"
+    },
+    {
+      "title": "円建てCME先物は11日の225先物比810円高の58570円で推移",
+      "link": "https://zai.diamond.jp/articles/-/500681",
+      "publishedAt": "2026-12-14T07:28:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "週明け早朝のドル円、小動き 161.30円台で推移",
+      "link": "https://zai.diamond.jp/articles/-/500678",
+      "publishedAt": "2026-12-14T06:05:00+09:00",
+      "source": "ザイFX！"
     },
     {
       "title": "NY金先物は小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
       "link": "https://zai.diamond.jp/articles/-/500676",
       "publishedAt": "2026-12-12T07:40:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "【来週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など",
-      "link": "https://zai.diamond.jp/articles/-/500674",
-      "publishedAt": "2026-12-12T07:16:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・11日 ユーロドル、反発",
-      "link": "https://zai.diamond.jp/articles/-/500673",
-      "publishedAt": "2026-12-12T07:04:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "大証ナイト終値58580円、通常取引終値比820円高",
-      "link": "https://zai.diamond.jp/articles/-/500672",
-      "publishedAt": "2026-12-12T06:02:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "FRB、あと2─3回の利上げ必要 インフレ高止まり=クック理事",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG04dUZ5TC1MLVZsdDFlbFo4MmJSZTAwTGtHNzhJOWR6V2RqTDh3bEZCbHBxTTJ3OVloTGlIQlBLclJDLXZGUG5JdmIxRDJwU1hFb0FLR0ZrcGpNT0p1QzdpdHQ3N1hERnpZdnRZU2RlYnNSTW45bXJWZFFZcV9teE5vWS1UNG43cU1SWno5ajI3ZV9PaGo0aC1tcw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-12T05:40:00+09:00",
-      "source": "reuters"
-    },
-    {
-      "title": "【速報】FRB、準備預金管理目的の資産購入を再開",
-      "link": "https://zai.diamond.jp/articles/-/500670",
-      "publishedAt": "2026-12-12T05:09:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "FRBウォラー理事、トランプ氏の利下げ要求メール「読んで削除」",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUxsdllUazdCTWxzU05JYXFFU1ZCUmtTQlhBWFlkUkF0ekd2TzZyQUtQUFc3dHRRb3Q1MC1kaWlXZDd5SGtTcWtuenVvS3o2RVNaSUFOSU1oSmxTcXBmbGxHemJmaEtGU0puV0wyOHRFRTcxTDZ4SlZDRlFWVFY4REV1UzBZRFpGcnEzdTU4U1FSelhhbXpGandMQQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-12T05:03:00+09:00",
-      "source": "reuters"
     }
   ],
   "recentIndicators": [],
   "upcomingIndicators": [
-    {
-      "scheduledAt": "2026-12-14T08:50:00+09:00",
-      "dateLabel": "12/14",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 4,
-      "title": "第4四半期 日銀短観（大企業製造業・業況判断）",
-      "result": "",
-      "forecast": "26.0",
-      "previous": "24.0",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-14T08:50:00+09:00",
-      "dateLabel": "12/14",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "第4四半期 日銀短観（大企業製造業・先行き）",
-      "result": "",
-      "forecast": "23.0",
-      "previous": "21.0",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-14T08:50:00+09:00",
-      "dateLabel": "12/14",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 4,
-      "title": "第4四半期 日銀短観（大企業非製造業・業況判断）",
-      "result": "",
-      "forecast": "35.0",
-      "previous": "35.0",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-14T08:50:00+09:00",
-      "dateLabel": "12/14",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "第4四半期 日銀短観（大企業非製造業・先行き）",
-      "result": "",
-      "forecast": "31.0",
-      "previous": "30.0",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-14T08:50:00+09:00",
-      "dateLabel": "12/14",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "第4四半期 日銀短観（大企業全産業・設備投資）",
-      "result": "",
-      "forecast": "11.4%",
-      "previous": "11.3%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-14T13:30:00+09:00",
       "dateLabel": "12/14",
@@ -319,23 +254,85 @@
       "forecast": "",
       "previous": "53.8",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-16T23:45:00+09:00",
+      "dateLabel": "12/16",
+      "timeLabel": "23:45",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 サービス業PMI（購買担当者景気指数）",
+      "result": "",
+      "forecast": "",
+      "previous": "53.8",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-16T23:45:00+09:00",
+      "dateLabel": "12/16",
+      "timeLabel": "23:45",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）",
+      "result": "",
+      "forecast": "",
+      "previous": "53.7",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-17T22:30:00+09:00",
+      "dateLabel": "12/17",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 フィラデルフィア連銀景況指数",
+      "result": "",
+      "forecast": "",
+      "previous": "6.3",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-18T00:00:00+09:00",
+      "dateLabel": "12/17",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 中古住宅販売成約指数[前月比]",
+      "result": "",
+      "forecast": "",
+      "previous": "-4.7%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-18T22:30:00+09:00",
+      "dateLabel": "12/18",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "第3四半期 経常収支",
+      "result": "",
+      "forecast": "",
+      "previous": "-2460.0億ドル",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 0,
-    "label": "材料は拮抗",
-    "upFactors": [
-      "週刊仮想通貨ニュース(12/11)|量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
-      "【米国・カナダが同日利上げ】銀行の利ざやは広がるか、日銀会合を前に読む日本企業の金利負担"
-    ],
+    "score": -2,
+    "label": "ドル安・円高材料が優勢",
+    "upFactors": [],
     "downFactors": [
-      "為替週間見通し:底堅いか、日銀利上げの公算もドル買いは変わらず",
-      "【来週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など"
+      "シンガポール・日経平均先物=寄り付き5万8890円(前週末比1120円高)",
+      "NYの視点:【今週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など"
     ],
     "neutralFactors": [
-      "スマホで支払いができるのに、なぜ「デジタル通貨」が必要なのか──デジタルユーロと日銀の動き【編集長コラム】",
-      "FRB利上げでアメリカ人の生活はどうなるのか──クレジットカード債務と破産への不安、それでも見え始めた希望【サンフランシスコレポート】",
-      "NY金先物は小幅続落、FRB高官のインフレ警戒発言でドル買い戻し"
+      "まもなく日本日銀短観の発表",
+      "ドル円、161.47円前後 SGX日経225先物は58890円でスタート",
+      "今日の為替市場ポイント:利上げの有無や植田総裁の発言を巡る思惑が円相場を大きく左右しそう"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
