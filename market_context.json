@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:51:04+09:00",
+  "updatedAt": "2026-12-14T23:16:46+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,80 +12,144 @@
   },
   "news": [
     {
-      "title": "まもなく日本日銀短観の発表",
-      "link": "https://fx.minkabu.jp/news/386993",
-      "publishedAt": "2026-12-14T08:40:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "ドル円、161.47円前後 SGX日経225先物は58890円でスタート",
-      "link": "https://zai.diamond.jp/articles/-/500684",
-      "publishedAt": "2026-12-14T08:37:00+09:00",
+      "title": "【速報】ドル・円161.85円、ドル高値圏、ムサレム米セントルイス連銀総裁がさらなる利上げの必要性主張",
+      "link": "https://zai.diamond.jp/articles/-/500726",
+      "publishedAt": "2026-12-14T22:33:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "シンガポール・日経平均先物=寄り付き5万8890円(前週末比1120円高)",
-      "link": "https://finance.yahoo.co.jp/news/detail/0da73b369339c3780977bca803eeab2aa7a65763",
-      "publishedAt": "2026-12-14T08:32:00+09:00",
-      "source": "ウエルスアドバイザー"
+      "title": "欧州外国為替市場概況・22時 ドル円、伸び悩み",
+      "link": "https://zai.diamond.jp/articles/-/500724",
+      "publishedAt": "2026-12-14T22:06:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "今日の為替市場ポイント:利上げの有無や植田総裁の発言を巡る思惑が円相場を大きく左右しそう",
-      "link": "https://www.zaikei.co.jp/article/20261214/882046.html",
-      "publishedAt": "2026-12-14T08:21:00+09:00",
+      "title": "ドル円、上昇一服 節目の162.00円手前で伸び悩み",
+      "link": "https://zai.diamond.jp/articles/-/500723",
+      "publishedAt": "2026-12-14T21:21:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "欧州為替:ドル・円は上値が重い、162円手前で足踏み",
+      "link": "https://www.zaikei.co.jp/article/20261214/882251.html",
+      "publishedAt": "2026-12-14T20:16:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "東京為替見通し=ドル円、日銀短観と原油急落をにらみ神経質な値動きか",
-      "link": "https://zai.diamond.jp/articles/-/500682",
-      "publishedAt": "2026-12-14T08:00:00+09:00",
+      "title": "欧州外国為替市場概況・20時 ドル円、しっかり",
+      "link": "https://zai.diamond.jp/articles/-/500721",
+      "publishedAt": "2026-12-14T20:06:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "【本日の東京株式市場見通し】日経平均反発へ、米半導体株高と原油急落が追い風、日銀短観に注目",
-      "link": "https://kabu-ir.com/article/522278339.html",
-      "publishedAt": "2026-12-14T07:54:00+09:00",
-      "source": "日本インタビュ新聞"
+      "title": "NY為替見通し=ドル円、米長期債利回りや原油価格、セントルイス連銀総裁講演に注目",
+      "link": "https://zai.diamond.jp/articles/-/500720",
+      "publishedAt": "2026-12-14T19:38:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "14日の東京外国為替市場見通し=ドル・円、161円台前半で上値重いか",
-      "link": "https://finance.yahoo.co.jp/news/detail/2c9dc42bff653e50543c2d6404a5f6eaee59f9a0",
-      "publishedAt": "2026-12-14T07:51:00+09:00",
-      "source": "ウエルスアドバイザー"
-    },
-    {
-      "title": "NYの視点:【今週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など",
-      "link": "https://www.zaikei.co.jp/article/20261214/882036.html",
-      "publishedAt": "2026-12-14T07:35:00+09:00",
+      "title": "業務スーパーの神戸物産、100株約28万円―トライアルHDより9万円安く配当利回り2倍超",
+      "link": "https://www.zaikei.co.jp/article/20261214/882245.html",
+      "publishedAt": "2026-12-14T19:37:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ドル/円は日米金融政策のスタンス見極め、株価がかく乱要因=今週の外為市場",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zM0pVb2tmTHJqR2tQNXRQb29ERUNDYnd0aURBSzN3YVRuVGVLbVZmQXNXZ25pbHdDSVFfLUNaeUEtbVZCcENJOFhxRjBaRjFNaEptYmhROFZMaHlpd2lfNEtva2V2eW9KXzU3S3dqUUhpY3VURG1HT1JsWUpTUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-14T07:34:00+09:00",
-      "source": "reuters"
+      "title": "日経平均1,118円高の5万8,683円で終了|AI・半導体株が反発、キオクシアは信用買い残が重荷",
+      "link": "https://crypto-times.jp/news-nikkei-close-ai-rebound-20261214/",
+      "publishedAt": "2026-12-14T19:15:00+09:00",
+      "source": "CRYPTO TIMES"
     },
     {
-      "title": "円建てCME先物は11日の225先物比810円高の58570円で推移",
-      "link": "https://zai.diamond.jp/articles/-/500681",
-      "publishedAt": "2026-12-14T07:28:00+09:00",
+      "title": "欧州為替:ドル・円は続伸、162円に接近",
+      "link": "https://www.zaikei.co.jp/article/20261214/882243.html",
+      "publishedAt": "2026-12-14T19:10:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "欧州為替:ドル・円は堅調、162円を目指す展開",
+      "link": "https://www.zaikei.co.jp/article/20261214/882239.html",
+      "publishedAt": "2026-12-14T18:20:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替概況: ドル・円は小じっかり、午後は堅調",
+      "link": "https://zai.diamond.jp/articles/-/500717",
+      "publishedAt": "2026-12-14T17:48:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "週明け早朝のドル円、小動き 161.30円台で推移",
-      "link": "https://zai.diamond.jp/articles/-/500678",
-      "publishedAt": "2026-12-14T06:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY金先物は小幅続落、FRB高官のインフレ警戒発言でドル買い戻し",
-      "link": "https://zai.diamond.jp/articles/-/500676",
-      "publishedAt": "2026-12-12T07:40:00+09:00",
+      "title": "ドル円、じり高 161.76円まで7月30日以来の高値更新",
+      "link": "https://zai.diamond.jp/articles/-/500715",
+      "publishedAt": "2026-12-14T17:33:00+09:00",
       "source": "ザイFX！"
     }
   ],
-  "recentIndicators": [],
-  "upcomingIndicators": [
+  "recentIndicators": [
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 4,
+      "title": "第4四半期 日銀短観（大企業製造業・業況判断）",
+      "result": "27.0",
+      "forecast": "26.0",
+      "previous": "24.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 日銀短観（大企業製造業・先行き）",
+      "result": "23.0",
+      "forecast": "23.0",
+      "previous": "21.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 4,
+      "title": "第4四半期 日銀短観（大企業非製造業・業況判断）",
+      "result": "36.0",
+      "forecast": "35.0",
+      "previous": "35.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 日銀短観（大企業非製造業・先行き）",
+      "result": "31.0",
+      "forecast": "31.0",
+      "previous": "30.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-14T08:50:00+09:00",
+      "dateLabel": "12/14",
+      "timeLabel": "08:50",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "第4四半期 日銀短観（大企業全産業・設備投資）",
+      "result": "11.4%",
+      "forecast": "11.4%",
+      "previous": "11.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
     {
       "scheduledAt": "2026-12-14T13:30:00+09:00",
       "dateLabel": "12/14",
@@ -94,7 +158,7 @@
       "country": "日本",
       "importance": 3,
       "title": "10月 設備稼働率[前月比]",
-      "result": "",
+      "result": "-0.2%",
       "forecast": "",
       "previous": "1.6%",
       "url": "https://nikkei225jp.com/schedule/"
@@ -107,11 +171,13 @@
       "country": "日本",
       "importance": 3,
       "title": "10月 鉱工業生産[前年比]",
-      "result": "",
+      "result": "-0.9%",
       "forecast": "-1.1%",
       "previous": "-1.1%",
       "url": "https://nikkei225jp.com/schedule/"
-    },
+    }
+  ],
+  "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-15T22:30:00+09:00",
       "dateLabel": "12/15",
@@ -121,7 +187,7 @@
       "importance": 3,
       "title": "12月 ニューヨーク連銀製造業景気指数",
       "result": "",
-      "forecast": "",
+      "forecast": "10.6",
       "previous": "7.8",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -251,7 +317,7 @@
       "importance": 5,
       "title": "12月 製造業PMI（購買担当者景気指数）",
       "result": "",
-      "forecast": "",
+      "forecast": "54.0",
       "previous": "53.8",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -264,7 +330,7 @@
       "importance": 4,
       "title": "12月 サービス業PMI（購買担当者景気指数）",
       "result": "",
-      "forecast": "",
+      "forecast": "54.4",
       "previous": "53.8",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -277,7 +343,7 @@
       "importance": 4,
       "title": "12月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）",
       "result": "",
-      "forecast": "",
+      "forecast": "54.0",
       "previous": "53.7",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -290,7 +356,7 @@
       "importance": 4,
       "title": "12月 フィラデルフィア連銀景況指数",
       "result": "",
-      "forecast": "",
+      "forecast": "11.8",
       "previous": "6.3",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -303,7 +369,7 @@
       "importance": 4,
       "title": "11月 中古住宅販売成約指数[前月比]",
       "result": "",
-      "forecast": "",
+      "forecast": "0.4%",
       "previous": "-4.7%",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -316,23 +382,26 @@
       "importance": 4,
       "title": "第3四半期 経常収支",
       "result": "",
-      "forecast": "",
+      "forecast": "-3355.0億ドル",
       "previous": "-2460.0億ドル",
       "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": -2,
-    "label": "ドル安・円高材料が優勢",
-    "upFactors": [],
+    "score": 0,
+    "label": "材料は拮抗",
+    "upFactors": [
+      "【速報】ドル・円161.85円、ドル高値圏、ムサレム米セントルイス連銀総裁がさらなる利上げの必要性主張",
+      "業務スーパーの神戸物産、100株約28万円―トライアルHDより9万円安く配当利回り2倍超"
+    ],
     "downFactors": [
-      "シンガポール・日経平均先物=寄り付き5万8890円(前週末比1120円高)",
-      "NYの視点:【今週の注目イベント】日銀・ECB・英中銀の追加利上げ観測、米PPI、小売売上高など"
+      "日経平均1,118円高の5万8,683円で終了|AI・半導体株が反発、キオクシアは信用買い残が重荷",
+      "日本 10月 鉱工業生産[前年比]：結果 -0.9%／予想 -1.1%"
     ],
     "neutralFactors": [
-      "まもなく日本日銀短観の発表",
-      "ドル円、161.47円前後 SGX日経225先物は58890円でスタート",
-      "今日の為替市場ポイント:利上げの有無や植田総裁の発言を巡る思惑が円相場を大きく左右しそう"
+      "欧州外国為替市場概況・22時 ドル円、伸び悩み",
+      "ドル円、上昇一服 節目の162.00円手前で伸び悩み",
+      "欧州為替:ドル・円は上値が重い、162円手前で足踏み"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
