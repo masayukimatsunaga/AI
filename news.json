@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-14T23:16:46+09:00",
+  "updatedAt": "2026-12-15T20:32:29+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "【テクニカル】週足テクニカル・ドル円 サポート＆レジスタンス",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wSE83WGJUc1ZwcWxiVjlJSmtyLXJNRmdXd0tnZkFRVGRGd3RiY2NYS01mQW1HeFYyajNjajlZOFc3UGNpeGRDSUk2d0NnZjBTUkZhWHZWb0IzWFNzRUpBdkthRQ?oc=5",
-      "pubDate": "2026-12-14T22:43:14+09:00",
+      "title": "欧州外国為替市場概況・20時 ドル円、神経質な動き",
+      "link": "https://zai.diamond.jp/articles/-/500799",
+      "pubDate": "2026-12-15T20:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ドル・円は伸び悩み、上値の重さ目立つ｜FX・為替ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPRnlmdkpnak5nd1RjRWlQYWZYUzBpM0RiN3B6aFpMZ08tZ3owZmVRc2ZFSVZJZDhXdERyUl9MZzFLZkNmLVRnckhZNWtiSXRYS2c?oc=5",
+      "pubDate": "2026-12-15T20:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円相場、一時1ドル＝162円01銭 米利上げ継続観測と日銀会合前に約4カ月半ぶり円安",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XMXVaYWVtZUM0azd6anJ5dmhZN183a0tobTdqbExBVlJ0aDJlRjZtbnJjZHBUemljM0VuVklUVEtCZXhkMkNvc19IanRyMHpER0Vr?oc=5",
+      "pubDate": "2026-12-15T20:04:11+09:00",
+      "source": "東京報道新聞"
+    },
+    {
+      "title": "FX実践解説、相場分析＆リアルトレード、ドル円などの注目材料（2026年12月15日）",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aSmVKbXdQOWtIN3dyNnpCZ1NKbjBONnZrZnR1Vmdxd1BpczRxa0tmUXEtc1BzTW5pS2s1WHBYNVNyLTR5SlZDV2l6V0pfUnRVVVJFRGRCOG1SeWw1UHJGdFVyMA?oc=5",
+      "pubDate": "2026-12-15T20:00:00+09:00",
       "source": "外為どっとコム"
     },
     {
-      "title": "【速報】ドル・円161.85円、ドル高値圏、ムサレム米セントルイス連銀総裁がさらなる利上げの必要性主張(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazRaV0NxdXBvZ0FUSnV3RFlSTFRkTUlVM01mUE5jWWd1bXFINHNwdUdtb295eDdnWTZVZkJSWE9hVXdjVDRKQXlUSl85XzctZTJITHJ0cTVHaGNscTR5SDJvQ2x0N19USzZiX1ZaeGtCeHZ2VGY0NDlyRnVRQk9HMGxjNXZNd0k?oc=5",
-      "pubDate": "2026-12-14T22:33:45+09:00",
+      "title": "欧州為替：ドル・円は伸び悩み、上値の重さ目立つ(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFRGY0otbWlxZWV1STdBanpDWmhLNDByLTR6ZlNENWRQNTYyajdGazlkOEF2UUFOSWx1MVkyMUthMkV6OTYwWnpMN3lDdzZyV052cENXODFIT01oaUdrM2ltQTJMRHpzRUROYnJRazBVNnZaQlRWUFJfRW0wREZtTEJnU2N3V1E?oc=5",
+      "pubDate": "2026-12-15T19:55:27+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "【速報】ドル・円161.85円、ドル高値圏、ムサレム米セントルイス連銀総裁がさらなる利上げの必要性主張",
-      "link": "https://zai.diamond.jp/articles/-/500726",
-      "pubDate": "2026-12-14T22:33:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、伸び悩み",
-      "link": "https://zai.diamond.jp/articles/-/500724",
-      "pubDate": "2026-12-14T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円１６２円に接近、ドル全面高で＝ロンドン為替概況",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHMXZNbHpKamNlRE9rUGFYSXNqX1c5Q3ZnaUNnaFZIZlNmLWRVMnRWQTRhRlVpV0lNSUE3TktBZFZ4Smw4N3M5OA?oc=5",
-      "pubDate": "2026-12-14T21:48:09+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル円１６１．９０近辺、ユーロドル１．０７５５近辺＝ロンドン為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Da19VMXg5TjZmZXVhc3hic1EybzJzMFFXMlJjWjFLVTd5ZXVvckU2Q2RfRlVWTmp3X2o5YmVzOHZ3NlJqcVdSVw?oc=5",
-      "pubDate": "2026-12-14T21:23:43+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル円、上昇一服 節目の162.00円手前で伸び悩み",
-      "link": "https://zai.diamond.jp/articles/-/500723",
-      "pubDate": "2026-12-14T21:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-14T20:31:24+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ドル・円は上値が重い、162円手前で足踏み｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EU1RlSXpWM2hucGtXSDFfck1DMGpENjg0Z2EzMjlSUUQ2SmFWa3V5V0pOQ0xEWWk0RDFoaS10cnpjZlluMXRZTG1aNzdfRGtYMWc?oc=5",
-      "pubDate": "2026-12-14T20:26:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替:ドル・円は上値が重い、162円手前で足踏み",
-      "link": "https://www.zaikei.co.jp/article/20261214/882251.html",
-      "pubDate": "2026-12-14T20:16:00+09:00",
+      "title": "欧州為替:ドル・円は伸び悩み、上値の重さ目立つ",
+      "link": "https://www.zaikei.co.jp/article/20261215/882492.html",
+      "pubDate": "2026-12-15T19:55:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ドル円一時１６１．９８レベル、大台に迫る＝ロンドン為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hLTZVX3k2TWNrLVRjZml4WmhCaFRrNUlDSV9yWmQ2bk95dGtBcUJ4Y3RqM015TWhBZ3AzcEhSeDdpZG0zTEVkaQ?oc=5",
-      "pubDate": "2026-12-14T20:11:43+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "米ドル/円は162円目前、為替介入を警戒していったん様子見！ 日銀利上げでも円安に？ 植田総裁の会見を見極め、下げれば中長期で押し目買い(ザイＦＸ！)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDViT3UwSkhwSW9EdkJRd2tfRXFVSDZDd2ppTm5tWWppcC1BeWI3MkpfTF9RRnJUU0ZuTDdiVVVVbk12ZU9SWE1RbnJ4dW1PeW4tZGprd1JrRktud1VKaXFvdnAtRndsbm1OQUVxeVJBZjYxeUZTcjRaR1JVaU1fMVVFYXgwYVU?oc=5",
-      "pubDate": "2026-12-14T20:06:21+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ドル円、しっかり",
-      "link": "https://zai.diamond.jp/articles/-/500721",
-      "pubDate": "2026-12-14T20:06:00+09:00",
+      "title": "NY為替見通し=ドル円、11月米PPIを見極めつつ円買い介入の可能性に要警戒か",
+      "link": "https://zai.diamond.jp/articles/-/500797",
+      "pubDate": "2026-12-15T19:38:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "FX実践解説、相場分析＆リアルトレード、ドル円などの注目材料（2026年12月14日）",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JUGxER0hzVi1sOFQ0NGExeWdVUWR0ZUFlQVppbFhFODB1QUduaTZTOUZQRVNmQ1hiR2JOUmM4RHVxRXZ4c3VGWWJBcFdaMWViUVc1c19PTng2b2hyZ2xrSEhkQQ?oc=5",
-      "pubDate": "2026-12-14T20:00:00+09:00",
-      "source": "外為どっとコム"
+      "title": "欧州為替：ドル・円は小高い、162円を目指す(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1BmRTBtaVBpZEIzRmVTdUhzd3FtMzA1V1RMYkN0dGoyOUJUSnA5M29rblBKNVU5YUhaazVzVHhXaTh2S1RvQnhKbWd0RDhFeHU1VUZYbXU1SkdiTWpkbjFsYjltdEhjRkZyd3h2Q2RVazNfTDJ1bWZlTUlmS3lxcXpFeEFTU00?oc=5",
+      "pubDate": "2026-12-15T19:19:43+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "欧州為替:ドル・円は小高い、162円を目指す",
+      "link": "https://www.zaikei.co.jp/article/20261215/882491.html",
+      "pubDate": "2026-12-15T19:19:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "円相場が一時1ドル162円台に下落 約4カ月ぶりの円安水準 FRBの利上げ継続観測で円売り・ドル買い続く",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tUFRpbWFxUlhrTjVVN3N3MTlUdXdrNnM3UWtzd3EyOC15NnZUYU9nUTZDLTBJazZvUjBmeTl6cDBrNnBvYjl6MHVIY3lqM3BCVkN4d2NSQjhyZDlET0NTSlFTYWlXamIxcHFjUUMwWG01aHJFSXVvb0g2bVB0Y28?oc=5",
+      "pubDate": "2026-12-15T19:12:24+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "ロンドン外為9時半 ユーロ、対ドルで小幅安 英ポンドは1年8カ月ぶり安値圏",
+      "link": "https://www.nikkei.com/article/DGXZQOFL1592S0V11C26A2000000/",
+      "pubDate": "2026-12-15T19:03:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替概況:ドル・円は伸び悩み、節目付近で失速",
+      "link": "https://zai.diamond.jp/articles/-/500795",
+      "pubDate": "2026-12-15T18:31:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "欧州為替：ドル・円は小動き、戻りは限定的(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDhIV1dJem1LMWM4aTJ2V1pNSFpnM05mTVRGRDZLcFNRRXVyNFhWcGRFTVByX3hYS0Q5bmF3OVVmR2dVQXpWQ0hfWmdpcHVDaktNU1h1N2R0cHJ2MHp6YjF2cV9SUUJtZEdjM094amJjdUh0aEtoV29CTGhGSl9nQ3B1X1h4NEU?oc=5",
+      "pubDate": "2026-12-15T18:11:27+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "欧州為替:ドル・円は小動き、戻りは限定的",
+      "link": "https://www.zaikei.co.jp/article/20261215/882483.html",
+      "pubDate": "2026-12-15T18:11:00+09:00",
+      "source": "財経新聞"
     }
   ]
 }
