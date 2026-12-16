@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-17T01:05:51+09:00",
+  "updatedAt": "2026-12-17T08:05:15+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、上値重い(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSUxTX2p1VjZtQjA2T19XZUxMajByeF9Wc2J3TFhVMHgxd0lYd3QwRGJ1dXlwQmY3OU5JZ1NxUm5aUVhjS2ZZVEMtSkEwcXA1TWE0WlVvTGtuUzE1Rm0zVDh6dVpGWjk1anVfZnZqNWRwZGtsQlgwdThxM3ZVRGNPZ2ZwaWw4bmc?oc=5",
-      "pubDate": "2026-12-17T00:06:17+09:00",
+      "title": "外為：1ドル162円25銭前後とドル高・円安で推移(株探ニュース)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkRscGRCcGZ6OV9uRHliWi1yWk1wX0dDRV95NjNiTmRlSEhuU25zTDRDaFVBTFhMRnBVTEtqVDYtbHU0amRvc3huTUt6b3dWWkFmWEZacndTUlRkeVBUaG55MXl2amZsSFRlbjAwUVpsQkctbHlvU0FXcFIxXzZuTi1mcFRRME0?oc=5",
+      "pubDate": "2026-12-17T08:01:44+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、上値重い",
-      "link": "https://zai.diamond.jp/articles/-/500902",
-      "pubDate": "2026-12-17T00:06:00+09:00",
+      "title": "東京為替見通し=ドル円、162円の攻防に注目",
+      "link": "https://zai.diamond.jp/articles/-/500926",
+      "pubDate": "2026-12-17T08:00:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "【速報】ドル・円161.83円、ドル反落、米・12月NAHB住宅市場指数は予想外に15年ぶり低水準に落ち込む(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa19XWWxKYWFKSUwzdjhpMmxEZS1zSTRuXzZsbnRBazhubnRjdkxHemZuTkwwMl9ZZlptdjFsYjlFNEZ0LU1IVVRBbjl1V3F2UndoNl9IcC04Q0VDaXdUMXBtNmYzSGU1MmVBVXMzZ2Z1MWhDYWo5a2k0M2FVb2hMQXJMRHk0U3M?oc=5",
-      "pubDate": "2026-12-17T00:03:18+09:00",
+      "title": "ドル/円見通し(為替/FX ニュース )：米長期金利の上昇で7月30日以来の高値、0.34円上昇(2026年12月17日)",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KZXZLelpSSkpUZ3dFdnZYb21yRXlEU283dnFoM0dJQ3pJRzJETjBaNWx0dTd3OVFaUnNtMnlfWjJGdXpUVjBKdkczbElWNl9TSlRZdzRwYUtkX05jd2RHNlNmZW9zY0hhcEVPZUlUaVBHbXVoYUNWYURB?oc=5",
+      "pubDate": "2026-12-17T07:57:33+09:00",
+      "source": "OANDA証券"
+    },
+    {
+      "title": "NY金先物は反落、原油高に伴う米長期金利上昇とドル高が重し",
+      "link": "https://zai.diamond.jp/articles/-/500925",
+      "pubDate": "2026-12-17T07:55:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "１７日の東京外国為替市場見通し＝ドル・円、１６２円台前半を中心に底堅い展開か(ウエルスアドバイザー)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVNCNXNGQmVzd3hpSjVBOXdVZDc4THVwZy01XzhId3ZBOFgxUFR4MXNFYWlEVXY4TlRRWVdVRC1Ic0VyX0Z5RjlMNFI1T01wREJSbU11ci1Iek1DblozRzREMzE3Si1EUXotN1FhSWlWbjljNm5EY2VzM0tzSThKeHRuVGxSN0E?oc=5",
+      "pubDate": "2026-12-17T07:51:51+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "【速報】ドル・円161.83円、ドル反落、米・12月NAHB住宅市場指数は予想外に15年ぶり低水準に落ち込む",
-      "link": "https://zai.diamond.jp/articles/-/500901",
-      "pubDate": "2026-12-17T00:03:00+09:00",
-      "source": "ザイFX！"
+      "title": "17日の東京外国為替市場見通し=ドル・円、162円台前半を中心に底堅い展開か",
+      "link": "https://finance.yahoo.co.jp/news/detail/2354299827f7bcad6e5ccc20e4cb9500afa1bc3b",
+      "pubDate": "2026-12-17T07:51:00+09:00",
+      "source": "ウエルスアドバイザー"
     },
     {
-      "title": "ドル円、１６２円台に再び上昇 介入のハードルは高いとの指摘も＝ＮＹ為替序盤",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nQzdHZURReXA1SWtxQU1zeWRkM3RvVGpKRkxGSE15TzZUNGczeWtac0RqcW9OUWEwLUJqT3Z6M0UxbXJ5cnhpWQ?oc=5",
-      "pubDate": "2026-12-16T23:11:50+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-16T22:35:18+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ユーロドル、売り一服",
-      "link": "https://zai.diamond.jp/articles/-/500884",
-      "pubDate": "2026-12-16T22:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替：ドル・円は下げづらい、欧州通貨は弱含み(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHdhWHpzM0Y4Q1RmejY2YzdrMW9pcjlLRGFrUW5PNlh4VEd3NmRLNkJPWWozS0JaTmlTUGtnUy12ZjBBbDk2aTBXZ1NhNE1DVnphRnMxUjNzLTVJUHlhN0I3RGx0ZlBob2VSWjZoYjU5b0JPclRKTnd5UFBNRU04LVIxNUNEM2s?oc=5",
-      "pubDate": "2026-12-16T20:14:34+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "欧州為替:ドル・円は下げづらい、欧州通貨は弱含み",
-      "link": "https://www.zaikei.co.jp/article/20261216/882712.html",
-      "pubDate": "2026-12-16T20:14:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ユーロドル、戻り鈍い",
-      "link": "https://zai.diamond.jp/articles/-/500881",
-      "pubDate": "2026-12-16T20:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル・円、162円台で上値重く 米長期金利の上昇一服で買い一巡",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nR3k3bFE4VjVIYl9mQXFIUl9pbWNLc3pwWEdtTkFpZnhjYXQ2TmFrYXNsam9lOGhEYkpfM3BSMERTUHRNRE5GVmhMek5nTWpNVTJpVU1ZRFE0N2VGcmg5b1hlSjUtVEllQXptb2dWR3hjVW9z?oc=5",
-      "pubDate": "2026-12-16T20:05:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "FX実践解説、相場分析＆リアルトレード、ドル円などの注目材料（2026年12月16日）",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YM3BiakNmTEZNVjRObV9McnEwcDVIT09MTG84eUJJdnFXSUVxQ3owa1JsQjZTQWdKN0Z0bmhvMzR0TUZrbHE3cnZXOS1rQjVMWWdicnA0b01DVWxBODFBT1AwWQ?oc=5",
-      "pubDate": "2026-12-16T20:00:00+09:00",
+      "title": "ドル円午前の為替予想、163円視野 2026/12/17",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EblpjRXo4WDZab0QxMzJyRWlpX0dRanhOVnFxMUkyWDZfc09hR0Z5ODdXQW4wWmRWcGR6X21vTGkta3JISE9LTEJadG1hUFpEQ25tNVpacXVPOVdadUhmaW9NVQ?oc=5",
+      "pubDate": "2026-12-17T07:49:00+09:00",
       "source": "外為どっとコム"
     },
     {
-      "title": "NY為替見通し=ドル円、複数指標とFRB副議長の講演を確認 日銀会合控え底堅さ続くか",
-      "link": "https://zai.diamond.jp/articles/-/500880",
-      "pubDate": "2026-12-16T19:36:00+09:00",
+      "title": "毎朝5分でドル円相場の全体像を掴む！『Market NEXT』の見方・使い方を徹底解説！プロの為替アナリストの情報収集ルーティン 2026年12月17日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcUZQX1NXRS1kVGZVeTJUMUJNODBzSmxEd3hTVFpvSHVVSnc5bGpVcm1xVTZGbmluMUtKeGtlbjE2ME83SXVkRUFnUDJac1ZDUE9FdExXeTdueEw0dmxnaWpNNA?oc=5",
+      "pubDate": "2026-12-17T07:35:59+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "１６日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56VG5sYWNxVThxZmdfWXB4SXNvMVNGWm0yQlBDSktwUExseG13STk2RWlkcVJXak1wVXE5cnVHOUdiTDVwQVl4cw?oc=5",
+      "pubDate": "2026-12-17T07:10:50+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「米1月利上げ観測で底堅い地合い、BOE・ECBの政策発表と米指標ラッシュが焦点」2026年12月17日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OeEJkc3ZVUmlYYU1GYmRRYWE5TnZjRTVyTHQ5MlBfdWJodTdENFFNSnc4eWxyM2pqai00YzNnMTBNS2hlYlFFanhTYU5KemFvUndmVl9XXzJHdDl0MXN0THpwTQ?oc=5",
+      "pubDate": "2026-12-17T07:08:00+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "2027年のドル円相場見通し【朝活Online】",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kVTA3QzV5WkJHWUNJZ2xlYW81NUhJbkRuVjhCZDVCcGJ4Y29QSzAzdTNFVU5nekw4VV9ZeEVHY1R2SkU0ekktTktSUDA5bmdwczBwTUs3YjkzVW5HRi1saFd2bnRJUG9aaHc?oc=5",
+      "pubDate": "2026-12-17T07:07:00+09:00",
+      "source": "テレ東BIZ"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・16日 ユーロドル、1年9カ月ぶり安値",
+      "link": "https://zai.diamond.jp/articles/-/500921",
+      "pubDate": "2026-12-17T07:03:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "欧州為替：ドル・円は底堅い、162円台を維持(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDJGVDlRVUIyR1dRaHNtMC1pZ0ljR3JXREN5d2twaVBadEJGUVlJVEN1ZTllVUpUaXQ2WjBYRTcwMFEwa1ZYWWlhZ01BZ1dEN3BTUjd5cURqYTFXMjh0eGZXaWtSRnRNYWZFR2dTUDcxdndieHNNTUZoblNuVGhza1hYemUycEE?oc=5",
-      "pubDate": "2026-12-16T19:13:30+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "本日もドル高が優勢 ドル円は１６２円台に再び上昇＝ＮＹ為替概況",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11eUFaTFdCUUYxQ3Q3dExBOVFqZktucEJxeXg5emlUcjcyTkJrNUJpdVhPTEgwRkxWcFpyNnphcVFwdGpNU0ZSaw?oc=5",
+      "pubDate": "2026-12-17T06:35:50+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "円安の終わりは欧州からやってくる。ECB新総裁人事から読む「円高シナリオ」世界経済に潜む2つの爆弾",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdnNaOE5zdlNfVkxteUdSOS1oMEFYWlRZejFJTVB0bUZ6bDExY2lqcFpZNGxYX25NTHNhbWgzNjBuUWlIQzk1RHpOcnA5NUxYSU9GaVZJSTl3R0tieWZjdUVqalVfejNoNWxNbV96UDNrUm9ZOEFNai1jdmlIcllDVHVHdm9URl9LeU9Tc211Q2tVUQ?oc=5",
+      "pubDate": "2026-12-17T06:30:00+09:00",
+      "source": "Business Insider Japan"
     }
   ]
 }

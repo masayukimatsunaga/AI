@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:05:51+09:00",
+  "updatedAt": "2026-12-17T08:05:15+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "英消費者物価は3.6%で横ばい、米小売売上高も前月比横ばい|17日の英中銀・欧州中銀、18日の日銀を前に",
-      "link": "https://crypto-times.jp/news-uk-cpi-us-retail-sales-flat-central-banks-1216/",
-      "publishedAt": "2026-12-17T00:30:00+09:00",
-      "source": "CRYPTO TIMES"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、上値重い",
-      "link": "https://zai.diamond.jp/articles/-/500902",
-      "publishedAt": "2026-12-17T00:06:00+09:00",
+      "title": "東京為替見通し=ドル円、162円の攻防に注目",
+      "link": "https://zai.diamond.jp/articles/-/500926",
+      "publishedAt": "2026-12-17T08:00:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "【速報】ドル・円161.83円、ドル反落、米・12月NAHB住宅市場指数は予想外に15年ぶり低水準に落ち込む",
-      "link": "https://zai.diamond.jp/articles/-/500901",
-      "publishedAt": "2026-12-17T00:03:00+09:00",
+      "title": "NY金先物は反落、原油高に伴う米長期金利上昇とドル高が重し",
+      "link": "https://zai.diamond.jp/articles/-/500925",
+      "publishedAt": "2026-12-17T07:55:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "ソフトバンクG株7.2%高、日経平均は一時1,394円安から165円安まで戻す|TSMCのテキサス新工場と米中の半導体協力が追い風",
-      "link": "https://crypto-times.jp/news-nikkei-softbank-group-rebound-tsmc-texas-1216/",
-      "publishedAt": "2026-12-16T23:45:00+09:00",
-      "source": "CRYPTO TIMES"
+      "title": "17日の東京外国為替市場見通し=ドル・円、162円台前半を中心に底堅い展開か",
+      "link": "https://finance.yahoo.co.jp/news/detail/2354299827f7bcad6e5ccc20e4cb9500afa1bc3b",
+      "publishedAt": "2026-12-17T07:51:00+09:00",
+      "source": "ウエルスアドバイザー"
     },
     {
-      "title": "【市場反応】米11月小売売上高は7月来で最小の伸び、ドル伸び悩む",
-      "link": "https://zai.diamond.jp/articles/-/500892",
-      "publishedAt": "2026-12-16T23:06:00+09:00",
-      "source": "ザイFX！"
+      "title": "<きょうの主な経済指標・スケジュール>日銀金融政策決定会合、FOLIOホールディングスがIPO",
+      "link": "https://finance.yahoo.co.jp/news/detail/62e8c9c95e8a91a8bf853c75234016b4098ead6e",
+      "publishedAt": "2026-12-17T07:50:00+09:00",
+      "source": "ウエルスアドバイザー"
     },
     {
-      "title": "米経済指標【小売売上高】",
-      "link": "https://fx.minkabu.jp/news/387343",
-      "publishedAt": "2026-12-16T22:40:00+09:00",
-      "source": "みんかぶ"
+      "title": "シカゴ日本株先物概況・16日 日経平均先物は1165円高の5万8855円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL170200X11C26A2000000/",
+      "publishedAt": "2026-12-17T07:36:00+09:00",
+      "source": "日経新聞"
     },
     {
-      "title": "【速報】米・11月小売売上高は0%",
-      "link": "https://zai.diamond.jp/articles/-/500888",
-      "publishedAt": "2026-12-16T22:30:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "まもなく米小売売上高の発表",
-      "link": "https://fx.minkabu.jp/news/387342",
-      "publishedAt": "2026-12-16T22:20:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "【まもなく】米・11月小売売上高の発表です(日本時間22:30)",
-      "link": "https://zai.diamond.jp/articles/-/500886",
-      "publishedAt": "2026-12-16T22:15:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ユーロドル、売り一服",
-      "link": "https://zai.diamond.jp/articles/-/500884",
-      "publishedAt": "2026-12-16T22:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "植田総裁、戦後最多7回目の利上げへ 17日から日銀決定会合",
-      "link": "https://www.jiji.com/jc/article?k=2026121600946&g=eco",
-      "publishedAt": "2026-12-16T20:31:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "欧州為替:ドル・円は下げづらい、欧州通貨は弱含み",
-      "link": "https://www.zaikei.co.jp/article/20261216/882712.html",
-      "publishedAt": "2026-12-16T20:14:00+09:00",
+      "title": "NY金:反落で3675.80ドル、原油高に伴う米長期金利上昇とドル高が重し",
+      "link": "https://www.zaikei.co.jp/article/20261217/882765.html",
+      "publishedAt": "2026-12-17T07:32:00+09:00",
       "source": "財経新聞"
+    },
+    {
+      "title": "円建てCME先物は16日の225先物比695円高の58855円で推移",
+      "link": "https://zai.diamond.jp/articles/-/500924",
+      "publishedAt": "2026-12-17T07:22:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY為替:米小売売上高の鈍化や12月PMIが予想外に低下",
+      "link": "https://www.zaikei.co.jp/article/20261217/882762.html",
+      "publishedAt": "2026-12-17T07:22:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・16日 ユーロドル、1年9カ月ぶり安値",
+      "link": "https://zai.diamond.jp/articles/-/500921",
+      "publishedAt": "2026-12-17T07:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･4時 ドル円、堅調",
+      "link": "https://zai.diamond.jp/articles/-/500915",
+      "publishedAt": "2026-12-17T04:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為:ドル高値探る、米長期金利上昇",
+      "link": "https://zai.diamond.jp/articles/-/500914",
+      "publishedAt": "2026-12-17T03:58:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為16日 ユーロと英ポンド、対ドルで下落 欧州景気の先行きに不透明感",
+      "link": "https://www.nikkei.com/article/DGXZQOFL16CGH0W6A211C2000000/",
+      "publishedAt": "2026-12-17T02:08:00+09:00",
+      "source": "日経新聞"
     }
   ],
   "recentIndicators": [
@@ -322,6 +322,32 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2026-12-18T08:30:00+09:00",
+      "dateLabel": "12/18",
+      "timeLabel": "08:30",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "11月 全国消費者物価指数（CPI）[前年比]",
+      "result": "",
+      "forecast": "2.6%",
+      "previous": "2.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-18T08:30:00+09:00",
+      "dateLabel": "12/18",
+      "timeLabel": "08:30",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 3,
+      "title": "11月 全国消費者物価指数（CPIコア指数）[前年比]",
+      "result": "",
+      "forecast": "2.6%",
+      "previous": "2.2%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-18T22:30:00+09:00",
       "dateLabel": "12/18",
       "timeLabel": "22:30",
@@ -332,6 +358,19 @@
       "result": "",
       "forecast": "-3355.0億ドル",
       "previous": "-2460.0億ドル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-19T00:00:00+09:00",
+      "dateLabel": "12/18",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12月 ミシガン大学消費者信頼感指数",
+      "result": "",
+      "forecast": "55.7",
+      "previous": "55.7",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -348,36 +387,90 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
-      "scheduledAt": "2026-12-24T00:00:00+09:00",
-      "dateLabel": "12/24",
-      "timeLabel": "00:00",
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
       "countryCode": "us",
       "country": "米国",
       "importance": 4,
-      "title": "11月 新築住宅販売件数 [新築住宅販売件数]",
+      "title": "11月 PCE価格指数[前年比]",
       "result": "",
       "forecast": "",
-      "previous": "70.1万件",
+      "previous": "3.8%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 コアPCE価格指数[前年比]",
+      "result": "",
+      "forecast": "3.3%",
+      "previous": "3.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 耐久財受注[前月比]",
+      "result": "",
+      "forecast": "-0.5%",
+      "previous": "0.2%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "第3四半期 実質GDP[前期比年率]",
+      "result": "",
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 耐久財受注（輸送除くコア）[前月比]",
+      "result": "",
+      "forecast": "0.5%",
+      "previous": "0.5%",
       "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": -2,
+    "score": -3,
     "label": "ドル安・円高材料が優勢",
     "upFactors": [
-      "ソフトバンクG株7.2%高、日経平均は一時1,394円安から165円安まで戻す|TSMCのテキサス新工場と米中の半導体協力が追い風",
+      "NY金先物は反落、原油高に伴う米長期金利上昇とドル高が重し",
+      "NY金:反落で3675.80ドル、原油高に伴う米長期金利上昇とドル高が重し",
       "米国 11月 小売売上高（自動車除くコア）[前月比]：結果 0.0%／予想 -0.1%"
     ],
     "downFactors": [
+      "シカゴ日本株先物概況・16日 日経平均先物は1165円高の5万8855円",
+      "円建てCME先物は16日の225先物比695円高の58855円で推移",
       "米国 11月 鉱工業生産指数[前月比]：結果 -0.1%／予想 0.0%",
       "米国 12月 製造業PMI（購買担当者景気指数）：結果 52.2／予想 54.0",
-      "米国 12月 サービス業PMI（購買担当者景気指数）：結果 51.7／予想 54.4",
-      "米国 12月 ｺﾝﾎﾟｼﾞｯﾄPMI（購買担当者景気指数）：結果 51.3／予想 54.0"
+      "米国 12月 サービス業PMI（購買担当者景気指数）：結果 51.7／予想 54.4"
     ],
     "neutralFactors": [
-      "英消費者物価は3.6%で横ばい、米小売売上高も前月比横ばい|17日の英中銀・欧州中銀、18日の日銀を前に",
-      "ニューヨーク外国為替市場概況・24時 ドル円、上値重い",
-      "【速報】ドル・円161.83円、ドル反落、米・12月NAHB住宅市場指数は予想外に15年ぶり低水準に落ち込む"
+      "東京為替見通し=ドル円、162円の攻防に注目",
+      "17日の東京外国為替市場見通し=ドル・円、162円台前半を中心に底堅い展開か",
+      "<きょうの主な経済指標・スケジュール>日銀金融政策決定会合、FOLIOホールディングスがIPO"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
