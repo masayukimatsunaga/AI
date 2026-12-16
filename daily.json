@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:57:54+09:00",
+  "updatedAt": "2026-12-16T18:44:39+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,64 +9,65 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "162円に向けて続伸　米コアPPIに注目",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜162円に向けて続伸　米コアPPIに注目」 外為どっとコム トゥデイ 2026年12月15日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/15/083959",
-    "publishedAt": "2026-12-15T08:39:59+09:00",
-    "createdAt": "2026-12-15T08:30:00+09:00",
+    "headline": "一時162円台乗せも上値重い　米小売売上高は底堅さを示すか",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜一時162円台乗せも上値重い　米小売売上高は底堅さを示すか」 外為どっとコム トゥデイ 2026年12月16日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/16/083802",
+    "publishedAt": "2026-12-16T08:38:02+09:00",
+    "createdAt": "2026-12-16T08:30:00+09:00",
     "forecastRange": {
-      "low": 161.2,
+      "low": 161.3,
       "high": 162.5
     },
-    "outlook": "円安是正の為替介入は正当化しにくい",
+    "outlook": "再び162円台乗せを試す可能性",
     "factors": [
-      "日銀短観 大企業DIが25年振り高水準",
-      "セントルイス連銀総裁「春にかけて一段の対応が必要」"
+      "中国小売売上高 予想を下回る",
+      "英失業率悪化",
+      "独ZEW景気期待指数 大幅に低下"
     ],
     "events": [
       {
-        "text": "11:00 〇 (中) 11月小売売上高",
+        "text": "16:00 〇 (英) 11月消費者物価指数",
         "importance": "medium"
       },
       {
-        "text": "16:00 〇 (英) 8-10月失業率（ILO方式）",
+        "text": "17:30 〇 (独) 12月製造業PMI・速報値",
         "importance": "medium"
       },
       {
-        "text": "16:00 〇 (英) 8-10月週平均賃金・除賞与（前年比）",
+        "text": "17:30 〇 (独) 12月サービス業PMI・速報値",
         "importance": "medium"
       },
       {
-        "text": "16:00 〇 (英) 11月失業保険申請件数",
+        "text": "18:00 〇 (ユーロ圏) 12月製造業PMI・速報値",
         "importance": "medium"
       },
       {
-        "text": "16:00 〇 (英) 11月失業率",
+        "text": "18:00 〇 (ユーロ圏) 12月サービス業PMI・速報値",
         "importance": "medium"
       },
       {
-        "text": "19:00 〇 (独) 12月ZEW景況感調査",
+        "text": "18:30 〇 (英) 12月製造業PMI・速報値",
         "importance": "medium"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261215/20261215083135.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261216/20261216083127.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "ドル円は4カ月半ぶりに162円到達、大台付近にオーダーが集まり始める",
-    "sourceTitle": "ドル円は4カ月半ぶりに162円到達、大台付近にオーダーが集まり始める　今日の外為注文情報　2026/12/15 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/15/171552",
-    "publishedAt": "2026-12-15T17:15:52+09:00",
-    "createdAt": "2026-12-15T17:10:00+09:00",
-    "summary": "現行水準の上側では161.900円、162.000円、162.050円、162.150円に売りオーダーが観測される。一方、下方向は161.500円、161.750円に買いオーダーが観測されるほか、161.550円にストップ売りが確認できる。",
+    "headline": "ドル円は162円近辺で底堅く推移到達、162.30円に売り集まり始める",
+    "sourceTitle": "ドル円は162円近辺で底堅く推移到達、162.30円に売り集まり始める　今日の外為注文情報　2026/12/16 17:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/16/171658",
+    "publishedAt": "2026-12-16T17:16:58+09:00",
+    "createdAt": "2026-12-16T17:10:00+09:00",
+    "summary": "現行水準の上側では162.150円（執筆時点では恐らく約定済）、162.200円、162.300円、162.500円に売りオーダーが観測される。一方、下方向では161.900円に買いオーダーが観測されるほか、161.700円にストップ売りが確認できる。",
     "sellLevels": [
-      161.9,
-      162.0,
-      162.05,
-      162.15
+      162.15,
+      162.2,
+      162.3,
+      162.5
     ],
     "buyLevels": [],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261215/20261215171127.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261216/20261216170651.png",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
