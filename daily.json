@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:07:33+09:00",
+  "updatedAt": "2026-12-17T20:57:00+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -54,20 +54,21 @@
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "ドル円は162円近辺で底堅く推移到達、162.30円に売り集まり始める",
-    "sourceTitle": "ドル円は162円近辺で底堅く推移到達、162.30円に売り集まり始める　今日の外為注文情報　2026/12/16 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/16/171658",
-    "publishedAt": "2026-12-16T17:16:58+09:00",
-    "createdAt": "2026-12-16T17:10:00+09:00",
-    "summary": "現行水準の上側では162.150円（執筆時点では恐らく約定済）、162.200円、162.300円、162.500円に売りオーダーが観測される。一方、下方向では161.900円に買いオーダーが観測されるほか、161.700円にストップ売りが確認できる。",
+    "headline": "ドル円は162円前半で底堅い、買いは162.00円より下側に観測",
+    "sourceTitle": "ドル円は162円前半で底堅い、買いは162.00円より下側に観測　今日の外為注文情報　2026/12/17 17:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/17/171543",
+    "publishedAt": "2026-12-17T17:15:43+09:00",
+    "createdAt": "2026-12-17T17:10:00+09:00",
+    "summary": "現行水準の上側では162.200円、162.250円、162.300円、162.400円、162.500円に売りオーダーが観測される。一方、下方向では161.850円、161.950円に買いオーダーが観測される。",
     "sellLevels": [
-      162.15,
       162.2,
+      162.25,
       162.3,
+      162.4,
       162.5
     ],
     "buyLevels": [],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261216/20261216170651.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261217/20261217171034.png",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
