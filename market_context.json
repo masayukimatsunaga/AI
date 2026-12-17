@@ -1,15 +1,52 @@
 {
-  "updatedAt": "2026-12-18T01:57:25+09:00",
+  "updatedAt": "2026-12-18T06:16:27+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
     "fxUrl": "https://225225.jp/4fx/",
     "scheduleUrl": "https://nikkei225jp.com/schedule/",
     "feeds": [
-      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js"
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js",
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js"
     ]
   },
   "news": [
+    {
+      "title": "日経平均先物、大取の夜間取引で上昇 1250円高の6万1150円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL1802M0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T06:12:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "〈それ本当?〉日銀は｢賃金と物価が上がるメカニズムが復活した｣というけれど…答えが出るのは｢円安と原油高｣の終わり | 政治・経済・投資 |…",
+      "link": "https://toyokeizai.net/articles/-/967786?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "publishedAt": "2026-12-18T06:00:00+09:00",
+      "source": "東洋経済オンライン"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い",
+      "link": "https://zai.diamond.jp/articles/-/501012",
+      "publishedAt": "2026-12-18T04:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為17日 ユーロ、対ドルで上昇、英ポンドは大きく振れる場面も",
+      "link": "https://www.nikkei.com/article/DGXZQOFL17BFY0X11C26A2000000/",
+      "publishedAt": "2026-12-18T02:16:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･2時 ドル円、下値が切り上がる",
+      "link": "https://zai.diamond.jp/articles/-/501007",
+      "publishedAt": "2026-12-18T02:04:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "米決済の中枢Fedwireは安全か―FRB高官が相次ぎ技術障害のリスクに言及",
+      "link": "https://www.zaikei.co.jp/article/20261218/882967.html",
+      "publishedAt": "2026-12-18T00:59:00+09:00",
+      "source": "財経新聞"
+    },
     {
       "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、上値重い",
       "link": "https://zai.diamond.jp/articles/-/501000",
@@ -33,71 +70,9 @@
       "link": "https://zai.diamond.jp/articles/-/500994",
       "publishedAt": "2026-12-17T22:37:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、161.10円まで下落 明日の日銀会合控えてロングの投げも",
-      "link": "https://zai.diamond.jp/articles/-/500978",
-      "publishedAt": "2026-12-17T21:56:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、戻り鈍い 161.69円まで下押す",
-      "link": "https://zai.diamond.jp/articles/-/500977",
-      "publishedAt": "2026-12-17T21:48:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/17】英中銀・ECBは利上げ予想!ドル円のカギは米2年債?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=2TtdWOor450",
-      "publishedAt": "2026-12-17T20:30:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "欧州為替:ドル・円はじり安、欧州通貨買い",
-      "link": "https://www.zaikei.co.jp/article/20261217/882937.html",
-      "publishedAt": "2026-12-17T20:13:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ユーロドル、強含み",
-      "link": "https://zai.diamond.jp/articles/-/500975",
-      "publishedAt": "2026-12-17T20:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY為替見通し=ドル円、新規失業保険申請件数に要注目 12月米雇用統計調査対象週",
-      "link": "https://zai.diamond.jp/articles/-/500974",
-      "publishedAt": "2026-12-17T19:42:00+09:00",
-      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-17T00:30:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12/05 - 12/11 ガソリン在庫[前週比]",
-      "result": "310.9万バレル",
-      "forecast": "",
-      "previous": "441.5万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-17T00:30:00+09:00",
-      "dateLabel": "12/16",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12/05 - 12/11 留出油在庫[前週比]",
-      "result": "63.7万バレル",
-      "forecast": "",
-      "previous": "589.4万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-17T22:30:00+09:00",
       "dateLabel": "12/17",
@@ -352,19 +327,20 @@
     "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
+      "〈それ本当?〉日銀は｢賃金と物価が上がるメカニズムが復活した｣というけれど…答えが出るのは｢円安と原油高｣の終わり | 政治・経済・投資 |…",
       "米国 12/06 - 12/12 新規失業保険申請件数：結果 18.1万件／予想 19.4万件",
       "米国 11/29 - 12/05 失業保険継続受給者数：結果 168.3万件／予想 168.8万件"
     ],
-    "downFactors": [],
+    "downFactors": [
+      "日経平均先物、大取の夜間取引で上昇 1250円高の6万1150円"
+    ],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況・24時 ユーロドル、上値重い",
-      "NY外為:ポンド売り、英中銀は予想外に据え置き決定。",
-      "NY外為:ポンド売り、英中銀は予想外に据え置き決定"
+      "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い",
+      "ロンドン外為17日 ユーロ、対ドルで上昇、英ポンドは大きく振れる場面も",
+      "ニューヨーク外国為替市場概況･2時 ドル円、下値が切り上がる"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
-  "warnings": [
-    "ニュース取得失敗: Could not fetch https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js: HTTP Error 404: Not Found"
-  ],
+  "warnings": [],
   "disclaimer": "公開情報の機械整理であり、売買推奨や将来の価格保証ではありません。"
 }

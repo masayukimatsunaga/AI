@@ -1,10 +1,46 @@
 {
-  "updatedAt": "2026-12-18T01:57:25+09:00",
+  "updatedAt": "2026-12-18T06:16:27+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "【テクニカル】乖離ランク＝順位は変わらずドル円のみがプラス",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LZFNHWFZjYnZzMFI5Umwtci1sMXdiVHBNd2lLellkNVEwYnByQjFiU19Rc3oxQUM4ckxoX2Fpc0c3XzhqZVpqVUYycUdIM1N1Qms2M2d1bWFrN2U4ZW95VHNudw?oc=5",
+      "pubDate": "2026-12-18T04:51:37+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "「低調」20年入札が映す金利先高観 円安で日銀後手リスクへ警戒再燃",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oaUQ0cWNoclU5MHhNem1lZDJKbk54dW82YXpqRlFGanFPckxRUDVYMFk5VjlvWlk2NmtyLUtHTGNsNzVYX29jR29jTGpTQmJGVnhUWXByWm5tV2JyX1NiNUFkemdDMlE2OWtSbg?oc=5",
+      "pubDate": "2026-12-18T04:30:00+09:00",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い",
+      "link": "https://zai.diamond.jp/articles/-/501012",
+      "pubDate": "2026-12-18T04:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為17日 ユーロ、対ドルで上昇、英ポンドは大きく振れる場面も",
+      "link": "https://www.nikkei.com/article/DGXZQOFL17BFY0X11C26A2000000/",
+      "pubDate": "2026-12-18T02:16:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･2時 ドル円、下値が切り上がる(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1NxcEl4aUxQcHk0dzBKdVVlN3lKcWZzWjZQem9yT1FvRlR5cVVlbzdaTlVxSmxrLVY2UXdNM1RRX0VaQlVGRmVBUW5faFZEbGE2cVhiUDNLa0ZOV0dQdlRiVzVpYU1VTEs5cFF4S1h4NXV5OE0wdUZhb2dvTEpRYkdURlgtMkE?oc=5",
+      "pubDate": "2026-12-18T02:04:33+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･2時 ドル円、下値が切り上がる",
+      "link": "https://zai.diamond.jp/articles/-/501007",
+      "pubDate": "2026-12-18T02:04:00+09:00",
+      "source": "ザイFX！"
+    },
     {
       "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、上値重い",
       "link": "https://zai.diamond.jp/articles/-/501000",
@@ -36,12 +72,6 @@
       "source": "みんかぶ FX/為替"
     },
     {
-      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-      "pubDate": "2026-12-17T23:00:33+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
       "title": "円急騰、一時161円近辺 為替介入巡り疑心暗鬼の買い",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KcGdiZkpaaWNNSEFIbDBuYVNIOXJoSXF2OVJmcnF0NXMxZGNmb2hQTkJYckJZOFN6Z0pKRU9mcDhCbHVPVVlBQ2lwUS1wUjBlbUhsS01lV2NiY1FvVl9LRUsxU2FIS3VhS0RJSg?oc=5",
       "pubDate": "2026-12-17T22:38:29+09:00",
@@ -58,36 +88,6 @@
       "link": "https://zai.diamond.jp/articles/-/500994",
       "pubDate": "2026-12-17T22:37:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円急落、一時１６１．０５レベル＝ロンドン為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BNG82SFVhSzlVY0t5ZWV6MHhIcERCSV9fSFVabi1RNkNPbVN0VnA1MW8wWnprZ0FUb2k1NldxXzZTbGttbEdYQg?oc=5",
-      "pubDate": "2026-12-17T21:59:50+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル円、161.10円まで下落 明日の日銀会合控えてロングの投げも",
-      "link": "https://zai.diamond.jp/articles/-/500978",
-      "pubDate": "2026-12-17T21:56:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、戻り鈍い 161.69円まで下押す(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVF9fZGFySWpkLS1MbXFLU3dqaTY4VGd1VTk2SHEtNndZcGJkVndUM29aVDdEdzVmd2VmU2lIRmhaRzgzQUNPOFd4TkhQZTRyWjRBXzVnZlNSQVowLVpxd3kxSUxkNmFabmNPTW9qOXdUZWtlOWtjNHRZaTFBbDZZTTlQUzktWkk?oc=5",
-      "pubDate": "2026-12-17T21:48:18+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ドル円、戻り鈍い 161.69円まで下押す",
-      "link": "https://zai.diamond.jp/articles/-/500977",
-      "pubDate": "2026-12-17T21:48:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/17】英中銀・ECBは利上げ予想!ドル円のカギは米2年債?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=2TtdWOor450",
-      "pubDate": "2026-12-17T20:30:00+09:00",
-      "source": "ひまわり証券"
     }
   ]
 }
