@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:44:39+09:00",
+  "updatedAt": "2026-12-17T11:07:33+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,48 +9,48 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "一時162円台乗せも上値重い　米小売売上高は底堅さを示すか",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜一時162円台乗せも上値重い　米小売売上高は底堅さを示すか」 外為どっとコム トゥデイ 2026年12月16日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/16/083802",
-    "publishedAt": "2026-12-16T08:38:02+09:00",
-    "createdAt": "2026-12-16T08:30:00+09:00",
+    "headline": "163円視野",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜163円視野」 外為どっとコム トゥデイ 2026年12月17日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/17/083644",
+    "publishedAt": "2026-12-17T08:36:44+09:00",
+    "createdAt": "2026-12-17T08:30:00+09:00",
     "forecastRange": {
-      "low": 161.3,
-      "high": 162.5
+      "low": 161.7,
+      "high": 162.9
     },
-    "outlook": "再び162円台乗せを試す可能性",
+    "outlook": "下値が堅い反面、上値は軽い展開",
     "factors": [
-      "中国小売売上高 予想を下回る",
-      "英失業率悪化",
-      "独ZEW景気期待指数 大幅に低下"
+      "日本の貿易赤字 予想を大幅に上回る",
+      "英CPI 予想を下回る",
+      "独PMI 前月から低下"
     ],
     "events": [
       {
-        "text": "16:00 〇 (英) 11月消費者物価指数",
+        "text": "21:00 ◎ (英) BOE政策金利",
+        "importance": "high"
+      },
+      {
+        "text": "21:00 ◎ (英) MPC議事録",
+        "importance": "high"
+      },
+      {
+        "text": "21:30 ◎ (英) ベイリーBOE総裁講演",
+        "importance": "high"
+      },
+      {
+        "text": "22:15 ◎ (ユーロ圏) ECB政策金利",
+        "importance": "high"
+      },
+      {
+        "text": "22:30 〇 (米) 新規失業保険申請件数",
         "importance": "medium"
       },
       {
-        "text": "17:30 〇 (独) 12月製造業PMI・速報値",
-        "importance": "medium"
-      },
-      {
-        "text": "17:30 〇 (独) 12月サービス業PMI・速報値",
-        "importance": "medium"
-      },
-      {
-        "text": "18:00 〇 (ユーロ圏) 12月製造業PMI・速報値",
-        "importance": "medium"
-      },
-      {
-        "text": "18:00 〇 (ユーロ圏) 12月サービス業PMI・速報値",
-        "importance": "medium"
-      },
-      {
-        "text": "18:30 〇 (英) 12月製造業PMI・速報値",
-        "importance": "medium"
+        "text": "22:45 ◎ (ユーロ圏) ラガルドECB総裁講演",
+        "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261216/20261216083127.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261217/20261217082816.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
