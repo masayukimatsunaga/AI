@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:40:33+09:00",
+  "updatedAt": "2026-12-18T22:26:06+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,75 +12,75 @@
   },
   "news": [
     {
-      "title": "日経平均大引け 続伸 716円高の6万482円",
-      "link": "https://www.nikkei.com/article/DGXZQOFL186JC0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T15:36:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "日経平均大引け:前日比716.39円高の60482.35円",
-      "link": "https://zai.diamond.jp/articles/-/501057",
-      "publishedAt": "2026-12-18T15:32:00+09:00",
+      "title": "欧州外国為替市場概況・22時 ドル円、もみ合い",
+      "link": "https://zai.diamond.jp/articles/-/501074",
+      "publishedAt": "2026-12-18T22:04:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "中継・日銀総裁会見 利上げ決定",
-      "link": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
-      "publishedAt": "2026-12-18T15:28:00+09:00",
-      "source": "Yahoo!"
+      "title": "【緊急解説】日銀1.5%へ利上げ。次は3月?ドル円相場の行方は",
+      "link": "https://media.rakuten-sec.net/articles/-/54372",
+      "publishedAt": "2026-12-18T21:00:00+09:00",
+      "source": "toshiru"
     },
     {
-      "title": "債券15時 長期金利、一時2.720%に上昇 日銀総裁会見待ち",
-      "link": "https://www.nikkei.com/article/DGXZQOFL184YJ0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T15:23:00+09:00",
-      "source": "日経新聞"
+      "title": "[動画]日銀1.5%へ利上げ、次の焦点は3月?日米金利差の拡大で円安は進むのか",
+      "link": "https://media.rakuten-sec.net/articles/-/54374",
+      "publishedAt": "2026-12-18T20:52:00+09:00",
+      "source": "toshiru"
     },
     {
-      "title": "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=kaOMInrGwfI",
-      "publishedAt": "2026-12-18T15:14:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "東京為替:ドル・円は一段安、円買い主導で",
-      "link": "https://www.zaikei.co.jp/article/20261218/883186.html",
-      "publishedAt": "2026-12-18T15:13:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "三菱UFJなど銀行株が小動き 日銀利上げ決定も「先々の景気減速意識」",
-      "link": "https://www.nikkei.com/article/DGXZQOFL183RC0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T15:12:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "18日の東京外国為替市場=ドル・円、160円台後半で推移",
-      "link": "https://finance.yahoo.co.jp/news/detail/009f41e4eac18ebc54a4862341f6929f0017a363",
-      "publishedAt": "2026-12-18T15:06:00+09:00",
-      "source": "ウエルスアドバイザー"
-    },
-    {
-      "title": "日経平均は653円高、日銀総裁の会見や米経済指標に関心",
-      "link": "https://www.zaikei.co.jp/article/20261218/883185.html",
-      "publishedAt": "2026-12-18T14:52:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "ドル円、戻り鈍い 一時160.83円まで下値広げる",
-      "link": "https://zai.diamond.jp/articles/-/501053",
-      "publishedAt": "2026-12-18T14:45:00+09:00",
+      "title": "欧州外国為替市場概況・20時 ドル円、強含み",
+      "link": "https://zai.diamond.jp/articles/-/501071",
+      "publishedAt": "2026-12-18T20:06:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "日経平均VIは上昇、日銀総裁の会見も警戒",
-      "link": "https://www.zaikei.co.jp/article/20261218/883178.html",
-      "publishedAt": "2026-12-18T14:23:00+09:00",
+      "title": "欧州為替:ドル・円は戻り一服、材料出尽くし",
+      "link": "https://www.zaikei.co.jp/article/20261218/883215.html",
+      "publishedAt": "2026-12-18T19:56:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "東京為替:ドル・円は変わらず、欧州通貨は伸び悩み",
-      "link": "https://www.zaikei.co.jp/article/20261218/883177.html",
-      "publishedAt": "2026-12-18T14:21:00+09:00",
+      "title": "NY為替見通し=ドル円、1年先・5年先期待インフレ率を見極め 調整のドル売り続くか",
+      "link": "https://zai.diamond.jp/articles/-/501070",
+      "publishedAt": "2026-12-18T19:43:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "欧州為替:ドル・円はじり高、161円半ば",
+      "link": "https://www.zaikei.co.jp/article/20261218/883214.html",
+      "publishedAt": "2026-12-18T19:31:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "【日銀利上げ】政策金利1.5%、住宅ローン3000万円の返済額はどうなる?預金・企業への影響も試算",
+      "link": "https://kabu-ir.com/article/522313562.html",
+      "publishedAt": "2026-12-18T19:30:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "【円安は終わらない】唐鎌大輔氏が2027年のドル円相場を展望/円安が「新たな次元」に入る“きっかけ”/「円安抑止のための利上げ」に限界?/A…",
+      "link": "https://toyokeizai.net/articles/-/968040?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "publishedAt": "2026-12-18T19:00:00+09:00",
+      "source": "東洋経済オンライン"
+    },
+    {
+      "title": "日銀、1.5%に利上げ 物価上振れ注視、「為替は重要要因」―37年ぶり年3回・決定会合",
+      "link": "https://www.jiji.com/jc/article?k=2026121800189&g=eco",
+      "publishedAt": "2026-12-18T18:50:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "ロンドン外為9時半 ユーロ、対ドルで上昇 買い戻し優勢",
+      "link": "https://www.nikkei.com/article/DGXZQOFL187AB0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T18:45:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "欧州為替:ドル・円は小じっかり、ドルに買戻し",
+      "link": "https://www.zaikei.co.jp/article/20261218/883210.html",
+      "publishedAt": "2026-12-18T18:38:00+09:00",
       "source": "財経新聞"
     }
   ],
@@ -336,23 +336,23 @@
     }
   ],
   "fundamental": {
-    "score": -1,
+    "score": 1,
     "label": "材料は拮抗",
     "upFactors": [
+      "[動画]日銀1.5%へ利上げ、次の焦点は3月?日米金利差の拡大で円安は進むのか",
       "米国 12/06 - 12/12 新規失業保険申請件数：結果 18.1万件／予想 19.4万件",
       "米国 11/29 - 12/05 失業保険継続受給者数：結果 168.3万件／予想 168.8万件",
       "日本 11月 全国消費者物価指数（CPI）[前年比]：結果 2.5%／予想 2.6%"
     ],
     "downFactors": [
-      "日経平均大引け 続伸 716円高の6万482円",
-      "日経平均大引け:前日比716.39円高の60482.35円",
-      "中継・日銀総裁会見 利上げ決定",
-      "三菱UFJなど銀行株が小動き 日銀利上げ決定も「先々の景気減速意識」"
+      "【緊急解説】日銀1.5%へ利上げ。次は3月?ドル円相場の行方は",
+      "[動画]日銀1.5%へ利上げ、次の焦点は3月?日米金利差の拡大で円安は進むのか",
+      "【日銀利上げ】政策金利1.5%、住宅ローン3000万円の返済額はどうなる?預金・企業への影響も試算"
     ],
     "neutralFactors": [
-      "債券15時 長期金利、一時2.720%に上昇 日銀総裁会見待ち",
-      "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
-      "東京為替:ドル・円は一段安、円買い主導で"
+      "欧州外国為替市場概況・22時 ドル円、もみ合い",
+      "欧州外国為替市場概況・20時 ドル円、強含み",
+      "欧州為替:ドル・円は戻り一服、材料出尽くし"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
