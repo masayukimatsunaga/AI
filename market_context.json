@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:16:27+09:00",
+  "updatedAt": "2026-12-18T09:47:18+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,64 +12,76 @@
   },
   "news": [
     {
-      "title": "日経平均先物、大取の夜間取引で上昇 1250円高の6万1150円",
-      "link": "https://www.nikkei.com/article/DGXZQOFL1802M0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T06:12:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "〈それ本当?〉日銀は｢賃金と物価が上がるメカニズムが復活した｣というけれど…答えが出るのは｢円安と原油高｣の終わり | 政治・経済・投資 |…",
-      "link": "https://toyokeizai.net/articles/-/967786?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "publishedAt": "2026-12-18T06:00:00+09:00",
-      "source": "東洋経済オンライン"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い",
-      "link": "https://zai.diamond.jp/articles/-/501012",
-      "publishedAt": "2026-12-18T04:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ロンドン外為17日 ユーロ、対ドルで上昇、英ポンドは大きく振れる場面も",
-      "link": "https://www.nikkei.com/article/DGXZQOFL17BFY0X11C26A2000000/",
-      "publishedAt": "2026-12-18T02:16:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･2時 ドル円、下値が切り上がる",
-      "link": "https://zai.diamond.jp/articles/-/501007",
-      "publishedAt": "2026-12-18T02:04:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米決済の中枢Fedwireは安全か―FRB高官が相次ぎ技術障害のリスクに言及",
-      "link": "https://www.zaikei.co.jp/article/20261218/882967.html",
-      "publishedAt": "2026-12-18T00:59:00+09:00",
+      "title": "日経平均は402円高でスタート、ハーモニックや三菱重などが上昇",
+      "link": "https://www.zaikei.co.jp/article/20261218/883038.html",
+      "publishedAt": "2026-12-18T09:39:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、上値重い",
-      "link": "https://zai.diamond.jp/articles/-/501000",
-      "publishedAt": "2026-12-18T00:08:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ポンド売り、英中銀は予想外に据え置き決定。",
-      "link": "https://zai.diamond.jp/articles/-/500998",
-      "publishedAt": "2026-12-17T23:59:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ポンド売り、英中銀は予想外に据え置き決定",
-      "link": "https://www.zaikei.co.jp/article/20261217/882958.html",
-      "publishedAt": "2026-12-17T23:50:00+09:00",
+      "title": "東京為替:ドル・円は161円61銭付近に小幅上昇、日銀会合の結果に関心",
+      "link": "https://www.zaikei.co.jp/article/20261218/883034.html",
+      "publishedAt": "2026-12-18T09:33:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "【速報】ドル・円161.21円、ドル下げ止まる、米先週分新規失業保険申請件数は1969年来で最低",
-      "link": "https://zai.diamond.jp/articles/-/500994",
-      "publishedAt": "2026-12-17T22:37:00+09:00",
+      "title": "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引",
+      "link": "https://www.nikkei.com/article/DGXZQOFL180NT0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T09:30:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "円相場、161円47~48銭 18日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026121800391&g=eco",
+      "publishedAt": "2026-12-18T09:07:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "日経平均寄り付き:前日比402.17円高の60168.13円",
+      "link": "https://zai.diamond.jp/articles/-/501030",
+      "publishedAt": "2026-12-18T09:06:00+09:00",
       "source": "ザイFX！"
+    },
+    {
+      "title": "日経平均は586円高、寄り後は堅調",
+      "link": "https://www.zaikei.co.jp/article/20261218/883019.html",
+      "publishedAt": "2026-12-18T09:06:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は161円48銭付近でもみ合い、日銀会合を控え様子見",
+      "link": "https://www.zaikei.co.jp/article/20261218/883017.html",
+      "publishedAt": "2026-12-18T09:02:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "外為8時30分 円相場、上昇し161円台半ば 対ユーロは下落",
+      "link": "https://www.nikkei.com/article/DGXZQOFL180GD0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T08:53:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ドル円は161.50円近辺、SGX日経225先物は60705円で開始",
+      "link": "https://zai.diamond.jp/articles/-/501028",
+      "publishedAt": "2026-12-18T08:32:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "米先週分新規失業保険申請件数は1969年来で最低水準、雇用削減が抑制されている証拠もシステム障害の影響で労働市場判断困難",
+      "link": "https://zai.diamond.jp/articles/-/501026",
+      "publishedAt": "2026-12-18T08:23:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "東京為替見通し=ドル円、日銀の金融政策イベントに注目",
+      "link": "https://zai.diamond.jp/articles/-/501022",
+      "publishedAt": "2026-12-18T08:00:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY円相場、反発 1ドル=161円45〜55銭 ドル売り優勢",
+      "link": "https://www.nikkei.com/article/DGXZQOFL17CRT0X11C26A2000000/",
+      "publishedAt": "2026-12-18T07:56:00+09:00",
+      "source": "日経新聞"
     }
   ],
   "recentIndicators": [
@@ -176,9 +188,7 @@
       "forecast": "0.4%",
       "previous": "-4.7%",
       "url": "https://nikkei225jp.com/schedule/"
-    }
-  ],
-  "upcomingIndicators": [
+    },
     {
       "scheduledAt": "2026-12-18T08:30:00+09:00",
       "dateLabel": "12/18",
@@ -187,7 +197,7 @@
       "country": "日本",
       "importance": 3,
       "title": "11月 全国消費者物価指数（CPI）[前年比]",
-      "result": "",
+      "result": "2.5%",
       "forecast": "2.6%",
       "previous": "2.3%",
       "url": "https://nikkei225jp.com/schedule/"
@@ -200,11 +210,13 @@
       "country": "日本",
       "importance": 3,
       "title": "11月 全国消費者物価指数（CPIコア指数）[前年比]",
-      "result": "",
+      "result": "2.6%",
       "forecast": "2.6%",
       "previous": "2.2%",
       "url": "https://nikkei225jp.com/schedule/"
-    },
+    }
+  ],
+  "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-18T22:30:00+09:00",
       "dateLabel": "12/18",
@@ -324,20 +336,23 @@
     }
   ],
   "fundamental": {
-    "score": 2,
-    "label": "ドル高・円安材料が優勢",
+    "score": -1,
+    "label": "材料は拮抗",
     "upFactors": [
-      "〈それ本当?〉日銀は｢賃金と物価が上がるメカニズムが復活した｣というけれど…答えが出るのは｢円安と原油高｣の終わり | 政治・経済・投資 |…",
       "米国 12/06 - 12/12 新規失業保険申請件数：結果 18.1万件／予想 19.4万件",
-      "米国 11/29 - 12/05 失業保険継続受給者数：結果 168.3万件／予想 168.8万件"
+      "米国 11/29 - 12/05 失業保険継続受給者数：結果 168.3万件／予想 168.8万件",
+      "日本 11月 全国消費者物価指数（CPI）[前年比]：結果 2.5%／予想 2.6%"
     ],
     "downFactors": [
-      "日経平均先物、大取の夜間取引で上昇 1250円高の6万1150円"
+      "日経平均は402円高でスタート、ハーモニックや三菱重などが上昇",
+      "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引",
+      "日経平均寄り付き:前日比402.17円高の60168.13円",
+      "日経平均は586円高、寄り後は堅調"
     ],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い",
-      "ロンドン外為17日 ユーロ、対ドルで上昇、英ポンドは大きく振れる場面も",
-      "ニューヨーク外国為替市場概況･2時 ドル円、下値が切り上がる"
+      "東京為替:ドル・円は161円61銭付近に小幅上昇、日銀会合の結果に関心",
+      "円相場、161円47~48銭 18日午前9時現在",
+      "東京為替:ドル・円は161円48銭付近でもみ合い、日銀会合を控え様子見"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
