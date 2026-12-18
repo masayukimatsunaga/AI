@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:26:06+09:00",
+  "updatedAt": "2026-12-19T03:25:19+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,42 @@
     ]
   },
   "news": [
+    {
+      "title": "ニューヨーク外国為替市場概況･2時 ドル円、買い一服",
+      "link": "https://zai.diamond.jp/articles/-/501091",
+      "publishedAt": "2026-12-19T02:04:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為18日 ユーロ、対ドルで下落 米利上げ観測が根強く",
+      "link": "https://www.nikkei.com/article/DGXZQOFL18D390Y6A211C2000000/",
+      "publishedAt": "2026-12-19T02:02:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "NY外為:ドル高値更新、NY原油先物上昇に転じる",
+      "link": "https://zai.diamond.jp/articles/-/501090",
+      "publishedAt": "2026-12-19T01:30:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為:ドル高値更新、NY原油先物は上昇に転じる",
+      "link": "https://www.zaikei.co.jp/article/20261219/883219.html",
+      "publishedAt": "2026-12-19T01:20:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、強含み",
+      "link": "https://zai.diamond.jp/articles/-/501087",
+      "publishedAt": "2026-12-19T00:04:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ドル、買い優勢 ドル円は一時161.69円まで上げる",
+      "link": "https://zai.diamond.jp/articles/-/501080",
+      "publishedAt": "2026-12-18T22:58:00+09:00",
+      "source": "ザイFX！"
+    },
     {
       "title": "欧州外国為替市場概況・22時 ドル円、もみ合い",
       "link": "https://zai.diamond.jp/articles/-/501074",
@@ -46,71 +82,9 @@
       "link": "https://zai.diamond.jp/articles/-/501070",
       "publishedAt": "2026-12-18T19:43:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替:ドル・円はじり高、161円半ば",
-      "link": "https://www.zaikei.co.jp/article/20261218/883214.html",
-      "publishedAt": "2026-12-18T19:31:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "【日銀利上げ】政策金利1.5%、住宅ローン3000万円の返済額はどうなる?預金・企業への影響も試算",
-      "link": "https://kabu-ir.com/article/522313562.html",
-      "publishedAt": "2026-12-18T19:30:00+09:00",
-      "source": "日本インタビュ新聞"
-    },
-    {
-      "title": "【円安は終わらない】唐鎌大輔氏が2027年のドル円相場を展望/円安が「新たな次元」に入る“きっかけ”/「円安抑止のための利上げ」に限界?/A…",
-      "link": "https://toyokeizai.net/articles/-/968040?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "publishedAt": "2026-12-18T19:00:00+09:00",
-      "source": "東洋経済オンライン"
-    },
-    {
-      "title": "日銀、1.5%に利上げ 物価上振れ注視、「為替は重要要因」―37年ぶり年3回・決定会合",
-      "link": "https://www.jiji.com/jc/article?k=2026121800189&g=eco",
-      "publishedAt": "2026-12-18T18:50:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "ロンドン外為9時半 ユーロ、対ドルで上昇 買い戻し優勢",
-      "link": "https://www.nikkei.com/article/DGXZQOFL187AB0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T18:45:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "欧州為替:ドル・円は小じっかり、ドルに買戻し",
-      "link": "https://www.zaikei.co.jp/article/20261218/883210.html",
-      "publishedAt": "2026-12-18T18:38:00+09:00",
-      "source": "財経新聞"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-17T22:30:00+09:00",
-      "dateLabel": "12/17",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12/06 - 12/12 新規失業保険申請件数",
-      "result": "18.1万件",
-      "forecast": "19.4万件",
-      "previous": "19.3万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-17T22:30:00+09:00",
-      "dateLabel": "12/17",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11/29 - 12/05 失業保険継続受給者数",
-      "result": "168.3万件",
-      "forecast": "168.8万件",
-      "previous": "166.1万件",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-17T22:30:00+09:00",
       "dateLabel": "12/17",
@@ -214,9 +188,7 @@
       "forecast": "1.5%",
       "previous": "1.25%",
       "url": "https://nikkei225jp.com/schedule/"
-    }
-  ],
-  "upcomingIndicators": [
+    },
     {
       "scheduledAt": "2026-12-18T22:30:00+09:00",
       "dateLabel": "12/18",
@@ -225,7 +197,7 @@
       "country": "米国",
       "importance": 4,
       "title": "第3四半期 経常収支",
-      "result": "",
+      "result": "-3614.0億ドル",
       "forecast": "-3355.0億ドル",
       "previous": "-2460.0億ドル",
       "url": "https://nikkei225jp.com/schedule/"
@@ -238,11 +210,13 @@
       "country": "米国",
       "importance": 3,
       "title": "12月 ミシガン大学消費者信頼感指数",
-      "result": "",
+      "result": "56.4",
       "forecast": "55.7",
       "previous": "55.7",
       "url": "https://nikkei225jp.com/schedule/"
-    },
+    }
+  ],
+  "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-23T00:00:00+09:00",
       "dateLabel": "12/22",
@@ -336,23 +310,21 @@
     }
   ],
   "fundamental": {
-    "score": 1,
-    "label": "材料は拮抗",
+    "score": 3,
+    "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "[動画]日銀1.5%へ利上げ、次の焦点は3月?日米金利差の拡大で円安は進むのか",
-      "米国 12/06 - 12/12 新規失業保険申請件数：結果 18.1万件／予想 19.4万件",
-      "米国 11/29 - 12/05 失業保険継続受給者数：結果 168.3万件／予想 168.8万件",
+      "ロンドン外為18日 ユーロ、対ドルで下落 米利上げ観測が根強く",
+      "NY外為:ドル高値更新、NY原油先物上昇に転じる",
+      "NY外為:ドル高値更新、NY原油先物は上昇に転じる",
       "日本 11月 全国消費者物価指数（CPI）[前年比]：結果 2.5%／予想 2.6%"
     ],
     "downFactors": [
-      "【緊急解説】日銀1.5%へ利上げ。次は3月?ドル円相場の行方は",
-      "[動画]日銀1.5%へ利上げ、次の焦点は3月?日米金利差の拡大で円安は進むのか",
-      "【日銀利上げ】政策金利1.5%、住宅ローン3000万円の返済額はどうなる?預金・企業への影響も試算"
+      "【緊急解説】日銀1.5%へ利上げ。次は3月?ドル円相場の行方は"
     ],
     "neutralFactors": [
-      "欧州外国為替市場概況・22時 ドル円、もみ合い",
-      "欧州外国為替市場概況・20時 ドル円、強含み",
-      "欧州為替:ドル・円は戻り一服、材料出尽くし"
+      "ニューヨーク外国為替市場概況･2時 ドル円、買い一服",
+      "ニューヨーク外国為替市場概況・24時 ドル円、強含み",
+      "ドル、買い優勢 ドル円は一時161.69円まで上げる"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
