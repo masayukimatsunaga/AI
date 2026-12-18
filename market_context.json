@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:47:18+09:00",
+  "updatedAt": "2026-12-18T15:40:33+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,92 +12,79 @@
   },
   "news": [
     {
-      "title": "日経平均は402円高でスタート、ハーモニックや三菱重などが上昇",
-      "link": "https://www.zaikei.co.jp/article/20261218/883038.html",
-      "publishedAt": "2026-12-18T09:39:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は161円61銭付近に小幅上昇、日銀会合の結果に関心",
-      "link": "https://www.zaikei.co.jp/article/20261218/883034.html",
-      "publishedAt": "2026-12-18T09:33:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引",
-      "link": "https://www.nikkei.com/article/DGXZQOFL180NT0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T09:30:00+09:00",
+      "title": "日経平均大引け 続伸 716円高の6万482円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL186JC0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T15:36:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "円相場、161円47~48銭 18日午前9時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026121800391&g=eco",
-      "publishedAt": "2026-12-18T09:07:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "日経平均寄り付き:前日比402.17円高の60168.13円",
-      "link": "https://zai.diamond.jp/articles/-/501030",
-      "publishedAt": "2026-12-18T09:06:00+09:00",
+      "title": "日経平均大引け:前日比716.39円高の60482.35円",
+      "link": "https://zai.diamond.jp/articles/-/501057",
+      "publishedAt": "2026-12-18T15:32:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "日経平均は586円高、寄り後は堅調",
-      "link": "https://www.zaikei.co.jp/article/20261218/883019.html",
-      "publishedAt": "2026-12-18T09:06:00+09:00",
-      "source": "財経新聞"
+      "title": "中継・日銀総裁会見 利上げ決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
+      "publishedAt": "2026-12-18T15:28:00+09:00",
+      "source": "Yahoo!"
     },
     {
-      "title": "東京為替:ドル・円は161円48銭付近でもみ合い、日銀会合を控え様子見",
-      "link": "https://www.zaikei.co.jp/article/20261218/883017.html",
-      "publishedAt": "2026-12-18T09:02:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "外為8時30分 円相場、上昇し161円台半ば 対ユーロは下落",
-      "link": "https://www.nikkei.com/article/DGXZQOFL180GD0Y6A211C2000000/",
-      "publishedAt": "2026-12-18T08:53:00+09:00",
+      "title": "債券15時 長期金利、一時2.720%に上昇 日銀総裁会見待ち",
+      "link": "https://www.nikkei.com/article/DGXZQOFL184YJ0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T15:23:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "ドル円は161.50円近辺、SGX日経225先物は60705円で開始",
-      "link": "https://zai.diamond.jp/articles/-/501028",
-      "publishedAt": "2026-12-18T08:32:00+09:00",
-      "source": "ザイFX！"
+      "title": "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=kaOMInrGwfI",
+      "publishedAt": "2026-12-18T15:14:00+09:00",
+      "source": "ひまわり証券"
     },
     {
-      "title": "米先週分新規失業保険申請件数は1969年来で最低水準、雇用削減が抑制されている証拠もシステム障害の影響で労働市場判断困難",
-      "link": "https://zai.diamond.jp/articles/-/501026",
-      "publishedAt": "2026-12-18T08:23:00+09:00",
-      "source": "ザイFX！"
+      "title": "東京為替:ドル・円は一段安、円買い主導で",
+      "link": "https://www.zaikei.co.jp/article/20261218/883186.html",
+      "publishedAt": "2026-12-18T15:13:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "東京為替見通し=ドル円、日銀の金融政策イベントに注目",
-      "link": "https://zai.diamond.jp/articles/-/501022",
-      "publishedAt": "2026-12-18T08:00:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY円相場、反発 1ドル=161円45〜55銭 ドル売り優勢",
-      "link": "https://www.nikkei.com/article/DGXZQOFL17CRT0X11C26A2000000/",
-      "publishedAt": "2026-12-18T07:56:00+09:00",
+      "title": "三菱UFJなど銀行株が小動き 日銀利上げ決定も「先々の景気減速意識」",
+      "link": "https://www.nikkei.com/article/DGXZQOFL183RC0Y6A211C2000000/",
+      "publishedAt": "2026-12-18T15:12:00+09:00",
       "source": "日経新聞"
+    },
+    {
+      "title": "18日の東京外国為替市場=ドル・円、160円台後半で推移",
+      "link": "https://finance.yahoo.co.jp/news/detail/009f41e4eac18ebc54a4862341f6929f0017a363",
+      "publishedAt": "2026-12-18T15:06:00+09:00",
+      "source": "ウエルスアドバイザー"
+    },
+    {
+      "title": "日経平均は653円高、日銀総裁の会見や米経済指標に関心",
+      "link": "https://www.zaikei.co.jp/article/20261218/883185.html",
+      "publishedAt": "2026-12-18T14:52:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル円、戻り鈍い 一時160.83円まで下値広げる",
+      "link": "https://zai.diamond.jp/articles/-/501053",
+      "publishedAt": "2026-12-18T14:45:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "日経平均VIは上昇、日銀総裁の会見も警戒",
+      "link": "https://www.zaikei.co.jp/article/20261218/883178.html",
+      "publishedAt": "2026-12-18T14:23:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は変わらず、欧州通貨は伸び悩み",
+      "link": "https://www.zaikei.co.jp/article/20261218/883177.html",
+      "publishedAt": "2026-12-18T14:21:00+09:00",
+      "source": "財経新聞"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-17T22:30:00+09:00",
-      "dateLabel": "12/17",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "12月 フィラデルフィア連銀景況指数",
-      "result": "2.3",
-      "forecast": "11.8",
-      "previous": "6.3",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-17T22:30:00+09:00",
       "dateLabel": "12/17",
@@ -214,6 +201,19 @@
       "forecast": "2.6%",
       "previous": "2.2%",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-18T11:53:00+09:00",
+      "dateLabel": "12/18",
+      "timeLabel": "11:53",
+      "countryCode": "jp",
+      "country": "日本",
+      "importance": 4,
+      "title": "12月 日銀政策金利",
+      "result": "1.5%",
+      "forecast": "1.5%",
+      "previous": "1.25%",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "upcomingIndicators": [
@@ -252,7 +252,7 @@
       "importance": 4,
       "title": "12月 コンファレンスボード消費者信頼感指数",
       "result": "",
-      "forecast": "",
+      "forecast": "101.5",
       "previous": "103.3",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -265,7 +265,7 @@
       "importance": 4,
       "title": "11月 PCE価格指数[前年比]",
       "result": "",
-      "forecast": "",
+      "forecast": "3.7%",
       "previous": "3.8%",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -317,7 +317,7 @@
       "importance": 4,
       "title": "11月 耐久財受注（輸送除くコア）[前月比]",
       "result": "",
-      "forecast": "0.5%",
+      "forecast": "0.4%",
       "previous": "0.5%",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -330,7 +330,7 @@
       "importance": 4,
       "title": "11月 新築住宅販売件数",
       "result": "",
-      "forecast": "",
+      "forecast": "65.5万件",
       "previous": "70.1万件",
       "url": "https://nikkei225jp.com/schedule/"
     }
@@ -344,15 +344,15 @@
       "日本 11月 全国消費者物価指数（CPI）[前年比]：結果 2.5%／予想 2.6%"
     ],
     "downFactors": [
-      "日経平均は402円高でスタート、ハーモニックや三菱重などが上昇",
-      "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引",
-      "日経平均寄り付き:前日比402.17円高の60168.13円",
-      "日経平均は586円高、寄り後は堅調"
+      "日経平均大引け 続伸 716円高の6万482円",
+      "日経平均大引け:前日比716.39円高の60482.35円",
+      "中継・日銀総裁会見 利上げ決定",
+      "三菱UFJなど銀行株が小動き 日銀利上げ決定も「先々の景気減速意識」"
     ],
     "neutralFactors": [
-      "東京為替:ドル・円は161円61銭付近に小幅上昇、日銀会合の結果に関心",
-      "円相場、161円47~48銭 18日午前9時現在",
-      "東京為替:ドル・円は161円48銭付近でもみ合い、日銀会合を控え様子見"
+      "債券15時 長期金利、一時2.720%に上昇 日銀総裁会見待ち",
+      "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
+      "東京為替:ドル・円は一段安、円買い主導で"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
