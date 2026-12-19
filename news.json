@@ -1,10 +1,22 @@
 {
-  "updatedAt": "2026-12-19T16:00:12+09:00",
+  "updatedAt": "2026-12-19T22:16:43+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "＜社説＞利上げでも円安 放漫財政では効果薄だ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11QjBwRGxyZGtQV0tOTUw1M0dmUF96ZVlwc19EdHJoWUdyV0hwSDczLWxzUzY1cVdubl9CcTkxNy0yQUJLeXV5M1JoREtUVlEzd29vYlVhel9kQQ?oc=5",
+      "pubDate": "2026-12-19T20:00:00+09:00",
+      "source": "北海道新聞デジタル"
+    },
+    {
+      "title": "【ドル円・週間まとめ】一時162円台、日銀の利上げ後は161円台 来週は米PCEと植田総裁の講演（12/21〜25）",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pbzRfbjUtUWlRS3JfRDlHVTU1MWdhZW9HbzM1ZWRTZndIbmJZakVLQ0pKSGtib2JmMkZvaGFJa3FYLXY1TEZWdC03VlRteDctQXg2cU9xRmRZWGprMnBDZFhGWVY5ZVV3bWRaS2ZLdTZwNEs2UnZGRm1B?oc=5",
+      "pubDate": "2026-12-19T16:47:16+09:00",
+      "source": "OANDA証券"
+    },
     {
       "title": "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
       "link": "https://www.youtube.com/watch?v=kaOMInrGwfI",
@@ -18,22 +30,28 @@
       "source": "財経新聞"
     },
     {
-      "title": "【日銀追加利上げ】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93QXE5YkNxY0ducUVjaHZRczdhMTNXdlpHTGZHTnVYcWY2VUhUYW9CR0hXVEhyb0pzX1RUNVlMNnR0NjZjZTlfcTZOdUphdmpFMGNMdVFUbXdXZw?oc=5",
-      "pubDate": "2026-12-19T12:36:55+09:00",
-      "source": "中国新聞デジタル"
-    },
-    {
-      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-      "pubDate": "2026-12-19T11:06:09+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "日銀利上げ円安の行方は? 竹中平蔵と議論",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOXhmTDNrQ1FoSlBQdDJ4aW54Y0xlNjU0NjFZR2s5VU50Q3lJLTZzbXlEWFF4SmZsOUtaTjc3S2FJX0ZXRlRpZG9xTVNRejNPU0VWRUhWbXVmQQ?oc=5",
+      "pubDate": "2026-12-19T13:23:24+09:00",
+      "source": "ABEMA"
     },
     {
       "title": "円が弱いのか、ドルが強いのか？ 日銀利上げ後もドル円161円台【相場の現在地】2026/12/19",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXdlVjVV9pWmVUNTdoTWtFSXhGYllzNkVKV3IzSFpzMkRYanhnREFxUVd3b0V3WlNxZlVudml2b04xTEtSeGRJVGh3M1dybHRaUXpFV2VKazM1anpiUXlKcmZ0NA?oc=5",
       "pubDate": "2026-12-19T11:00:00+09:00",
       "source": "外為どっとコム"
+    },
+    {
+      "title": "【日銀追加利上げ】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkV0FHajg5Z3oyZF9zdWpGVEMzNVVKcUlKbjlaNEY1ZkVCT2dmM29YaUFzVlJHcnV1aUl2U3EtVUdfNDBYaWc3WWVmbExMMEhVcFhJN0NIRzZ4THlmb3c?oc=5",
+      "pubDate": "2026-12-19T10:41:58+09:00",
+      "source": "沖縄タイムス社"
+    },
+    {
+      "title": "【日銀追加利上げ】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈（共同通信）",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05Vk5tMXVKT1ZRNjQ3QS1NRkJfbGFaVlF5SmpwWnlZeVV4MkdJRUxVeHFZVXJibGtKaWdJTTNaT2cyel9hbk9hQ0lSTWlRTWc?oc=5",
+      "pubDate": "2026-12-19T10:04:23+09:00",
+      "source": "熊本日日新聞社"
     },
     {
       "title": "【日銀追加利上げ】政策金利、来年末に2％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈",
@@ -66,28 +84,10 @@
       "source": "日経新聞"
     },
     {
-      "title": "１８日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56T2x0MkpURTdHVWYxcEdEMXNwaThlV0RaVWtPVzBEeWdHNC1EeVlPVmd6S293V19yYkZYdVdtcDBYbFhtU2c?oc=5",
-      "pubDate": "2026-12-19T07:20:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
       "title": "NY外為市場=円下落、ドルは8週続伸へ 日銀利上げも金利差響く",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
       "pubDate": "2026-12-19T07:11:00+09:00",
       "source": "reuters"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・18日 ユーロドル、反落",
-      "link": "https://zai.diamond.jp/articles/-/501100",
-      "pubDate": "2026-12-19T07:04:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、１６１円台後半に買い戻し ドル高のムードに戻る＝ＮＹ為替概況",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkd0NwNVhFNzdXOW5pUGZHMXVLZEFGdFd3eG11WFJqVVpGRy02TGdZUVA2RnBFc3pvSHB5cTdQNXczMzVVdkVYNA?oc=5",
-      "pubDate": "2026-12-19T06:35:50+09:00",
-      "source": "みんかぶ FX/為替"
     }
   ]
 }
