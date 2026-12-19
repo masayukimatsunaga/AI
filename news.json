@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-19T07:28:12+09:00",
+  "updatedAt": "2026-12-19T10:42:35+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "【日銀追加利上】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈（共同通信）",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05Vk5tMXVKT1ZRNjQ3QS1NRkJfbGFaVlF5SmpwWnlZeVV4MkdJRUxVeHFZVXJibGtKaWdJTTNaT2cyel9hbk9hQ0lSTWlRTWc?oc=5",
+      "pubDate": "2026-12-19T09:53:00+09:00",
+      "source": "熊本日日新聞社"
+    },
+    {
+      "title": "【日銀追加利上】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkV0FHajg5Z3oyZF9zdWpGVEMzNVVKcUlKbjlaNEY1ZkVCT2dmM29YaUFzVlJHcnV1aUl2U3EtVUdfNDBYaWc3WWVmbExMMEhVcFhJN0NIRzZ4THlmb3c?oc=5",
+      "pubDate": "2026-12-19T09:52:00+09:00",
+      "source": "沖縄タイムス社"
+    },
+    {
+      "title": "NYダウ終値 600ドル超値上がりで3日続伸 円相場は日銀利上げも円高に進まず（TBS NEWS DIG Powered by JNN）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85YUFEWGU3bk9ENmtyRkk2aG1jVGREcmNDbTlVOHEzQllqRmprc2JzZzNwekpCaGpGQ2tHelBNRkRWQzNTVTkzVmE3WmU2VU5vOTlGNFZRY044UjJGdHhBRUtEMDdrS0FsdVVqQkZuUzF2eVQ2bDgxOGdlTUN2TDQ?oc=5",
+      "pubDate": "2026-12-19T08:45:47+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "NYダウ終値 600ドル超値上がりで3日続伸 円相場は日銀利上げも円高に進まず",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zcjdlbmZ1TXNRTHJRY25MQVNHVVRncW03OVNSMzJEZEh1QlhQYzVfaWFIRzBnZkI4OVJQR3BYN202eDJOa2pNSHJ4WE1ieDJ3S0xPM3JKOA?oc=5",
+      "pubDate": "2026-12-19T08:44:21+09:00",
+      "source": "TBS NEWS DIG"
+    },
+    {
+      "title": "NY為替・18日＝ドル円は反発 終値は161.78円(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3FXOEZiM2l1RURxNjZnZXEtaTI2NVVOdU5pYnJ1VXJ5LXpvU24xWUdib2RYdTU3YnpXVlRvYUl5bGJKZDhxTEVwOFFhNUx4al9CVnlsaVlIbVVLWlJHd3h3TjBsVkwya2ktSEZrSTFzRWJQV2FzQzY0UmN0el8tS01uV1N2dFk?oc=5",
+      "pubDate": "2026-12-19T08:09:02+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "米消費者信頼感が予想上回る、ドル円161円台後半へ上昇 日銀決定も円売り材料に",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IOUcxNTNkQ2RWaERkaEd2YXh2REs1bHpkdDR5U3hmTWxPTi1CVldKZ180aVlHRE5NLXFEUFhoa0JrbzY4VGVGaXdubFR3Rno1NlBLOEtBMDU4NGxBLXd6SW9lZnlqbFBHYVQ5QWNSRmFsaUsy?oc=5",
+      "pubDate": "2026-12-19T08:05:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
+      "title": "NY円相場、反落 1ドル=161円75〜85銭 米利上げ観測や米株高で",
+      "link": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/",
+      "pubDate": "2026-12-19T07:53:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "NY外為市場=円下落、ドルは8週続伸へ 日銀利上げも金利差響く",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "pubDate": "2026-12-19T07:11:00+09:00",
+      "source": "reuters"
+    },
     {
       "title": "１８日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWUnZCZEtIZkxpLXlCamtwTjZyQlBnc3dhT18xQkU3RmZxOExOUTNVRzdCUERSNEIzeGlobmxsSUxTcU02TjFHdQ?oc=5",
@@ -40,54 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsRW9TQVlFM2dyMFpLX0hnYWNOaFFhTXE2dHRvN09od1JDd1RSc2NKNWx0LXFmcjJJbzM4Zl9pWk5KNGE5MmFSNVFoeFZFdmExUzlnV3M5VmFqamhadVd6SHdDMA?oc=5",
       "pubDate": "2026-12-19T05:54:59+09:00",
       "source": "外為どっとコム"
-    },
-    {
-      "title": "日銀利上げ後も円安圧力、投機筋は強いドル意識",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qZGowOFNxaTIxem8yRVBqb0lsbE44V2JqOGVKZ21fTlhrN192aEtNMC14dWVUZEpJcERCcEcxMFRxTEpQRDVheGx2SURiRUJEajU1VFMzdUlHd3BRSlkwNUpWUlMtQ0xvTUZ4OQ?oc=5",
-      "pubDate": "2026-12-19T05:51:47+09:00",
-      "source": "日本経済新聞"
-    },
-    {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-19T05:30:34+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "日銀利上げでも続く円安圧力、日経平均には上昇余地も",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VUttci1Fdld2YmRJYmhXbGVmYTFyZWtBcjdxeko2eUtkQjB5eHREYklRNFNTdXh6My1wOFVONHBIX2V6SmFaNGVuUVRYQTl4cjZ5WkxaQmxmemRfenk4Tk0zNDVQVzlCR19HbA?oc=5",
-      "pubDate": "2026-12-19T04:00:00+09:00",
-      "source": "日本経済新聞"
-    },
-    {
-      "title": "日銀1．5％に利上げ 物価抑制へ 37年ぶり年3回",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OUFd4NVM2eUpkNkVWV2ZWU3hjN2QtQ2NJNkhqd1JHbGtIeWQ4TUdueWV3YVByeTJkLXVtbUhQVGluLXU2TXJxVHBvSFBQNlBvNEFwYXZNYUpqU1YtdFE?oc=5",
-      "pubDate": "2026-12-19T03:58:00+09:00",
-      "source": "沖縄タイムス社"
-    },
-    {
-      "title": "NY外為:円買い限定的、日銀利上げ決定も7対2の決定で不透明感",
-      "link": "https://zai.diamond.jp/articles/-/501094",
-      "pubDate": "2026-12-19T03:26:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･2時 ドル円、買い一服(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUdGcHp4WUNyVjJnMDFtQUk5TndXeVVfaDlnT24zbFpEVHpXRnF5QzNqMW5EdWFjVTBYUi14VHR6cUttN2I1V1Z6NjFNaGh0Vm1RWGJyMjNOV3ZpNGJqbFJTUG1WNFc0YVBGaVkwS3JmYzFHZmk1MTBCYXVRX0taU2Eyem9vcHc?oc=5",
-      "pubDate": "2026-12-19T02:04:19+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･2時 ドル円、買い一服",
-      "link": "https://zai.diamond.jp/articles/-/501091",
-      "pubDate": "2026-12-19T02:04:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ロンドン外為18日 ユーロ、対ドルで下落 米利上げ観測が根強く",
-      "link": "https://www.nikkei.com/article/DGXZQOFL18D390Y6A211C2000000/",
-      "pubDate": "2026-12-19T02:02:00+09:00",
-      "source": "日経新聞"
     }
   ]
 }
