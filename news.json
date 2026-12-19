@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-19T22:16:43+09:00",
+  "updatedAt": "2026-12-20T02:42:32+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "【Xmas物価高】ケーキは5年で1000円アップ、ミートショックや円安も追い打ち（テレビ朝日系（ANN））",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10aGxVSmlXblNxNHJRY3Rra19GQWpkRnEyWDFDVDRqX0VoeG5aalpSWC13VDZmdWNybW5VWU91NEZ0M3hTeXJIX0x2TzNwTGZ6a1dMeEdXemZyNzNUZWNVTVpPczZqUElKbldXM01DMEROMTVKak96UlFDaG8tc0U?oc=5",
+      "pubDate": "2026-12-20T01:54:16+09:00",
+      "source": "Yahoo!ニュース"
+    },
     {
       "title": "＜社説＞利上げでも円安 放漫財政では効果薄だ",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11QjBwRGxyZGtQV0tOTUw1M0dmUF96ZVlwc19EdHJoWUdyV0hwSDczLWxzUzY1cVdubl9CcTkxNy0yQUJLeXV5M1JoREtUVlEzd29vYlVhel9kQQ?oc=5",
@@ -28,6 +34,12 @@
       "link": "https://www.zaikei.co.jp/article/20261219/883248.html",
       "pubDate": "2026-12-19T15:11:00+09:00",
       "source": "財経新聞"
+    },
+    {
+      "title": "為替週間見通し：伸び悩みか、米インフレ高止まりも為替介入に警戒(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDVDc2w3RHhLcEczVTVyMFNOZ21wUlgzOTdlNFR4MkI1WWRrRzZPUk5YQ29XZ1doTDN2ejlzNnNmS2dwdThWaGY3Wmx0Q3c2SGRUYXpRamRqZ096a1V1SUFhN0dwQkhjZFhScFk4bTNlM29MUXBZYWxPWENoZWo2dkNNMVo5ZWM?oc=5",
+      "pubDate": "2026-12-19T14:27:34+09:00",
+      "source": "Yahoo!ファイナンス"
     },
     {
       "title": "日銀利上げ円安の行方は? 竹中平蔵と議論",
@@ -66,12 +78,6 @@
       "source": "TBS NEWS DIG"
     },
     {
-      "title": "NY為替・18日＝ドル円は反発 終値は161.78円(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3FXOEZiM2l1RURxNjZnZXEtaTI2NVVOdU5pYnJ1VXJ5LXpvU24xWUdib2RYdTU3YnpXVlRvYUl5bGJKZDhxTEVwOFFhNUx4al9CVnlsaVlIbVVLWlJHd3h3TjBsVkwya2ktSEZrSTFzRWJQV2FzQzY0UmN0el8tS01uV1N2dFk?oc=5",
-      "pubDate": "2026-12-19T08:09:02+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
       "title": "米消費者信頼感が予想上回る、ドル円161円台後半へ上昇 日銀決定も円売り材料に",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IOUcxNTNkQ2RWaERkaEd2YXh2REs1bHpkdDR5U3hmTWxPTi1CVldKZ180aVlHRE5NLXFEUFhoa0JrbzY4VGVGaXdubFR3Rno1NlBLOEtBMDU4NGxBLXd6SW9lZnlqbFBHYVQ5QWNSRmFsaUsy?oc=5",
       "pubDate": "2026-12-19T08:05:00+09:00",
@@ -82,12 +88,6 @@
       "link": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/",
       "pubDate": "2026-12-19T07:53:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "NY外為市場=円下落、ドルは8週続伸へ 日銀利上げも金利差響く",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "pubDate": "2026-12-19T07:11:00+09:00",
-      "source": "reuters"
     }
   ]
 }
