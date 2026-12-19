@@ -1,21 +1,33 @@
 {
-  "updatedAt": "2026-12-20T05:34:08+09:00",
+  "updatedAt": "2026-12-20T08:35:25+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "［社説］日銀利上げ 物価上振れと円安を考慮した",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pQ3lCZGwzV0FMT2RXZlUybW13S2pmeXJOUTBIYTY3TFRkeEFhLTVRSjVfdk9oMVVXdmMyLWg3TEhXTHZaa3VvS0NySG80ODNfU3QwRVd5YjRNVjJVVWtRNzRPNA?oc=5",
+      "title": "【ドル円週間見通し】伸び悩みか 米インフレ高止まりも為替介入に警戒",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoa2hvdW9zdGJqR05YeWNHdTdXSzViU1ZDbm0xbmJTZjJPRDlfVTl2eXZUYTMxOUtYMElSUko5R1dmVDJSQ3Zn?oc=5",
+      "pubDate": "2026-12-20T08:00:00+09:00",
+      "source": "マネーポストWEB"
+    },
+    {
+      "title": "来週のドル円相場はどうなる？12/21週のイベント予定「日銀利上げ後も162円台を試すか？米PCEと植田総裁の講演に注目」 2026年12月20日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vZmpEQWZ2NUFPeWFHMjcydklhaVZTR3JzVl91MEROTEtFNUhhVTkxTTVZdDQ0aVluZXpmeG5rWF9ndjJtQzBQOC1lZkVBWGNzdjNUNkNweEpnaFBKOEpneUIwTQ?oc=5",
+      "pubDate": "2026-12-20T07:01:14+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "社説：日銀利上げ 物価上振れと円安を考慮した",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyUkh1OS1tZ2hMREFfZXJ1SHpUTG9OazNRa1FPNkQ4WGxncWRXMDcwWENIUUFVLThmWU52eUlhVjJKd21EYUlPTGhQMVF2NHgxS2RJcHhoTFhDeWozYkRYaG82eUNvZE0?oc=5",
       "pubDate": "2026-12-20T05:00:00+09:00",
       "source": "読売新聞"
     },
     {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-20T03:15:29+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "［社説］日銀利上げ 物価上振れと円安を考慮した",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pQ3lCZGwzV0FMT2RXZlUybW13S2pmeXJOUTBIYTY3TFRkeEFhLTVRSjVfdk9oMVVXdmMyLWg3TEhXTHZaa3VvS0NySG80ODNfU3QwRVd5YjRNVjJVVWtRNzRPNA?oc=5",
+      "pubDate": "2026-12-20T05:00:00+09:00",
+      "source": "読売新聞"
     },
     {
       "title": "【Xmas物価高】ケーキは5年で1000円アップ、ミートショックや円安も追い打ち",
@@ -76,18 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zcjdlbmZ1TXNRTHJRY25MQVNHVVRncW03OVNSMzJEZEh1QlhQYzVfaWFIRzBnZkI4OVJQR3BYN202eDJOa2pNSHJ4WE1ieDJ3S0xPM3JKOA?oc=5",
       "pubDate": "2026-12-19T08:44:21+09:00",
       "source": "TBS NEWS DIG"
-    },
-    {
-      "title": "NY円相場、反落 1ドル=161円75〜85銭 米利上げ観測や米株高で",
-      "link": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/",
-      "pubDate": "2026-12-19T07:53:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "NY外為市場=円下落、ドルは8週続伸へ 日銀利上げも金利差響く",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "pubDate": "2026-12-19T07:11:00+09:00",
-      "source": "reuters"
     }
   ]
 }
