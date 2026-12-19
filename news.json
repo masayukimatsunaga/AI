@@ -1,15 +1,27 @@
 {
-  "updatedAt": "2026-12-20T02:42:32+09:00",
+  "updatedAt": "2026-12-20T05:34:08+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "【Xmas物価高】ケーキは5年で1000円アップ、ミートショックや円安も追い打ち（テレビ朝日系（ANN））",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10aGxVSmlXblNxNHJRY3Rra19GQWpkRnEyWDFDVDRqX0VoeG5aalpSWC13VDZmdWNybW5VWU91NEZ0M3hTeXJIX0x2TzNwTGZ6a1dMeEdXemZyNzNUZWNVTVpPczZqUElKbldXM01DMEROMTVKak96UlFDaG8tc0U?oc=5",
-      "pubDate": "2026-12-20T01:54:16+09:00",
-      "source": "Yahoo!ニュース"
+      "title": "［社説］日銀利上げ 物価上振れと円安を考慮した",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pQ3lCZGwzV0FMT2RXZlUybW13S2pmeXJOUTBIYTY3TFRkeEFhLTVRSjVfdk9oMVVXdmMyLWg3TEhXTHZaa3VvS0NySG80ODNfU3QwRVd5YjRNVjJVVWtRNzRPNA?oc=5",
+      "pubDate": "2026-12-20T05:00:00+09:00",
+      "source": "読売新聞"
+    },
+    {
+      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
+      "pubDate": "2026-12-20T03:15:29+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "【Xmas物価高】ケーキは5年で1000円アップ、ミートショックや円安も追い打ち",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmMjFWbkQ2cUg4bzU2VGxCMzdzLVE0UGlta28yZTNRRldRZ2pqOUI1RE1yQl9mSDBFZkFCSUVDdTlmT1dIbkRqNHZleVZEQXpsbUVTOW9penAxbnp4QkNVVEIxZGdta1VhdE1sNFBPYnlsUQ?oc=5",
+      "pubDate": "2026-12-20T01:53:00+09:00",
+      "source": "テレ朝NEWS"
     },
     {
       "title": "＜社説＞利上げでも円安 放漫財政では効果薄だ",
@@ -60,34 +72,22 @@
       "source": "沖縄タイムス社"
     },
     {
-      "title": "【日銀追加利上げ】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈（共同通信）",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05Vk5tMXVKT1ZRNjQ3QS1NRkJfbGFaVlF5SmpwWnlZeVV4MkdJRUxVeHFZVXJibGtKaWdJTTNaT2cyel9hbk9hQ0lSTWlRTWc?oc=5",
-      "pubDate": "2026-12-19T10:04:23+09:00",
-      "source": "熊本日日新聞社"
-    },
-    {
-      "title": "【日銀追加利上げ】政策金利、来年末に2％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tU1pjOTF6Z3lnR0cxWjl4Y1REZEEydi04NkRJaU9td2VuUDdtOHlHRkRvVmRQM2VtcFdGUW5rTmRwajVaczhlWlY5ZU9hanRobFNROXB6RWFrek9QU3lWS29SSTIzVjlVdXRn?oc=5",
-      "pubDate": "2026-12-19T09:52:00+09:00",
-      "source": "信濃毎日新聞デジタル"
-    },
-    {
       "title": "NYダウ終値 600ドル超値上がりで3日続伸 円相場は日銀利上げも円高に進まず",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zcjdlbmZ1TXNRTHJRY25MQVNHVVRncW03OVNSMzJEZEh1QlhQYzVfaWFIRzBnZkI4OVJQR3BYN202eDJOa2pNSHJ4WE1ieDJ3S0xPM3JKOA?oc=5",
       "pubDate": "2026-12-19T08:44:21+09:00",
       "source": "TBS NEWS DIG"
     },
     {
-      "title": "米消費者信頼感が予想上回る、ドル円161円台後半へ上昇 日銀決定も円売り材料に",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IOUcxNTNkQ2RWaERkaEd2YXh2REs1bHpkdDR5U3hmTWxPTi1CVldKZ180aVlHRE5NLXFEUFhoa0JrbzY4VGVGaXdubFR3Rno1NlBLOEtBMDU4NGxBLXd6SW9lZnlqbFBHYVQ5QWNSRmFsaUsy?oc=5",
-      "pubDate": "2026-12-19T08:05:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
       "title": "NY円相場、反落 1ドル=161円75〜85銭 米利上げ観測や米株高で",
       "link": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/",
       "pubDate": "2026-12-19T07:53:00+09:00",
       "source": "日経新聞"
+    },
+    {
+      "title": "NY外為市場=円下落、ドルは8週続伸へ 日銀利上げも金利差響く",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "pubDate": "2026-12-19T07:11:00+09:00",
+      "source": "reuters"
     }
   ]
 }
