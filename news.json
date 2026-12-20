@@ -1,21 +1,75 @@
 {
-  "updatedAt": "2026-12-21T04:21:57+09:00",
+  "updatedAt": "2026-12-21T07:52:55+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "27年も「円買い復活」の可能性は低い、貿易・サービス・金融の3つの収支から円相場の行方を読み解く",
+      "title": "ドル円午前の為替予想、日銀利上げでも円買い続かず 162円再挑戦へ 2026/12/21",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wdDNHc2VPZFRKcDhXVHpaVWJLeW9mWVhXeHloaHgwWWhtdjlWRi11YkU5RWdtLXZXRzRnNU1sNXU5dUpnQkFUbVpaUUNKYWxZU2ZGRTdPajdFbGFUSHprQlZrQQ?oc=5",
+      "pubDate": "2026-12-21T07:46:00+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "ドル／円は年末ムードで動意乏しく、高値圏での介入警戒継続＝今週の外為市場",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSEstQVZRUy1hMWF3OG8tMWJyY2RHMDZVY2I3eEJXRC1VTi1LNnV6WVpiSEp5Zkc5cmRkWmRkbjYtRjZtOFBCY3ZodXdhYjlydGdnYi1YNHRTOTdxOTI3OFVsWFJWcEYwaHZvU0dSTnVZa2RXM0NvSnNZczQ3UQ?oc=5",
+      "pubDate": "2026-12-21T07:34:15+09:00",
+      "source": "Reuters"
+    },
+    {
+      "title": "12月21日(月)■『米ドル、日本円、ユーロの方向性』と『為替介入への思惑・警戒・口先介入での動き』、そして『主要な株式市場(米国中心)の動…",
+      "link": "https://zai.diamond.jp/articles/-/501105",
+      "pubDate": "2026-12-21T07:20:00+09:00",
+      "source": "羊飼いの今日の為替はこれで動く"
+    },
+    {
+      "title": "朝のドル円はややドル安円高スタート＝東京為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SbnJIeF9UT1hRVjFidDRzSUNpYXRISjVMYmFvLUVsSjllV3BBV1g1bVlQaGxyVGkwTzJ0dExBdElmQzF6bXR5cw?oc=5",
+      "pubDate": "2026-12-21T07:07:49+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「クリスマス週は底堅い地合い！FRBと日銀の「温度差」で162円再接近か、介入警戒にも注意」2026年12月21日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vajJveF9jei1WMGdjMDdidFVOWFJkY01URGlvNGp1aUhOcnlMenQwb0JQMFV6ckg4c1dIR2REUGxuc1lwcXNTWFJrSG5yTmZKdmNMNElBMGotdndGUV9JMFJQWQ?oc=5",
+      "pubDate": "2026-12-21T06:23:00+09:00",
+      "source": "外為どっとコム"
+    },
+    {
+      "title": "ドル円、小安い 161.69円付近で推移(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHVIVU9Zb0QxOE01NXc3UHVJaHVpekFyajNqekE1NjFtY3NlR19PcFhrVTZhaExXdkdjSVZORjB0YTRYU0NpbmUxY0JpV2lVeHBBeFZOWFRmRnhnNjRkN25YRjRTMnBXT29ydFBBbWtTU3dQSFZkWlRRbl9FckY5TGlHTERWTzA?oc=5",
+      "pubDate": "2026-12-21T06:17:17+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "ドル円、小安い 161.69円付近で推移",
+      "link": "https://zai.diamond.jp/articles/-/501103",
+      "pubDate": "2026-12-21T06:17:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ドル円、小安い 161.69円付近で推移｜FX・為替ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0NjJuY3RVdFIyMVJJN3FDalV5ZVBiQmNJWnd6SnM1bFBtNmZQUkxRYWt3X3dtT1diSEVuc1hacmxiUV8weGlVaUpBOFFicUdLUmc?oc=5",
+      "pubDate": "2026-12-21T06:17:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円安、1ドル=164円超なら介入の可能性も",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2MUx1Q3JnWVpyMzBHV1BVU2ZCSG5KcGFNbkk5UlExUEJoXzg4aHlaT0VvMS1jNEc5a0t5ZjlmODV5b2pFR2EtbHczbldLLXhvS2lCVnp4YTVndndxdmJtUl9fN2tpVXM0aElDdDhFNGVMenhTT1hFb1g2Q3k5QQ?oc=5",
+      "pubDate": "2026-12-21T05:00:00+09:00",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "日銀、1.5％に利上げ 円安の物価上昇懸念強める",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxc01LUjhrM1dLa0oxVGdjei1fNElTdk5SRUFINl9mTmxIeHZBYWFhWEVzQ2gya2lKQ2FEQ2RPX1JJQWZsbWc2Z2hxYjdUekp4VEdJclZDOVk?oc=5",
+      "pubDate": "2026-12-21T05:00:00+09:00",
+      "source": "日刊工業新聞"
+    },
+    {
+      "title": "27年も「円買い復活」の可能性は低い、貿易・サービス・金融の3つの収支から円相場の行方を読み解く | 為替ウォッチ",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45QVMxeVVLU05walNrcXVDRE1yZVJWWGpzaHV0SzhQMFVhSjZ6dFdTZlBtVVNYOEFlS0JQMmlqLWhKNnBwTTU4dEowbi0?oc=5",
       "pubDate": "2026-12-21T04:18:00+09:00",
       "source": "ダイヤモンド・オンライン"
-    },
-    {
-      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
-      "pubDate": "2026-12-21T00:58:10+09:00",
-      "source": "Yahoo!ファイナンス"
     },
     {
       "title": "日銀利上げでも円安圧力、日経平均には上昇余地も 今週の市場・予定",
@@ -34,60 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lUnc0YURBYXdSNkpyb01xR1Fyb0VSSW55dlMzNzhvcm93VG5KQ1hwa2hiRUFGUC1hWDQ4LWwydUR4eXpaNUZVTm0xVzRoRmNjRkpnQWhKZDRfb1pYQ2xzaWo1UmdhUQ?oc=5",
       "pubDate": "2026-12-20T07:01:35+09:00",
       "source": "東京商工リサーチ"
-    },
-    {
-      "title": "社説：日銀利上げ 物価上振れと円安を考慮した",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyUkh1OS1tZ2hMREFfZXJ1SHpUTG9OazNRa1FPNkQ4WGxncWRXMDcwWENIUUFVLThmWU52eUlhVjJKd21EYUlPTGhQMVF2NHgxS2RJcHhoTFhDeWozYkRYaG82eUNvZE0?oc=5",
-      "pubDate": "2026-12-20T05:00:00+09:00",
-      "source": "読売新聞"
-    },
-    {
-      "title": "＜社説＞利上げでも円安 放漫財政では効果薄だ",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11QjBwRGxyZGtQV0tOTUw1M0dmUF96ZVlwc19EdHJoWUdyV0hwSDczLWxzUzY1cVdubl9CcTkxNy0yQUJLeXV5M1JoREtUVlEzd29vYlVhel9kQQ?oc=5",
-      "pubDate": "2026-12-19T20:00:00+09:00",
-      "source": "北海道新聞デジタル"
-    },
-    {
-      "title": "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=kaOMInrGwfI",
-      "pubDate": "2026-12-19T15:39:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "為替週間見通し:伸び悩みか、米インフレ高止まりも為替介入に警戒",
-      "link": "https://www.zaikei.co.jp/article/20261219/883248.html",
-      "pubDate": "2026-12-19T15:11:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "為替週間見通し：伸び悩みか、米インフレ高止まりも為替介入に警戒(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDVDc2w3RHhLcEczVTVyMFNOZ21wUlgzOTdlNFR4MkI1WWRrRzZPUk5YQ29XZ1doTDN2ejlzNnNmS2dwdThWaGY3Wmx0Q3c2SGRUYXpRamRqZ096a1V1SUFhN0dwQkhjZFhScFk4bTNlM29MUXBZYWxPWENoZWo2dkNNMVo5ZWM?oc=5",
-      "pubDate": "2026-12-19T14:27:34+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "日銀利上げ円安の行方は? 竹中平蔵と議論",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOXhmTDNrQ1FoSlBQdDJ4aW54Y0xlNjU0NjFZR2s5VU50Q3lJLTZzbXlEWFF4SmZsOUtaTjc3S2FJX0ZXRlRpZG9xTVNRejNPU0VWRUhWbXVmQQ?oc=5",
-      "pubDate": "2026-12-19T13:23:24+09:00",
-      "source": "ABEMA"
-    },
-    {
-      "title": "円が弱いのか、ドルが強いのか？ 日銀利上げ後もドル円161円台【相場の現在地】2026/12/19",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXdlVjVV9pWmVUNTdoTWtFSXhGYllzNkVKV3IzSFpzMkRYanhnREFxUVd3b0V3WlNxZlVudml2b04xTEtSeGRJVGh3M1dybHRaUXpFV2VKazM1anpiUXlKcmZ0NA?oc=5",
-      "pubDate": "2026-12-19T11:00:00+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "【日銀追加利上げ】政策金利、来年末に２％へ 円安是正へ成長拡大を かんぽ経済研究所主席研究員 中空麻奈",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkV0FHajg5Z3oyZF9zdWpGVEMzNVVKcUlKbjlaNEY1ZkVCT2dmM29YaUFzVlJHcnV1aUl2U3EtVUdfNDBYaWc3WWVmbExMMEhVcFhJN0NIRzZ4THlmb3c?oc=5",
-      "pubDate": "2026-12-19T10:45:00+09:00",
-      "source": "沖縄タイムス社"
-    },
-    {
-      "title": "【ドル円予想2026/12/16】米個人消費と企業活動をチェック!追加利上げ観測は維持される?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=eyvfA8L5Hy4",
-      "pubDate": "2026-12-19T10:11:00+09:00",
-      "source": "ひまわり証券"
     }
   ]
 }
