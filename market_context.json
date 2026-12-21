@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:52:55+09:00",
+  "updatedAt": "2026-12-21T11:12:06+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,75 +12,75 @@
   },
   "news": [
     {
-      "title": "NYの視点:【今週の注目イベント】米・イスラエル首脳会談、米コアPCE、7-月期GDP、東京CPI",
-      "link": "https://www.zaikei.co.jp/article/20261221/883337.html",
-      "publishedAt": "2026-12-21T07:34:00+09:00",
+      "title": "【為替】12/21~12/25の米ドル/円を予想する",
+      "link": "https://media.monex.co.jp/articles/-/30746",
+      "publishedAt": "2026-12-21T11:10:00+09:00",
+      "source": "吉田恒の為替ウイークリー"
+    },
+    {
+      "title": "東京為替:ドル・円は161円68銭付近、狭いレンジでの取引続く",
+      "link": "https://www.zaikei.co.jp/article/20261221/883378.html",
+      "publishedAt": "2026-12-21T11:02:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "円建てCME先物は18日の225先物比945円高の61465円で推移",
-      "link": "https://zai.diamond.jp/articles/-/501106",
-      "publishedAt": "2026-12-21T07:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "12月21日(月)■『米ドル、日本円、ユーロの方向性』と『為替介入への思惑・警戒・口先介入での動き』、そして『主要な株式市場(米国中心)の動…",
-      "link": "https://zai.diamond.jp/articles/-/501105",
-      "publishedAt": "2026-12-21T07:20:00+09:00",
-      "source": "羊飼いの今日の為替はこれで動く"
-    },
-    {
-      "title": "【本日の東京株式市場見通し】日経平均3日続伸へ、米株高で6万1000円台を視野、日銀利上げ後の相場に注目",
-      "link": "https://kabu-ir.com/article/522331566.html",
-      "publishedAt": "2026-12-21T07:18:00+09:00",
-      "source": "日本インタビュ新聞"
-    },
-    {
-      "title": "【主なニュース】大型自社株買い6500億円・ルネサスの大型買収・日銀利上げ・防衛投資90兆円――企業の成長戦略に注目",
-      "link": "https://kabu-ir.com/article/522331336.html",
-      "publishedAt": "2026-12-21T06:26:00+09:00",
-      "source": "日本インタビュ新聞"
-    },
-    {
-      "title": "ドル円、小安い 161.69円付近で推移",
-      "link": "https://zai.diamond.jp/articles/-/501103",
-      "publishedAt": "2026-12-21T06:17:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=kaOMInrGwfI",
-      "publishedAt": "2026-12-19T15:39:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "為替週間見通し:伸び悩みか、米インフレ高止まりも為替介入に警戒",
-      "link": "https://www.zaikei.co.jp/article/20261219/883248.html",
-      "publishedAt": "2026-12-19T15:11:00+09:00",
+      "title": "「株式」ADR日本株ランキング~全般買い優勢、シカゴは大阪日中比945円高の61465円",
+      "link": "https://www.zaikei.co.jp/article/20261221/883375.html",
+      "publishedAt": "2026-12-21T10:59:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "【ドル円予想2026/12/16】米個人消費と企業活動をチェック!追加利上げ観測は維持される?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=eyvfA8L5Hy4",
-      "publishedAt": "2026-12-19T10:11:00+09:00",
-      "source": "ひまわり証券"
+      "title": "東京為替:ドル・円は161円60銭台でもみ合い、値動き縮小",
+      "link": "https://www.zaikei.co.jp/article/20261221/883370.html",
+      "publishedAt": "2026-12-21T10:31:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "NY円相場、反落 1ドル=161円75〜85銭 米利上げ観測や米株高で",
-      "link": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/",
-      "publishedAt": "2026-12-19T07:53:00+09:00",
+      "title": "外為10時 円相場、底堅い 161円台後半 中値「偏りなし」の声",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2106A0R21C26A2000000/",
+      "publishedAt": "2026-12-21T10:22:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "NY外為市場=円下落、ドルは8週続伸へ 日銀利上げも金利差響く",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13OEpoNDl3X1hSRWZONUx5cXZzUno3Zm91eDViRHVMWnYwdFMyQmtNeW1VZk1kM0llQ0tTaWlpT2NEd0ctWHhlMkZYdGQ1WUtObUxkNkxGZWVyTnFDX05PdFp2XzIyT0k4QmlFd0lkSHNlUHZ0bzBYYS1rY0ZoUQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-19T07:11:00+09:00",
-      "source": "reuters"
+      "title": "東京為替:ドル・円は161円64銭付近に下落、ユーロ・ドルは続伸",
+      "link": "https://www.zaikei.co.jp/article/20261221/883359.html",
+      "publishedAt": "2026-12-21T09:33:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・18日 ユーロドル、反落",
-      "link": "https://zai.diamond.jp/articles/-/501100",
-      "publishedAt": "2026-12-19T07:04:00+09:00",
+      "title": "【為替】円高への戻りが鈍くなった理由",
+      "link": "https://media.monex.co.jp/articles/-/30742",
+      "publishedAt": "2026-12-21T09:20:00+09:00",
+      "source": "吉田恒の為替デイリー"
+    },
+    {
+      "title": "円相場、161円70~70銭 21日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122100232&g=eco",
+      "publishedAt": "2026-12-21T09:07:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "日経平均寄り付き:前週末比573.11円高の61055.46円",
+      "link": "https://zai.diamond.jp/articles/-/501111",
+      "publishedAt": "2026-12-21T09:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "東京為替:ドル・円は161円69銭付近、日銀利上げ後も円買い限定的",
+      "link": "https://www.zaikei.co.jp/article/20261221/883356.html",
+      "publishedAt": "2026-12-21T09:04:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "外為8時30分 円相場、下落し161円台後半 対ユーロでは上昇",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2104G0R21C26A2000000/",
+      "publishedAt": "2026-12-21T08:46:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ドル円 161.75円付近、SGX日経225先物は61490円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/501109",
+      "publishedAt": "2026-12-21T08:32:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -258,23 +258,19 @@
     }
   ],
   "fundamental": {
-    "score": -3,
-    "label": "ドル安・円高材料が優勢",
+    "score": -1,
+    "label": "材料は拮抗",
     "upFactors": [
-      "【本日の東京株式市場見通し】日経平均3日続伸へ、米株高で6万1000円台を視野、日銀利上げ後の相場に注目",
       "日本 11月 全国消費者物価指数（CPI）[前年比]：結果 2.5%／予想 2.6%"
     ],
     "downFactors": [
-      "円建てCME先物は18日の225先物比945円高の61465円で推移",
-      "12月21日(月)■『米ドル、日本円、ユーロの方向性』と『為替介入への思惑・警戒・口先介入での動き』、そして『主要な株式市場(米国中心)の動…",
-      "【本日の東京株式市場見通し】日経平均3日続伸へ、米株高で6万1000円台を視野、日銀利上げ後の相場に注目",
-      "【主なニュース】大型自社株買い6500億円・ルネサスの大型買収・日銀利上げ・防衛投資90兆円――企業の成長戦略に注目",
-      "為替週間見通し:伸び悩みか、米インフレ高止まりも為替介入に警戒"
+      "「株式」ADR日本株ランキング~全般買い優勢、シカゴは大阪日中比945円高の61465円",
+      "【為替】円高への戻りが鈍くなった理由"
     ],
     "neutralFactors": [
-      "NYの視点:【今週の注目イベント】米・イスラエル首脳会談、米コアPCE、7-月期GDP、東京CPI",
-      "ドル円、小安い 161.69円付近で推移",
-      "【ドル円予想2026/12/18】各国の金融政策が出そろう!米家計の物価見通しでドル円を占う!★分かり易いFX情報番組"
+      "【為替】12/21~12/25の米ドル/円を予想する",
+      "東京為替:ドル・円は161円68銭付近、狭いレンジでの取引続く",
+      "東京為替:ドル・円は161円60銭台でもみ合い、値動き縮小"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
