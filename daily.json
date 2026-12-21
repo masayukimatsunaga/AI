@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:02:05+09:00",
+  "updatedAt": "2026-12-21T22:14:33+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -34,17 +34,26 @@
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "日銀が今年3度目の利上げ、ドル円への影響は限定的　160.75円付近は売り・買いミックス",
-    "sourceTitle": "日銀が今年3度目の利上げ、ドル円への影響は限定的　160.75円付近は売り・買いミックス　今日の外為注文情報　2026/12/18 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/18/171639",
-    "publishedAt": "2026-12-18T17:16:39+09:00",
-    "createdAt": "2026-12-18T17:10:00+09:00",
-    "summary": "現行水準の上側では161.600円に売りオーダーが観測される。一方、下方向では160.750円に買いオーダーが観測されるほか、160.700円、160.750円にストップ売りが確認できる。",
+    "headline": "ドル円、161.90円から162円台前半にかけて売りオーダーが並ぶ",
+    "sourceTitle": "ドル円、161.90円から162円台前半にかけて売りオーダーが並ぶ　今日の外為注文情報　2026/12/21 17:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/21/172205",
+    "publishedAt": "2026-12-21T17:22:05+09:00",
+    "createdAt": "2026-12-21T17:10:00+09:00",
+    "summary": "上値方向では161.900円、161.950円、162.000円、162.050円、162.100円、162.150円、162.200円に売りオーダーが観測される。中でも、本日高値に近い161.950円には比較的厚い売りオーダーが並んでいる。一方、下値方向では161.500円、161.300円に買いオーダーが確認できる。",
     "sellLevels": [
-      161.6
+      161.9,
+      161.95,
+      162.0,
+      162.05,
+      162.1,
+      162.15,
+      162.2
     ],
-    "buyLevels": [],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261218/20261218170753.png",
+    "buyLevels": [
+      161.3,
+      161.5
+    ],
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261221/20261221170735.png",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
