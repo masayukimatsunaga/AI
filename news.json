@@ -1,92 +1,92 @@
 {
-  "updatedAt": "2026-12-21T18:00:02+09:00",
+  "updatedAt": "2026-12-22T04:03:55+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "ドル円、弱含み 一時161.47円と本日安値更新",
-      "link": "https://zai.diamond.jp/articles/-/501138",
-      "pubDate": "2026-12-21T17:53:00+09:00",
+      "title": "NY外為:加ドル続伸、原油先高観が根強く、米・イスラエル首脳会談控え",
+      "link": "https://zai.diamond.jp/articles/-/501165",
+      "pubDate": "2026-12-22T03:59:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "人民元、対ドルで3日ぶり反落 16時30分時点は6.71009元",
-      "link": "https://www.nikkei.com/article/DGXZQOFL2140M0R21C26A2000000/",
-      "pubDate": "2026-12-21T17:44:00+09:00",
-      "source": "日経新聞"
+      "title": "ニューヨーク外国為替市場概況･2時 ユーロドル、重い動き",
+      "link": "https://zai.diamond.jp/articles/-/501161",
+      "pubDate": "2026-12-22T02:05:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "外為17時 円相場、反落 161円台後半 米利上げ継続を意識",
-      "link": "https://www.nikkei.com/article/DGXZQOFL216U30R21C26A2000000/",
-      "pubDate": "2026-12-21T17:34:00+09:00",
-      "source": "日経新聞"
+      "title": "NY外為:ドルまちまち",
+      "link": "https://zai.diamond.jp/articles/-/501160",
+      "pubDate": "2026-12-22T01:49:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "欧米為替見通し:ドル・円は伸び悩みか、米引き締め観測も為替介入に警戒",
-      "link": "https://www.zaikei.co.jp/article/20261221/883499.html",
-      "pubDate": "2026-12-21T17:25:00+09:00",
+      "title": "NY外為:ドルまちまち、動意乏しい",
+      "link": "https://www.zaikei.co.jp/article/20261222/883535.html",
+      "pubDate": "2026-12-22T01:39:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "欧米為替見通し:ドル・円は伸び悩みか、米引き締め観測も為替介入に警戒(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0pkaDhrdXBlbGxCal9JbENMZXVBM0diOGhDbnNVcjVvQlBYYm1Jd05GWjdXRk9wMktRUlc4d1V2LTlMYlV0djN0dmZOYnVaMUw0cWQtZk4zemk0YmVfVS05bVUxbEJER0dleF9MSHFCZGpRTnVVcklIVXZTclJ5azFIVV9FRmM?oc=5",
-      "pubDate": "2026-12-21T17:25:00+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、小幅高",
+      "link": "https://zai.diamond.jp/articles/-/501157",
+      "pubDate": "2026-12-22T00:06:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "ドル円161円台後半で頭打ち、162円の節目目前に買い一服",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ga3RHQWkyTkxHb1N0cEYzdmNBcFh4UkFBcXJlZElMd0Q0eXV3Z0NHZU1vd3dpd2Q2NDhvb1d0Sk1YTkNiUDNySFE4RGJZNndnbjFRVm1jZE9SaTFuVXhkYUt5aE9PWUZhY09CVjM1S1laZGtD?oc=5",
-      "pubDate": "2026-12-21T17:25:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "ドル円、161.90円から162円台前半にかけて売りオーダーが並ぶ 今日の外為注文情報 2026/12/21 17:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ILXduUVNMWEZ6UzNlTF9fZUo4MDFqaUQ3N25VbW1DR0piSlVrdDd5VndWeGpiVUlqTFk2cFRBdTZEd1NnVXp0UklqM0ZsbUhnTmdDdm94amNjYzFFdGhEMk1FVQ?oc=5",
-      "pubDate": "2026-12-21T17:22:00+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "東京為替：ドル・円は伸び悩み、夕方にかけて失速(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTlsWFRlVHJKLVNpZUFPODB3aFNuY0NUN1JpT0RIYTNQSEVEOWZxSHFLbUo0SVJXREtEbFNlc0k0RS1EeGh0elFMN0hJb3NieXVHd3dlTm1WTVUweFRiX0RfdWhocWMwYnk5UUwzSG5mVVJMeVFwOTVpaWhMUEVwNjF5Y2NLVW8?oc=5",
-      "pubDate": "2026-12-21T17:19:42+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "東京為替:ドル・円は伸び悩み、夕方にかけて失速",
-      "link": "https://www.zaikei.co.jp/article/20261221/883493.html",
-      "pubDate": "2026-12-21T17:19:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "円相場、161円72~74銭 21日午後5時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122100830&g=eco",
-      "pubDate": "2026-12-21T17:15:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "ドル円１６１．７５近辺、ユーロドル１．０６７０近辺＝ロンドン為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xMGFDX0hJcC1tTjU0Sl90QWY0NElmYmZPazI1SkhYeG1RUDVHUldYZkFSa0E3ZTFWSVBLRTNWTWtBY05GX1k4cA?oc=5",
-      "pubDate": "2026-12-21T17:10:49+09:00",
+      "title": "ドル円、１６１円台で膠着 ポジション調整中心＝ＮＹ為替序盤",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HV2lxd0Z4MUJCamFZdmVJaG9ndDBYOU9NUUxtbS1WaTVVMElHZkRQZjhENGlpTjRVQ3VBSDBYQVo2bXd5MEFOag?oc=5",
+      "pubDate": "2026-12-21T23:21:50+09:00",
       "source": "みんかぶ FX/為替"
     },
     {
-      "title": "【FX】ライブトレード 欧州タイムを攻略だ！「ドル/円、162円再接近…今週の注目ポイントは？」ドル円分析＆取引 2026/12/21 17:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BN0VOWkxrUWlDM25qZEZHN0tVTVFBRzZ0Ty1tTmR2YWRuN0RFTkZ6Y1IxUDB3WjdxNTZ4aXZhOGZjTnFQb2VFTkRuYkluZU9fbklkak1YWFJjQ25HeTBMZkhXSQ?oc=5",
-      "pubDate": "2026-12-21T16:30:00+09:00",
+      "title": "ドル円のピボットは１６１．７０円付近＝ＮＹ為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5seG1QSUhsSk5EVmYyVWp3YVJMNXJYYnJGNmZtX09ZREV6MUo2ZE1WWEdRRjRHNDJPRGhqeTl5V180SE1GMTA1dw?oc=5",
+      "pubDate": "2026-12-21T23:09:50+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "【テクニカル】週足テクニカル・ドル円 サポート＆レジスタンス",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VNWs1WGJsakZaMXg5ZlRHelFqd3lwd3pHV2FIM3Q0cFpobUNNMGdrRlVSa0R5Um1Sa0twVEs2dHNFZEdrSUctQXl1UUJ5VWRnMU9KeXZ6M3FfLS1EMDVNbUZybw?oc=5",
+      "pubDate": "2026-12-21T22:39:13+09:00",
       "source": "外為どっとコム"
     },
     {
-      "title": "欧州外為早朝 ユーロ、対ドルで横ばい圏 1.06ドル台後半",
-      "link": "https://www.nikkei.com/article/DGXZQOFL216660R21C26A2000000/",
-      "pubDate": "2026-12-21T16:25:00+09:00",
-      "source": "日経新聞"
+      "title": "【速報】ドル・円161.68円、米11月シカゴ連銀全米活動指数は予想以上に悪化(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzdfYlRRZVk2cEJoN1Fzc2UzcDBfMnhMYU03RG51LTE3Mk1BVlZYQm5JY2ktM3oya05aVkJPcGF2QURGaWhFNFlhLU5wazBWZWpJeGg3ckp0SzlyNWRnOXNJMzZMYkRXQlNJZGstSEVJbUdybENNdThEalZNQ2dtVUkzRnNCemc?oc=5",
+      "pubDate": "2026-12-21T22:38:13+09:00",
+      "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "東京為替：ドル・円は小じっかり、162円に接近(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONTlZVnFuT29nMlZoQUhfazAya2ZMR19ab1R1d0ZXTmJHWTExRHVnakhnazJhWkNSelgzSjJsZUpIZ29hZzU2WmNSZ3B5bkJqcUw4ZUphRHpScTRmSWZVbzZYN1FuQlFvNWdmZ1hEY1FRTV9LUC1qcjJQalE3UXdoVzVrdlVVazQ?oc=5",
-      "pubDate": "2026-12-21T16:15:30+09:00",
+      "title": "【速報】ドル・円161.68円、米11月シカゴ連銀全米活動指数は予想以上に悪化",
+      "link": "https://zai.diamond.jp/articles/-/501149",
+      "pubDate": "2026-12-21T22:38:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "欧州外国為替市場概況・22時 ドル円、下げ一服(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWlNHMHlDejgtSHM0eXFvMGVBc29SZkE5Q2dZX0FSRVJFYWg0VE1WNUNGakZoRGRRNnB2VloteHQzcHpPNGthek1HbzNzc1FvUWRwamNMaUNTTEZaR19qUEZoaEhSQWpQYW56d3dRTk83aDFxeWVUckliTDhEMVZLTkpYWnByZ3c?oc=5",
+      "pubDate": "2026-12-21T22:09:33+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "欧州外国為替市場概況・22時 ドル円、下げ一服",
+      "link": "https://zai.diamond.jp/articles/-/501146",
+      "pubDate": "2026-12-21T22:09:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円高とドル安が交錯、ドル円１６１円台半ばへ＝ロンドン為替概況",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sSXJsVkJ4MGExaDN6QmFCQkYzZ3AtempOSEhKYnZCY3BYOWtlVmlEX2dwdEkyeUgxWVFUT1d3blJqWkxkR1ZqZg?oc=5",
+      "pubDate": "2026-12-21T21:13:49+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "欧州為替：ドル・円はじり安、ユーロ・ドルは1.07ドル台回復(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcHRqUjNyeVlCTFdCWl9BaHd2RlZaWW5aV2VYMkhhRjhUQzlVNU42T3lEa1lkQzRoTHVqcUtRdS1KTDZ5YzgwVmhfcU1teS1EdnNQRjJwS3lLYTlKakxrYVlMb3dha1NGYW5DQS0xQ1NLdS1SUnJyZnF4VHg4VnRQdVE1ZE8zYW8?oc=5",
+      "pubDate": "2026-12-21T20:27:12+09:00",
       "source": "Yahoo!ファイナンス"
     }
   ]
