@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:55:06+09:00",
+  "updatedAt": "2026-12-23T06:30:01+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,54 @@
     ]
   },
   "news": [
+    {
+      "title": "日経平均先物、大取の夜間取引で下落 230円安の6万810円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL230240T21C26A2000000/",
+      "publishedAt": "2026-12-23T06:11:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "誰もがスマホで円を売る時代､実質金利マイナスと資金流出で円安の構造的リスクが増幅し2027年は1ドル170円台へ | 政治・経済・投資 | …",
+      "link": "https://toyokeizai.net/articles/-/968216?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "publishedAt": "2026-12-23T06:00:00+09:00",
+      "source": "東洋経済オンライン"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･4時 ドル円、小動き",
+      "link": "https://zai.diamond.jp/articles/-/501247",
+      "publishedAt": "2026-12-23T04:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為:ドル底堅い、米20年債入札は順調",
+      "link": "https://zai.diamond.jp/articles/-/501246",
+      "publishedAt": "2026-12-23T03:41:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況･2時 ユーロドル、伸び悩み",
+      "link": "https://zai.diamond.jp/articles/-/501241",
+      "publishedAt": "2026-12-23T02:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為22日 ユーロ、対ドルで横ばい圏 英ポンドは上昇",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2257K0S6A221C2000000/",
+      "publishedAt": "2026-12-23T01:51:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "NY外為:豪ドル堅調、豪準備銀は当面高金利維持する必要性示唆も政策にオープン",
+      "link": "https://zai.diamond.jp/articles/-/501240",
+      "publishedAt": "2026-12-23T01:31:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY外為:豪ドル堅調、豪準備銀は当面高金利維持必要を指摘も政策にオープン",
+      "link": "https://www.zaikei.co.jp/article/20261223/883775.html",
+      "publishedAt": "2026-12-23T01:21:00+09:00",
+      "source": "財経新聞"
+    },
     {
       "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、じり高",
       "link": "https://zai.diamond.jp/articles/-/501237",
@@ -33,54 +81,6 @@
       "title": "【速報】ドル・円161.64円、ドルじり高、米・週次ADP雇用統計は増加",
       "link": "https://zai.diamond.jp/articles/-/501227",
       "publishedAt": "2026-12-22T22:21:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】米・週次ADP雇用統計(12/5)は0.475万件",
-      "link": "https://zai.diamond.jp/articles/-/501226",
-      "publishedAt": "2026-12-22T22:19:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、小高い",
-      "link": "https://zai.diamond.jp/articles/-/501224",
-      "publishedAt": "2026-12-22T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【まもなく】米・週次ADP雇用統計の発表です(日本時間22:15)",
-      "link": "https://zai.diamond.jp/articles/-/501223",
-      "publishedAt": "2026-12-22T22:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/22】ドルのじり高は継続か?米消費者信頼感に注目!★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=s4xWPpKjpZM",
-      "publishedAt": "2026-12-22T21:33:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "来年度予算案、150兆円超で調整 外為特会から3兆円台半ば活用",
-      "link": "https://www.jiji.com/jc/article?k=2026122201134&g=eco",
-      "publishedAt": "2026-12-22T20:37:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "欧州為替:ドル・円は持ち直し、ドルに買戻し",
-      "link": "https://www.zaikei.co.jp/article/20261222/883772.html",
-      "publishedAt": "2026-12-22T20:11:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ユーロドル、買い戻し一服",
-      "link": "https://zai.diamond.jp/articles/-/501221",
-      "publishedAt": "2026-12-22T20:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY為替見通し=ドル円、レンジ予想も輸出規制法案のトランプ氏の対応には要注目",
-      "link": "https://zai.diamond.jp/articles/-/501220",
-      "publishedAt": "2026-12-22T19:34:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -255,17 +255,59 @@
       "forecast": "",
       "previous": "63.7万バレル",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-24T22:30:00+09:00",
+      "dateLabel": "12/24",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/13 - 12/19 新規失業保険申請件数",
+      "result": "",
+      "forecast": "18.9万件",
+      "previous": "18.1万件",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-24T22:30:00+09:00",
+      "dateLabel": "12/24",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/06 - 12/12 失業保険継続受給者数",
+      "result": "",
+      "forecast": "",
+      "previous": "168.3万件",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-31T04:00:00+09:00",
+      "dateLabel": "12/31",
+      "timeLabel": "04:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 FOMC議事録",
+      "result": "",
+      "forecast": "",
+      "previous": "",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 0,
-    "label": "材料は拮抗",
-    "upFactors": [],
+    "score": 2,
+    "label": "ドル高・円安材料が優勢",
+    "upFactors": [
+      "日経平均先物、大取の夜間取引で下落 230円安の6万810円",
+      "誰もがスマホで円を売る時代､実質金利マイナスと資金流出で円安の構造的リスクが増幅し2027年は1ドル170円台へ | 政治・経済・投資 | …"
+    ],
     "downFactors": [],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況・24時 ユーロドル、じり高",
-      "【速報】ドル・円161.60円、ドルじり安、米・12月消費者信頼感指数は予想外に100割れ",
-      "【市場反応】米週次ADP雇用統計/12月フィラデルフィア連銀非製造業活動、ドル軟調"
+      "ニューヨーク外国為替市場概況･4時 ドル円、小動き",
+      "NY外為:ドル底堅い、米20年債入札は順調",
+      "ニューヨーク外国為替市場概況･2時 ユーロドル、伸び悩み"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
