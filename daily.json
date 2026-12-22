@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:14:33+09:00",
+  "updatedAt": "2026-12-22T12:10:42+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,20 +9,18 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "日銀利上げでも円買い続かず　162円再挑戦へ",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜日銀利上げでも円買い続かず　162円再挑戦へ」 外為どっとコム トゥデイ 2026年12月21日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/21/082038",
-    "publishedAt": "2026-12-21T08:20:38+09:00",
-    "createdAt": "2026-12-21T08:30:00+09:00",
+    "headline": "ホリデームード漂い動意欠く",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜ホリデームード漂い動意欠く」 外為どっとコム トゥデイ 2026年12月22日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/22/083535",
+    "publishedAt": "2026-12-22T08:35:35+09:00",
+    "createdAt": "2026-12-22T08:30:00+09:00",
     "forecastRange": {
-      "low": 161.1,
-      "high": 162.3
+      "low": 161.2,
+      "high": 162.1
     },
-    "outlook": "上昇ペースは緩やかなもの",
+    "outlook": "161円台後半を中心にもみ合う展開",
     "factors": [
-      "日銀 予想通りの利上げ",
-      "日銀総裁「毎回の会合で適切に判断」",
-      "英小売売上高 予想に反して増加"
+      "中国人民銀 LPRを据え置く"
     ],
     "events": [
       {
@@ -30,7 +28,7 @@
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261221/20261221081057.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261222/20261222083124.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
