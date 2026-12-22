@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:03:56+09:00",
+  "updatedAt": "2026-12-22T10:29:45+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,145 +12,79 @@
   },
   "news": [
     {
-      "title": "NY外為:加ドル続伸、原油先高観が根強く、米・イスラエル首脳会談控え",
-      "link": "https://zai.diamond.jp/articles/-/501165",
-      "publishedAt": "2026-12-22T03:59:00+09:00",
-      "source": "ザイFX！"
+      "title": "トヨタ-大幅に3日続伸 ドル円が161円台後半で推移 輸送用機器は業種別値上がり率トップ",
+      "link": "https://www.traders.co.jp/news/article/1_2229784",
+      "publishedAt": "2026-12-22T10:13:00+09:00",
+      "source": "トレーダーズウェブ"
     },
     {
-      "title": "ニューヨーク外国為替市場概況･2時 ユーロドル、重い動き",
-      "link": "https://zai.diamond.jp/articles/-/501161",
-      "publishedAt": "2026-12-22T02:05:00+09:00",
-      "source": "ザイFX！"
+      "title": "「株式」ADR日本株ランキング~全般買い優勢、シカゴは大阪日中比55円安の61545円",
+      "link": "https://www.zaikei.co.jp/article/20261222/883617.html",
+      "publishedAt": "2026-12-22T10:13:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "NY外為:ドルまちまち",
-      "link": "https://zai.diamond.jp/articles/-/501160",
-      "publishedAt": "2026-12-22T01:49:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ロンドン外為21日 ユーロ、対ドルで上昇 円は横ばい",
-      "link": "https://www.nikkei.com/article/DGXZQOFL2196G0R21C26A2000000/",
-      "publishedAt": "2026-12-22T01:45:00+09:00",
+      "title": "東証10時 日経平均は引き続き安い 韓国株安など重荷、一時300円安",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2211X0S6A221C2000000/",
+      "publishedAt": "2026-12-22T10:11:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "NY外為:ドルまちまち、動意乏しい",
-      "link": "https://www.zaikei.co.jp/article/20261222/883535.html",
-      "publishedAt": "2026-12-22T01:39:00+09:00",
+      "title": "東京為替:ドル・円は反落、161円68銭付近に下落",
+      "link": "https://www.zaikei.co.jp/article/20261222/883602.html",
+      "publishedAt": "2026-12-22T10:01:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、小幅高",
-      "link": "https://zai.diamond.jp/articles/-/501157",
-      "publishedAt": "2026-12-22T00:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円161.68円、米11月シカゴ連銀全米活動指数は予想以上に悪化",
-      "link": "https://zai.diamond.jp/articles/-/501149",
-      "publishedAt": "2026-12-21T22:38:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、下げ一服",
-      "link": "https://zai.diamond.jp/articles/-/501146",
-      "publishedAt": "2026-12-21T22:09:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替:ドル・円はじり安、ユーロ・ドルは1.07ドル台回復",
-      "link": "https://www.zaikei.co.jp/article/20261221/883516.html",
-      "publishedAt": "2026-12-21T20:27:00+09:00",
+      "title": "日経平均は41円安でスタート、レゾナックやルネサスなどが下落",
+      "link": "https://www.zaikei.co.jp/article/20261222/883594.html",
+      "publishedAt": "2026-12-22T09:34:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "欧州外国為替市場概況・20時 ユーロドル、強含み",
-      "link": "https://zai.diamond.jp/articles/-/501143",
-      "publishedAt": "2026-12-21T20:10:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY為替見通し=ドル円、米金利膠着で動意薄も米投資家の円安志向に警戒",
-      "link": "https://zai.diamond.jp/articles/-/501142",
-      "publishedAt": "2026-12-21T19:34:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替:ドル・円は下げ渋り、クロス円は堅調",
-      "link": "https://www.zaikei.co.jp/article/20261221/883506.html",
-      "publishedAt": "2026-12-21T19:20:00+09:00",
+      "title": "東京為替:ドル・円は続伸、161円78銭まで本日高値更新",
+      "link": "https://www.zaikei.co.jp/article/20261222/883593.html",
+      "publishedAt": "2026-12-22T09:31:00+09:00",
       "source": "財経新聞"
+    },
+    {
+      "title": "円相場、161円69~70銭 22日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122200323&g=eco",
+      "publishedAt": "2026-12-22T09:05:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "日経平均寄り付き:前日比41.61円安の61397.15円",
+      "link": "https://zai.diamond.jp/articles/-/501184",
+      "publishedAt": "2026-12-22T09:04:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "外為8時30分 円相場、小幅上昇し161円台後半 対ユーロでは下落",
+      "link": "https://www.nikkei.com/article/DGXZQOFL220IU0S6A221C2000000/",
+      "publishedAt": "2026-12-22T08:53:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ドル円 161.68円付近、SGX日経225先物は61580円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/501180",
+      "publishedAt": "2026-12-22T08:31:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY金先物は反落、原油高に伴う米長期金利上昇とドル買いが重し",
+      "link": "https://zai.diamond.jp/articles/-/501176",
+      "publishedAt": "2026-12-22T08:00:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "東京為替見通し=ドル円、11月特殊要因除くコアCPIに要注目か",
+      "link": "https://zai.diamond.jp/articles/-/501177",
+      "publishedAt": "2026-12-22T08:00:00+09:00",
+      "source": "ザイFX！"
     }
   ],
-  "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-18T08:30:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "08:30",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "11月 全国消費者物価指数（CPI）[前年比]",
-      "result": "2.5%",
-      "forecast": "2.6%",
-      "previous": "2.3%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-18T08:30:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "08:30",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "11月 全国消費者物価指数（CPIコア指数）[前年比]",
-      "result": "2.6%",
-      "forecast": "2.6%",
-      "previous": "2.2%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-18T11:53:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "11:53",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 4,
-      "title": "12月 日銀政策金利",
-      "result": "1.5%",
-      "forecast": "1.5%",
-      "previous": "1.25%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-18T22:30:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "第3四半期 経常収支",
-      "result": "-3614.0億ドル",
-      "forecast": "-3355.0億ドル",
-      "previous": "-2460.0億ドル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-19T00:00:00+09:00",
-      "dateLabel": "12/18",
-      "timeLabel": "24:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12月 ミシガン大学消費者信頼感指数",
-      "result": "56.4",
-      "forecast": "55.7",
-      "previous": "55.7",
-      "url": "https://nikkei225jp.com/schedule/"
-    }
-  ],
+  "recentIndicators": [],
   "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-23T00:00:00+09:00",
@@ -176,6 +110,32 @@
       "result": "",
       "forecast": "5.0",
       "previous": "3.0",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11月 個人所得[前月比]",
+      "result": "",
+      "forecast": "0.3%",
+      "previous": "0.7%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-23T22:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "11月 個人支出[前月比]",
+      "result": "",
+      "forecast": "0.3%",
+      "previous": "0.3%",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -255,19 +215,61 @@
       "forecast": "65.5万件",
       "previous": "70.1万件",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-24T00:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "24:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/12 - 12/18 原油在庫[前週比]",
+      "result": "",
+      "forecast": "",
+      "previous": "-207.4万バレル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-24T00:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "24:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/12 - 12/18 ガソリン在庫[前週比]",
+      "result": "",
+      "forecast": "",
+      "previous": "310.9万バレル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-24T00:30:00+09:00",
+      "dateLabel": "12/23",
+      "timeLabel": "24:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/12 - 12/18 留出油在庫[前週比]",
+      "result": "",
+      "forecast": "",
+      "previous": "63.7万バレル",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 1,
-    "label": "材料は拮抗",
+    "score": 4,
+    "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "日本 11月 全国消費者物価指数（CPI）[前年比]：結果 2.5%／予想 2.6%"
+      "「株式」ADR日本株ランキング~全般買い優勢、シカゴは大阪日中比55円安の61545円",
+      "東証10時 日経平均は引き続き安い 韓国株安など重荷、一時300円安",
+      "日経平均は41円安でスタート、レゾナックやルネサスなどが下落",
+      "日経平均寄り付き:前日比41.61円安の61397.15円"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "NY外為:加ドル続伸、原油先高観が根強く、米・イスラエル首脳会談控え",
-      "ニューヨーク外国為替市場概況･2時 ユーロドル、重い動き",
-      "NY外為:ドルまちまち"
+      "トヨタ-大幅に3日続伸 ドル円が161円台後半で推移 輸送用機器は業種別値上がり率トップ",
+      "東京為替:ドル・円は反落、161円68銭付近に下落",
+      "東京為替:ドル・円は続伸、161円78銭まで本日高値更新"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
