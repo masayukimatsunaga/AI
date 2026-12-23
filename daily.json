@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:02:24+09:00",
+  "updatedAt": "2026-12-23T14:49:21+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -54,29 +54,22 @@
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
-    "headline": "ドル円の売りオーダー、本日の高値圏に集まる",
-    "sourceTitle": "ドル円の売りオーダー、本日の高値圏に集まる　今日の外為注文情報　2026/12/22 17:00",
-    "url": "https://www.gaitame.com/media/entry/2026/12/22/172143",
-    "publishedAt": "2026-12-22T17:21:43+09:00",
-    "createdAt": "2026-12-22T17:10:00+09:00",
-    "summary": "上値方向では161.700円、161.750円、161.800円、161.850円、161.900円、161.950円、162.000円に売りオーダーが観測される。中でも、本日高値に近い161.800円には比較的厚い売りオーダーが確認できる。一方、下値方向では161.000円、161.250円、161.300円、161.400円、161.450円に買いオーダーが並んでいるほか、161.200円には比較的厚いストップ売りが観測される。",
+    "headline": "ドル円の売りオーダー、閑散",
+    "sourceTitle": "ドル円の売りオーダー、閑散　今日の外為注文情報　2026/12/23 14:00",
+    "url": "https://www.gaitame.com/media/entry/2026/12/23/142132",
+    "publishedAt": "2026-12-23T14:21:32+09:00",
+    "createdAt": "",
+    "summary": "上値方向では161.800円、161.900円、161.800円、161.950円、162.100円に売りオーダーが観測される。一方、下値方向では161.450円に若干買いオーダーが並んでいる。」ストップについてはめぼしいオーダーは無い。",
     "sellLevels": [
-      161.7,
-      161.75,
       161.8,
-      161.85,
       161.9,
       161.95,
-      162.0
+      162.1
     ],
     "buyLevels": [
-      161.0,
-      161.25,
-      161.3,
-      161.4,
       161.45
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/guh202109/20261222/20261222171143.png",
+    "orderBookImage": "",
     "unitText": "1メモリ＝3,000,000通貨",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   }
