@@ -1,92 +1,93 @@
 {
-  "updatedAt": "2026-12-23T17:51:33+09:00",
+  "updatedAt": "2026-12-24T01:40:30+09:00",
   "sources": [
-    "nikkei225jp.com 為替ニュース"
+    "nikkei225jp.com 為替ニュース",
+    "Google ニュース"
   ],
   "items": [
     {
-      "title": "東京為替概況:ドル・円は小じっかり、夕方は堅調",
-      "link": "https://zai.diamond.jp/articles/-/501293",
-      "pubDate": "2026-12-23T17:40:00+09:00",
+      "title": "NY外為:ドル・円節目162円に迫る、日米金利差拡大観測",
+      "link": "https://zai.diamond.jp/articles/-/501322",
+      "pubDate": "2026-12-24T01:28:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "円相場、161円71~72銭 23日午後5時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122301010&g=eco",
-      "pubDate": "2026-12-23T17:28:00+09:00",
-      "source": "時事ドットコム"
+      "title": "NY外為：ドル・円162円に迫る、日米金利差拡大観測(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWtGVXpsSmtkMk56dW9FVFZJSkdYMnFQZXdxemlJX3VzdktVWGRqYjJNT3NtM1VHVFduNkwxZEpJcksySk0zUmNkbURXbXRnbFhlcDI2cUdEMG9QZUZHSjFDQ1pGZ1hfWVFTODBFZWtPSjdmbjhLY3A4QTVKNEV1TV9sV1BENFk?oc=5",
+      "pubDate": "2026-12-24T01:17:54+09:00",
+      "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "欧米為替見通し:ドル・円は伸び悩みか、米インフレ指標を見極め",
-      "link": "https://www.zaikei.co.jp/article/20261223/884043.html",
-      "pubDate": "2026-12-23T17:25:00+09:00",
+      "title": "NY外為:ドル・円162円に迫る、日米金利差拡大観測",
+      "link": "https://www.zaikei.co.jp/article/20261224/884081.html",
+      "pubDate": "2026-12-24T01:17:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "外為17時 円相場、反落 161円台後半 米利上げ継続観測が重荷",
-      "link": "https://www.nikkei.com/article/DGXZQOFL236QF0T21C26A2000000/",
-      "pubDate": "2026-12-23T17:18:00+09:00",
-      "source": "日経新聞"
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、強含み(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVXdJY0V5VjdDanhDd2NUTXlUWWtzdDQ1M3doVzJpVHU3WmxtWTNhQmtzQ19tcWFsZ1Uwall6bTFXaEZVYmlKVktwOFQ2cnBCMnYtM0hKMHlwYnpiTHdfV3lWWE5MbHlya2pJVFdQTmVacFhyRDFIWW43R3VkRDRGWUYwcVI4NDQ?oc=5",
+      "pubDate": "2026-12-24T00:06:32+09:00",
+      "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "東京為替:ドル・円は小じっかり、夕方は堅調",
-      "link": "https://www.zaikei.co.jp/article/20261223/884039.html",
-      "pubDate": "2026-12-23T17:10:00+09:00",
-      "source": "財経新聞"
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、強含み",
+      "link": "https://zai.diamond.jp/articles/-/501317",
+      "pubDate": "2026-12-24T00:06:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "ドル円は利上げペースをにらみクリスマス休暇へ。2027年、年前半と後半で「円安の構図」はどう変わる?",
-      "link": "https://media.rakuten-sec.net/articles/-/54406",
-      "pubDate": "2026-12-23T16:30:00+09:00",
-      "source": "toshiru"
+      "title": "【速報】ドル・円161.93円、ドル買い継続、米・11月新築住宅販売件数は22年来で最小に落ち込むも(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1d3YVdaWmpmTHNITS1fRnY0bWRnTEJYNXpoa0I3dmdhWk9scnk4MjRieXJ3Q3A0OFlRbTliRC1BYTcxRUxLcU9GMjJGbHJUa0NRYnRSWmJpdm90ZUgwNHZfT1lCei1Jek44Yi1KaTV1NnpKMlNocjhyRDJMekh3SEhmeGMyeE0?oc=5",
+      "pubDate": "2026-12-24T00:04:24+09:00",
+      "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "欧州外為早朝 ユーロ、対ドルで下落 1.06ドル台後半",
-      "link": "https://www.nikkei.com/article/DGXZQOFL236Q30T21C26A2000000/",
-      "pubDate": "2026-12-23T16:15:00+09:00",
-      "source": "日経新聞"
+      "title": "【速報】ドル・円161.93円、ドル買い継続、米・11月新築住宅販売件数は22年来で最小に落ち込むも",
+      "link": "https://zai.diamond.jp/articles/-/501316",
+      "pubDate": "2026-12-24T00:04:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "東京為替:ドル・円は伸び悩み、クロス円は軟調",
-      "link": "https://www.zaikei.co.jp/article/20261223/883998.html",
-      "pubDate": "2026-12-23T16:13:00+09:00",
-      "source": "財経新聞"
+      "title": "ドル円、１６１円台後半で推移 ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝ＮＹ為替序盤 -",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BTU9OeDNqX0RtMXFfTlJ4UmQzY1BSWWRTSmZtRU85eEh5REVLTGtsZTdEb2lwWXZvSGZrVUxUQmdreXR2MkV0MA?oc=5",
+      "pubDate": "2026-12-23T23:27:08+09:00",
+      "source": "みんかぶ FX/為替"
     },
     {
-      "title": "【ドル円予想2026/12/22】ドルのじり高は継続か?米消費者信頼感に注目!★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=s4xWPpKjpZM",
-      "pubDate": "2026-12-23T16:05:00+09:00",
+      "title": "ドル円、じり高 11月米PCEコアデフレーターは前年比で予想上回る",
+      "link": "https://zai.diamond.jp/articles/-/501311",
+      "pubDate": "2026-12-23T22:41:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【速報】ドル・円161.82円、ドル買い、コアPCEは予想外に加速(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbm55Y3JsbVdQcV94QXR3cVMzZkdrRnhGdVQ5WHQ1TmN2eGRjRkllZDFXQmYxRl94amU5cUNpQ3VtWEIzWjlwWTV6M2kydWFWdG1hQTF1aWlCdWdRTnFsZzdkd2VGeVlNQURHVXRESVdfRnJFZU43SlNlRVhRd21CVWJibFh0ZDA?oc=5",
+      "pubDate": "2026-12-23T22:36:06+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "【速報】ドル・円161.82円、ドル買い、コアPCEは予想外に加速",
+      "link": "https://zai.diamond.jp/articles/-/501310",
+      "pubDate": "2026-12-23T22:36:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円相場、161円台後半で小動き 米長期金利5%台がドル下支え",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbXlCZWZxOWhsdUR6NGo3VS1CcEtyYWtFdEZmdjEzQTdyTmZ6WmtqTVBVVnVMSFNqRnM0RjFld2E3ZVdEN1JiNXVabzFiemZ1Z1h2NzdPd0FnN0tQMGM0QmxQOW5lZG9mX1B1dk5qdFhOODlL?oc=5",
+      "pubDate": "2026-12-23T22:35:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
+      "title": "2026年12月FOMC利上げ決行！161円台のドル円と日銀1.5%利上げ観測",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DaTdxMlhsWlBFZ1BkMHhEYmJ5ZGRUSHlFRm1Pa3g0S0lYVXpTdTBBNHZZNnZGT0lFaks0?oc=5",
+      "pubDate": "2026-12-23T22:28:33+09:00",
+      "source": "Howl.link"
+    },
+    {
+      "title": "【ドル円予想2026/12/21】日銀利上げでも円高は続かない?市場が見込む日米の次の一手!★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=cx0ZlVMqqOQ",
+      "pubDate": "2026-12-23T22:17:00+09:00",
       "source": "ひまわり証券"
-    },
-    {
-      "title": "【ドル円予想2026/12/23】注目の米PCEデフレーター!物価の伸びが鈍ってもドルは売られにくい?★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=kXE9ULTm6UQ",
-      "pubDate": "2026-12-23T15:47:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "東京為替:ドル・円は横ばい、ドル買い継続",
-      "link": "https://www.zaikei.co.jp/article/20261223/883983.html",
-      "pubDate": "2026-12-23T15:32:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "外為14時 円相場、膠着 161円台後半",
-      "link": "https://www.nikkei.com/article/DGXZQOFL234XW0T21C26A2000000/",
-      "pubDate": "2026-12-23T14:17:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "片山財務相 初年度の消費減税財源、基金返納金や外為特会剰余金で捻出する",
-      "link": "https://fx.minkabu.jp/news/387918",
-      "pubDate": "2026-12-23T13:07:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "外為12時 円相場、下落 161円台後半 米利上げ継続観測で 下値は堅い",
-      "link": "https://www.nikkei.com/article/DGXZQOFL232SB0T21C26A2000000/",
-      "pubDate": "2026-12-23T12:25:00+09:00",
-      "source": "日経新聞"
     }
   ]
 }
