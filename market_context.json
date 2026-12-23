@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:47:37+09:00",
+  "updatedAt": "2026-12-23T17:51:33+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "東京為替:ドル・円は上昇、ユーロ・ドルは続落",
-      "link": "https://www.zaikei.co.jp/article/20261223/883896.html",
-      "publishedAt": "2026-12-23T10:32:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "外為10時 円相場、小動き 161円台後半 中値「偏りなし」の声",
-      "link": "https://www.nikkei.com/article/DGXZQOFL231AD0T21C26A2000000/",
-      "publishedAt": "2026-12-23T10:24:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円はもみ合い、161円60銭付近で推移",
-      "link": "https://www.zaikei.co.jp/article/20261223/883877.html",
-      "publishedAt": "2026-12-23T10:02:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "「株式」ADR日本株ランキング~全般売り優勢、シカゴは大阪日中比250円安の60790円",
-      "link": "https://www.zaikei.co.jp/article/20261223/883873.html",
-      "publishedAt": "2026-12-23T09:58:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は下落、円買い進み161円51銭まで",
-      "link": "https://www.zaikei.co.jp/article/20261223/883859.html",
-      "publishedAt": "2026-12-23T09:31:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "日経平均は171円安でスタート、ソフトバンクGやKOKUSAIなどが下落",
-      "link": "https://www.zaikei.co.jp/article/20261223/883858.html",
-      "publishedAt": "2026-12-23T09:31:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "ドル円、161.51円までじり安 日経平均株価が一時380円超下落",
-      "link": "https://zai.diamond.jp/articles/-/501265",
-      "publishedAt": "2026-12-23T09:21:00+09:00",
+      "title": "東京為替概況:ドル・円は小じっかり、夕方は堅調",
+      "link": "https://zai.diamond.jp/articles/-/501293",
+      "publishedAt": "2026-12-23T17:40:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "円相場、161円61~62銭 23日午前9時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122300333&g=eco",
-      "publishedAt": "2026-12-23T09:07:00+09:00",
+      "title": "円相場、161円71~72銭 23日午後5時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122301010&g=eco",
+      "publishedAt": "2026-12-23T17:28:00+09:00",
       "source": "時事ドットコム"
     },
     {
-      "title": "日経平均寄り付き:前日比171.11円安の60842.49円",
-      "link": "https://zai.diamond.jp/articles/-/501264",
-      "publishedAt": "2026-12-23T09:07:00+09:00",
-      "source": "ザイFX！"
+      "title": "欧米為替見通し:ドル・円は伸び悩みか、米インフレ指標を見極め",
+      "link": "https://www.zaikei.co.jp/article/20261223/884043.html",
+      "publishedAt": "2026-12-23T17:25:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "外為8時30分 円相場、小幅安 161円台後半 対ユーロでも下落",
-      "link": "https://www.nikkei.com/article/DGXZQOFL230CL0T21C26A2000000/",
-      "publishedAt": "2026-12-23T08:48:00+09:00",
+      "title": "外為17時 円相場、反落 161円台後半 米利上げ継続観測が重荷",
+      "link": "https://www.nikkei.com/article/DGXZQOFL236QF0T21C26A2000000/",
+      "publishedAt": "2026-12-23T17:18:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "ドル円 161.64円付近、SGX日経225先物は60880円でスタート",
-      "link": "https://zai.diamond.jp/articles/-/501262",
-      "publishedAt": "2026-12-23T08:33:00+09:00",
-      "source": "ザイFX！"
+      "title": "東京為替:ドル・円は小じっかり、夕方は堅調",
+      "link": "https://www.zaikei.co.jp/article/20261223/884039.html",
+      "publishedAt": "2026-12-23T17:10:00+09:00",
+      "source": "財経新聞"
     },
     {
-      "title": "東京為替見通し=ドル円、今夜の米11月PCEデフレーター控えて動意薄か",
-      "link": "https://zai.diamond.jp/articles/-/501257",
-      "publishedAt": "2026-12-23T08:00:00+09:00",
-      "source": "ザイFX！"
+      "title": "日経平均は続落し816円安、米輸出規制強化に伴う中国報復への警戒が重荷(東京市場クロージング)",
+      "link": "https://moneyworld.jp/news/detail?id=225559",
+      "publishedAt": "2026-12-23T16:50:00+09:00",
+      "source": "moneyworld"
+    },
+    {
+      "title": "ドル円は利上げペースをにらみクリスマス休暇へ。2027年、年前半と後半で「円安の構図」はどう変わる?",
+      "link": "https://media.rakuten-sec.net/articles/-/54406",
+      "publishedAt": "2026-12-23T16:30:00+09:00",
+      "source": "toshiru"
+    },
+    {
+      "title": "欧州外為早朝 ユーロ、対ドルで下落 1.06ドル台後半",
+      "link": "https://www.nikkei.com/article/DGXZQOFL236Q30T21C26A2000000/",
+      "publishedAt": "2026-12-23T16:15:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は伸び悩み、クロス円は軟調",
+      "link": "https://www.zaikei.co.jp/article/20261223/883998.html",
+      "publishedAt": "2026-12-23T16:13:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "【ドル円予想2026/12/22】ドルのじり高は継続か?米消費者信頼感に注目!★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=s4xWPpKjpZM",
+      "publishedAt": "2026-12-23T16:05:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "【ドル円予想2026/12/23】注目の米PCEデフレーター!物価の伸びが鈍ってもドルは売られにくい?★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=kXE9ULTm6UQ",
+      "publishedAt": "2026-12-23T15:47:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "東京為替:ドル・円は横ばい、ドル買い継続",
+      "link": "https://www.zaikei.co.jp/article/20261223/883983.html",
+      "publishedAt": "2026-12-23T15:32:00+09:00",
+      "source": "財経新聞"
     }
   ],
   "recentIndicators": [
@@ -297,17 +297,18 @@
     }
   ],
   "fundamental": {
-    "score": 2,
+    "score": 3,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "「株式」ADR日本株ランキング~全般売り優勢、シカゴは大阪日中比250円安の60790円",
-      "日経平均は171円安でスタート、ソフトバンクGやKOKUSAIなどが下落"
+      "外為17時 円相場、反落 161円台後半 米利上げ継続観測が重荷",
+      "日経平均は続落し816円安、米輸出規制強化に伴う中国報復への警戒が重荷(東京市場クロージング)",
+      "ドル円は利上げペースをにらみクリスマス休暇へ。2027年、年前半と後半で「円安の構図」はどう変わる?"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "東京為替:ドル・円は上昇、ユーロ・ドルは続落",
-      "外為10時 円相場、小動き 161円台後半 中値「偏りなし」の声",
-      "東京為替:ドル・円はもみ合い、161円60銭付近で推移"
+      "東京為替概況:ドル・円は小じっかり、夕方は堅調",
+      "円相場、161円71~72銭 23日午後5時現在",
+      "欧米為替見通し:ドル・円は伸び悩みか、米インフレ指標を見極め"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
