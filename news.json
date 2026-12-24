@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-24T06:37:11+09:00",
+  "updatedAt": "2026-12-24T10:57:56+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「欧米は休場・短縮取引！植田総裁の経団連講演で2027年利上げヒントが出るか」2026年12月24日",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ySjBoZWJ1d0hTakJTdGh3RXMyanlqZ3JJbDJhVEx0Z0lDRnlwWmxHYlYxOG9TTnM1UDlxSWY4OWV4eWJaVVIxMXBBcG5rZ2NrOXh6anF0bkJ4aWtvdjBOMnVVNA?oc=5",
-      "pubDate": "2026-12-24T06:19:00+09:00",
+      "title": "東京為替：ドル・円は小幅続伸後、161円81銭付近に押し戻される(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFdaSXZkWUVnRHlYQzA3NDZDQ1hVUm8yOEtKeXVXXzJ4MFV6dFBYR3NpN09sSjh1V2RpUTI5QXIxX000NE91U2FYWXk4TnFmQWUzMGs5NjRmNy1Sb0V2UlZkd3EtTDhadGpuWmVGOTY4Y2JHcXpHbEpWQjdqa2hpbVJFbjg5clk?oc=5",
+      "pubDate": "2026-12-24T10:32:29+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "東京為替:ドル・円は小幅続伸後、161円81銭付近に押し戻される",
+      "link": "https://www.zaikei.co.jp/article/20261224/884147.html",
+      "pubDate": "2026-12-24T10:32:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "円安の警告、真摯に受け止めよ 門間一夫氏",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HSHdsb0VWb0FFbkcxZ011cVZJS2ZfelZJR1JpcWZqRmtsR1JwckJKV3ZIZVhDckJDRi16b0d4dzlqM2IxLU9NREVDeFIyVUp2LWx1RHlaRmFfQ3RRQ09BY09tYVZmdThaVHJ3cQ?oc=5",
+      "pubDate": "2026-12-24T10:30:00+09:00",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "外為10時 円相場、底堅い 161円台後半 中値「ドル買い優勢」",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2407A0U6A221C2000000/",
+      "pubDate": "2026-12-24T10:29:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ドル円予想レンジ161.50～162.00円 注目通貨は豪ドル（12/24）",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50MWd5d0hhYjdqMEFDMi1RaFpiRU1IYTZHd0tXVkZ3bV96bFlKS2JmaTl5cHRsbXFxV1VuU1RJc0RmdmNUaTZhYy15ZXB4Q0hwZUtteQ?oc=5",
+      "pubDate": "2026-12-24T10:27:14+09:00",
+      "source": "日経CNBC online"
+    },
+    {
+      "title": "24日のドル・円、売り・買い要因＆支持抵抗ライン(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFlxZjNBRllzOThfUUVWRHBIeU4zeFJ2OW9GTm9VRTJ3ZVRtMkN0MHZZYVZNNTh0NUZrRmlnd1g5cXpYSjJZUFhPaUxpbWV4QmVBNnNYSDdHM21NbmN4c0ZsQk9PdFJ0WjJkR2FkSElNM3h2bGVRdk9ZN0xabnlVakFDRFBCLXM?oc=5",
+      "pubDate": "2026-12-24T10:21:28+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "ドル・円：小幅下落、円は強含み｜FX・為替ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91RWVIbmw5VVd2T0pWcXp1ZkRjTGdxRU14UnUwN3dmZno5MVZidGtNc2JHc0I5Y2o0eXNZZVJKS0llSkFIT2tmTi03SWRsWTZXS0E?oc=5",
+      "pubDate": "2026-12-24T10:04:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "日銀の利上げはかなりの出遅れ感、円安圧力の強まりも（久保田博幸） - エキスパート",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGJIaEJvY3lrWVBydllCYjdxb1VzSUIyNGtuMEFXSV92TGVJWkljUlBmRHRzVmlRRFlza1ZVa3ZNSHYwSVE2aDZUaWdSMWFSOG9PWGQ5R2dGTjl3WmhPYVFRSEM5c0k5YmY5RmZSb01ZZ1NNSGlrbzhMYjBHNmg3VnlnNzBVcDJm?oc=5",
+      "pubDate": "2026-12-24T10:01:16+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "東京為替:ドル・円は反発、161円80銭台を回復",
+      "link": "https://www.zaikei.co.jp/article/20261224/884135.html",
+      "pubDate": "2026-12-24T10:01:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "円相場、161円81～81銭＝24日午前9時現在(時事通信)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkVkOEM0V3o2cG9sS2NoSXBMWlhNQkFGaUp0ejlQZ1pRaUJNeklZRkZpZlR3WHJRcENtQUlkSUVZNjJKYVdkZi0xUW5sZklETEllVzJlNU5SQlctaWVDbWxxMTRuTi1BMnhiNzlQdGJhY0lXYWRpUmxsTUtDWjRLUElzbXk4QUU?oc=5",
+      "pubDate": "2026-12-24T10:00:30+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "23日は日米の主要株価指数CFDが上昇、ドル円は小幅に上昇",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdUZ0WVMzOHNEdkFnUUhtQzZEM3h1MkZWdEdDNndfYThQcnhFTTB1dmZlTHBZY3E5b1ZBYW51NlZCWnBNRE1PbGhlUmw1aVZNLU0zenc5T3VLaEFuX2tqN0lCd2ZjU1RNRHF5YjFqTGZyRVhfQXRRdUYyOUdXMm5tS3Zn?oc=5",
+      "pubDate": "2026-12-24T09:48:00+09:00",
+      "source": "Forex.com"
+    },
+    {
+      "title": "東京為替：ドル・円は小幅下落、円は強含み(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTJ2VjNiRkJldm4xOGZCU2lCV1BveVJ5RnZhRDI5V2VTUEQxVUhPOXk3eDdOQWtEQXhCbnhWazBRN1FXR2syeGVLMWhKMmpZQXhVSllLU2JmU0dSMVI1Q2F2UzBWT29RQ1B1Q09YYTY1SENmT0tBb0FZay1rNExIV3VuUE1kOGM?oc=5",
+      "pubDate": "2026-12-24T09:31:49+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "ドル/円年末大予想 クリスマス休暇の薄商いと介入警戒 2026年末の着地点は？ 2026年12月24日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EYzFFYmhCVUN0RGE2LVBVTUc4SUhwMGNBdHEwMVBuM2w2cjJPb1FXS29DLXhTeDhHVXRHZWJjZ0lPanl5Z2JXckk5a1Y0TERIVE1OWlBFYzBSV1RnbVhuX2Zjcw?oc=5",
+      "pubDate": "2026-12-24T09:31:14+09:00",
       "source": "外為どっとコム"
     },
     {
-      "title": "2027年も円安基調が続く公算大、例外となる「円安時代の円高局面」はどんな時に訪れるのか？",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWxIcTFDdTlESkM5X0tLc2ZsYnVnazVVMk13eG8wZ3FtNm5ONTNNbnZmX0I5dVhELXRhVE5rN3JDX0lEdEljakc3aEFzajU0NV9QQkRkWG1ndE5IdTV1MjRwcFUzc2VoMTM5ODhRdi1hcGVNRVVRbHNPckdKYWhKd3AtWVFSM3lua0wwWGVfdlNjWjNyM1lrcXpUQUNyejZ3dnV5SEktVTNmemRDVFE?oc=5",
-      "pubDate": "2026-12-24T06:00:00+09:00",
-      "source": "JBpress"
-    },
-    {
-      "title": "コアPCE加速でドル円161円台、新築住宅急減が上値を抑える",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DYXQtcTJGT0NJd09DUTNYaUNTZFJsMGZ0Mkh6WTJQSXNSem5Oang3emNWTG9fMzhBNU9UUkIySkgxcnNhZE84X3lrRzdVcTNWLUdQUmx3QUlZTGEzRzkycDBwbWhPdmtjaGx4azlsQXNYYW1q?oc=5",
-      "pubDate": "2026-12-24T05:35:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "ドル円、１６１円台後半に戻す＝ＮＹ為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15TjJZTWE5eXEyMjFjcGd3bURWMUNZTy04SUE4R0VhcUFkM1FYMl9mMGNmRG9rRTFrX2UyYXpFa0JHM2hTS0J1Vw?oc=5",
-      "pubDate": "2026-12-24T05:21:08+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･4時 ドル円、頭打ち(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTdNVXhtdC1XQWl4WW1LdERvdkNncGtHZkVydXJrdWF4eFp4ZlZ5N3JyM21YTHJmVy1VLV9CYWJfQi1qUl9rU2NwdThMbl9samU0STY2dGZKa0VIWVZEdEllN1BvZjJoS3UzWnN4YWQ2V01yakxPUHJMOWVpdG8zd1NSY1ptYW8?oc=5",
-      "pubDate": "2026-12-24T04:05:33+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･4時 ドル円、頭打ち",
-      "link": "https://zai.diamond.jp/articles/-/501329",
-      "pubDate": "2026-12-24T04:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "日本 労働生産性31位 円安響き70年以降最低",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IUkVwejAtQm9VSE9uUHZKQlBZVG50d1NaZHB0SUlzOXRnSTlxN0ZUNExiTDVhQTViNUxVRU9hUlVULV9aQlNwOEVzZ1RwRVhmYXMtSldDQVNqZkw3OWc?oc=5",
-      "pubDate": "2026-12-24T03:57:00+09:00",
-      "source": "沖縄タイムス社"
-    },
-    {
-      "title": "NY外為:ドル・円162円手前から一時円買い加速、円安是正介入警戒も",
-      "link": "https://zai.diamond.jp/articles/-/501328",
-      "pubDate": "2026-12-24T03:51:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為：ドル・円162円手前から一時円買い加速、円安是正介入警戒も｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzQTgtMjJLMWU0bUtIeV9Za3RZMElNOFRvNm85bnEzQVVzTHdNSlBrM3dCV1otX0lpVE55U3VtSGpxNkRyNE5TTDRzTkRfTW9KRHc?oc=5",
-      "pubDate": "2026-12-24T03:51:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】円一時急伸、ドル・円161.57円まで、162円手前からは介入警戒感(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjZMekVzYTZZVUdld0Vkc1ZNckMzcV9zSi1kS2xGN2dpR3RLcHhZenFVdC0xODRxanJldWxUbDI1ZEh3eEJZWHZ3VFB1NWJoWE1aOGFnbll1ZEVhNlRTWHRiMW1Ta2NCM1lZa3FrbF9BcW9oUnc4VHdjUWtHMFdQelBsbjB5OU0?oc=5",
-      "pubDate": "2026-12-24T03:35:33+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "【速報】円一時急伸、ドル・円161.57円まで、162円手前からは介入警戒感",
-      "link": "https://zai.diamond.jp/articles/-/501327",
-      "pubDate": "2026-12-24T03:35:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円が急速に下落＝ＮＹ為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95NXFUVVZCWmpXNjFwT05oSjZYbC1vUVRtaC1FNlZYQjAwTmR6TDBHejF6bERWNTkyWVFBMWduc1RfRktlYzV5eA?oc=5",
-      "pubDate": "2026-12-24T03:05:08+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル円、162円手前で失速 161.57円付近まで下押し",
-      "link": "https://zai.diamond.jp/articles/-/501326",
-      "pubDate": "2026-12-24T02:47:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･2時 ドル円、底堅い(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa1VPejAyaFBGMW1SaHFQcWE4RlZjVERSTFF4MVl2ZnYzZnJGQ2ZVSFJpQ3ViTmdrRklkMVdURk5yaGxBNmxTM1k3QkdtRlgwZ2RqMzg5OVNGR1dvaEVta0VaZ0N0THByTVVpSXV4SE9mTTVDbkZuaUZHZ3RvUzZZYzhqWUcwTXM?oc=5",
-      "pubDate": "2026-12-24T02:05:05+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "東京為替:ドル・円は小幅下落、円は強含み",
+      "link": "https://www.zaikei.co.jp/article/20261224/884130.html",
+      "pubDate": "2026-12-24T09:31:00+09:00",
+      "source": "財経新聞"
     }
   ]
 }
