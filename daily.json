@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:49:21+09:00",
+  "updatedAt": "2026-12-24T11:20:12+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,48 +9,36 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "161円台でこう着　年内最後の米重要指標PCEに注目",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜161円台でこう着　年内最後の米重要指標PCEに注目」 外為どっとコム トゥデイ 2026年12月23日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/23/083603",
-    "publishedAt": "2026-12-23T08:36:03+09:00",
-    "createdAt": "2026-12-23T08:30:00+09:00",
+    "headline": "日銀総裁のXmasイヴ講演に注目",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜日銀総裁のXmasイヴ講演に注目」 外為どっとコム トゥデイ 2026年12月24日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/24/084024",
+    "publishedAt": "2026-12-24T08:40:24+09:00",
+    "createdAt": "2026-12-24T08:30:00+09:00",
     "forecastRange": {
-      "low": 161.0,
-      "high": 162.3
+      "low": 161.4,
+      "high": 162.2
     },
-    "outlook": "PCE発表後の急変に注意",
+    "outlook": "為替取引は大幅に減少する見通し",
     "factors": [
-      "RBA議事要旨公表",
-      "英GDP 下方修正",
-      "米消費者信頼感指数 大幅に低下"
+      "PCEデフレーター 予想を上回る",
+      "米新築住宅販売件数 予想を大幅に下回る",
+      "仏大統領選 1週間前倒し"
     ],
     "events": [
       {
-        "text": "22:30 ◎ (米) 11月個人所得",
+        "text": "－ ◎ (日) 植田日銀総裁講演",
         "importance": "high"
       },
       {
-        "text": "22:30 ◎ (米) 11月個人消費支出",
-        "importance": "high"
-      },
-      {
-        "text": "22:30 ◎ (米) 11月PCEデフレーター",
-        "importance": "high"
-      },
-      {
-        "text": "22:30 ◎ (米) 11月PCEコア・デフレーター",
-        "importance": "high"
-      },
-      {
-        "text": "22:30 〇 (米) 11月耐久財受注",
+        "text": "08:30 〇 (日) 12月東京都区部消費者物価指数",
         "importance": "medium"
       },
       {
-        "text": "22:30 〇 (米) 新規失業保険申請件数",
-        "importance": "medium"
+        "text": "※時間は日本時間での表示になります。 ※「注目の経済指標」「注目のイベント」は注目度が高い順に「◎」「○」「無印」で表示しております。 ※発表時刻は予告なく変更される場合があります。また、予定一覧は信憑性の高いと思われる情報を元にまとめておりますが、内容の正確性を保証するものではございませんので、事前にご留意くださいますようお願いいたします。",
+        "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261223/20261223082915.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261224/20261224083059.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
