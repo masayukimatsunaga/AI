@@ -1,91 +1,89 @@
 {
-  "updatedAt": "2026-12-25T06:36:56+09:00",
+  "updatedAt": "2026-12-25T10:53:51+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
     "fxUrl": "https://225225.jp/4fx/",
     "scheduleUrl": "https://nikkei225jp.com/schedule/",
     "feeds": [
-      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js",
-      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js"
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js"
     ]
   },
   "news": [
     {
-      "title": "日経平均先物、大取の夜間取引で下落 90円安の6万700円",
-      "link": "https://www.nikkei.com/article/DGXZQOFL250260V21C26A2000000/",
-      "publishedAt": "2026-12-25T06:12:00+09:00",
+      "title": "外為10時 円相場、小幅高に転じる 161円台後半 中値「ドル売り」の声",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2517Z0V21C26A2000000/",
+      "publishedAt": "2026-12-25T10:33:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "[新連載]世界人口96億人、日本のGDPは世界6位 2050年から今を照らす (2050年からの提言)",
-      "link": "https://business.nikkei.com/atcl/gen/19/00974/122200001/",
-      "publishedAt": "2026-12-25T05:00:00+09:00",
-      "source": "日経ビジネス電子版"
-    },
-    {
-      "title": "【来週の注目イベント】FOMC議事要旨、日銀金融政策議事要旨、ボクシングデー",
-      "link": "https://zai.diamond.jp/articles/-/501402",
-      "publishedAt": "2026-12-25T04:53:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い",
-      "link": "https://zai.diamond.jp/articles/-/501399",
-      "publishedAt": "2026-12-25T04:05:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ドル軟調推移維持、株式市場は終了、債券も短縮取引",
-      "link": "https://zai.diamond.jp/articles/-/501398",
-      "publishedAt": "2026-12-25T03:43:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ドル・円162円台達成後、円買い加速、円安是正介入警戒感根強く",
-      "link": "https://zai.diamond.jp/articles/-/501395",
-      "publishedAt": "2026-12-25T02:18:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況･2時 ドル円、上値試すも失速",
-      "link": "https://zai.diamond.jp/articles/-/501393",
-      "publishedAt": "2026-12-25T02:09:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ロンドン外為24日 ユーロ、対ドルで上昇 株高や持ち高調整で買い",
-      "link": "https://www.nikkei.com/article/DGXZQOFL24A9C0U6A221C2000000/",
-      "publishedAt": "2026-12-25T01:49:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "NY外為:ユーロまちまち、ギリシャ中銀総裁は次回の理事会で利上げ一時打ち止めの可能性を示唆",
-      "link": "https://zai.diamond.jp/articles/-/501392",
-      "publishedAt": "2026-12-25T01:45:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円162円台、介入警戒",
-      "link": "https://zai.diamond.jp/articles/-/501391",
-      "publishedAt": "2026-12-25T01:44:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:ユーロまちまち、ギリシャ中銀総裁は、次回の理事会で利上げ一時打ち止めの可能性を示唆",
-      "link": "https://www.zaikei.co.jp/article/20261225/884295.html",
-      "publishedAt": "2026-12-25T01:35:00+09:00",
+      "title": "東京為替:ドル・円は小幅に持ち直し、161円92銭付近で推移",
+      "link": "https://www.zaikei.co.jp/article/20261225/884398.html",
+      "publishedAt": "2026-12-25T10:32:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "ドル円 1週間ぶりの162円台、一時162.04円",
-      "link": "https://zai.diamond.jp/articles/-/501390",
-      "publishedAt": "2026-12-25T01:24:00+09:00",
+      "title": "東京為替:ドル・円は乱高下、クリスマスの薄商いで値動き拡大",
+      "link": "https://www.zaikei.co.jp/article/20261225/884381.html",
+      "publishedAt": "2026-12-25T10:02:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は小動き、薄商いで方向感乏しい",
+      "link": "https://www.zaikei.co.jp/article/20261225/884366.html",
+      "publishedAt": "2026-12-25T09:33:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "日経平均寄り付き:前日比122.03円安の60493.36円",
+      "link": "https://zai.diamond.jp/articles/-/501420",
+      "publishedAt": "2026-12-25T09:08:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円相場、161円92~97銭 25日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122500195&g=eco",
+      "publishedAt": "2026-12-25T09:06:00+09:00",
+      "source": "時事ドットコム"
+    },
+    {
+      "title": "外為8時30分 円相場、小幅安 161円台後半 対ユーロでは上昇",
+      "link": "https://www.nikkei.com/article/DGXZQOFL250F90V21C26A2000000/",
+      "publishedAt": "2026-12-25T08:48:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ドル円、161.90円台で小動き 12月東京都区部CPIは25年6月の水準まで加速",
+      "link": "https://zai.diamond.jp/articles/-/501418",
+      "publishedAt": "2026-12-25T08:47:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "東京為替見通し=ドル円、12月東京都区部CPIを見極めた後はクリスマスで閑散取引か",
+      "link": "https://zai.diamond.jp/articles/-/501411",
+      "publishedAt": "2026-12-25T08:00:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円建てCME先物は24日の225先物比165円高の60955円で推移",
+      "link": "https://zai.diamond.jp/articles/-/501409",
+      "publishedAt": "2026-12-25T07:43:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY円相場、続落 1ドル=161円95銭〜162円05銭 方向感欠く",
+      "link": "https://www.nikkei.com/article/DGXZQOFL24CJ20U6A221C2000000/",
+      "publishedAt": "2026-12-25T07:39:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "NYマーケットダイジェスト・24日 株高・金利上昇・ユーロ高・円安",
+      "link": "https://zai.diamond.jp/articles/-/501408",
+      "publishedAt": "2026-12-25T07:15:00+09:00",
       "source": "ザイFX！"
     }
   ],
-  "recentIndicators": [],
-  "upcomingIndicators": [
+  "recentIndicators": [
     {
       "scheduledAt": "2026-12-25T08:30:00+09:00",
       "dateLabel": "12/25",
@@ -94,11 +92,13 @@
       "country": "日本",
       "importance": 3,
       "title": "11月 完全雇用統計（失業率）",
-      "result": "",
+      "result": "2.5%",
       "forecast": "2.4%",
       "previous": "2.4%",
       "url": "https://nikkei225jp.com/schedule/"
-    },
+    }
+  ],
+  "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-28T08:50:00+09:00",
       "dateLabel": "12/28",
@@ -108,7 +108,7 @@
       "importance": 3,
       "title": "11月 鉱工業生産[前年比]",
       "result": "",
-      "forecast": "",
+      "forecast": "5.1%",
       "previous": "-0.9%",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -121,7 +121,7 @@
       "importance": 3,
       "title": "11月 卸売在庫[前月比]",
       "result": "",
-      "forecast": "",
+      "forecast": "0.7%",
       "previous": "1.0%",
       "url": "https://nikkei225jp.com/schedule/"
     },
@@ -140,19 +140,22 @@
     }
   ],
   "fundamental": {
-    "score": 1,
-    "label": "材料は拮抗",
+    "score": 2,
+    "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "日経平均先物、大取の夜間取引で下落 90円安の6万700円"
+      "日経平均寄り付き:前日比122.03円安の60493.36円",
+      "日本 11月 完全雇用統計（失業率）：結果 2.5%／予想 2.4%"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "[新連載]世界人口96億人、日本のGDPは世界6位 2050年から今を照らす (2050年からの提言)",
-      "【来週の注目イベント】FOMC議事要旨、日銀金融政策議事要旨、ボクシングデー",
-      "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い"
+      "外為10時 円相場、小幅高に転じる 161円台後半 中値「ドル売り」の声",
+      "東京為替:ドル・円は小幅に持ち直し、161円92銭付近で推移",
+      "東京為替:ドル・円は乱高下、クリスマスの薄商いで値動き拡大"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
-  "warnings": [],
+  "warnings": [
+    "ニュース取得失敗: Could not fetch https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js: HTTP Error 404: Not Found"
+  ],
   "disclaimer": "公開情報の機械整理であり、売買推奨や将来の価格保証ではありません。"
 }
