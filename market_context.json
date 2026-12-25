@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:38:06+09:00",
+  "updatedAt": "2026-12-26T06:38:42+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,12 @@
     ]
   },
   "news": [
+    {
+      "title": "日経平均先物、大取の夜間取引で下落 10円安の6万240円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2601H0W6A221C2000000/",
+      "publishedAt": "2026-12-26T06:26:00+09:00",
+      "source": "日経新聞"
+    },
     {
       "title": "東京為替概況:ドル・円はドル・円は伸び悩み、節目を意識",
       "link": "https://zai.diamond.jp/articles/-/501438",
@@ -76,12 +82,6 @@
       "link": "https://www.nikkei.com/article/DGXZQOFL2523R0V21C26A2000000/",
       "publishedAt": "2026-12-25T12:18:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "円相場、161円89~92銭 25日正午現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122500468&g=eco",
-      "publishedAt": "2026-12-25T12:08:00+09:00",
-      "source": "時事ドットコム"
     }
   ],
   "recentIndicators": [
@@ -144,8 +144,8 @@
     "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
+      "日経平均先物、大取の夜間取引で下落 10円安の6万240円",
       "【株式市場】大引け、日経平均370円安、円相場は一時162円台 東京の物価3.1%上昇",
-      "日経平均大引け:前日比370.35円安の60245.04円",
       "日本 11月 完全雇用統計（失業率）：結果 2.5%／予想 2.4%"
     ],
     "downFactors": [
