@@ -1,86 +1,87 @@
 {
-  "updatedAt": "2026-12-25T10:53:51+09:00",
+  "updatedAt": "2026-12-25T18:05:07+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
     "fxUrl": "https://225225.jp/4fx/",
     "scheduleUrl": "https://nikkei225jp.com/schedule/",
     "feeds": [
-      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js"
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_9.js",
+      "https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js"
     ]
   },
   "news": [
     {
-      "title": "外為10時 円相場、小幅高に転じる 161円台後半 中値「ドル売り」の声",
-      "link": "https://www.nikkei.com/article/DGXZQOFL2517Z0V21C26A2000000/",
-      "publishedAt": "2026-12-25T10:33:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は小幅に持ち直し、161円92銭付近で推移",
-      "link": "https://www.zaikei.co.jp/article/20261225/884398.html",
-      "publishedAt": "2026-12-25T10:32:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は乱高下、クリスマスの薄商いで値動き拡大",
-      "link": "https://www.zaikei.co.jp/article/20261225/884381.html",
-      "publishedAt": "2026-12-25T10:02:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替:ドル・円は小動き、薄商いで方向感乏しい",
-      "link": "https://www.zaikei.co.jp/article/20261225/884366.html",
-      "publishedAt": "2026-12-25T09:33:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "日経平均寄り付き:前日比122.03円安の60493.36円",
-      "link": "https://zai.diamond.jp/articles/-/501420",
-      "publishedAt": "2026-12-25T09:08:00+09:00",
+      "title": "東京為替概況:ドル・円はドル・円は伸び悩み、節目を意識",
+      "link": "https://zai.diamond.jp/articles/-/501438",
+      "publishedAt": "2026-12-25T17:47:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "円相場、161円92~97銭 25日午前9時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122500195&g=eco",
-      "publishedAt": "2026-12-25T09:06:00+09:00",
+      "title": "外為17時 円相場、3日ぶり反発 実需の買いや介入警戒で",
+      "link": "https://www.nikkei.com/article/DGXZQOFL254PD0V21C26A2000000/",
+      "publishedAt": "2026-12-25T17:38:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円はドル・円は伸び悩み、節目を意識",
+      "link": "https://www.zaikei.co.jp/article/20261225/884486.html",
+      "publishedAt": "2026-12-25T17:26:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "欧米為替見通し:ドル・円は伸び悩みか、上値で為替介入に警戒",
+      "link": "https://www.zaikei.co.jp/article/20261225/884485.html",
+      "publishedAt": "2026-12-25T17:25:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "円相場、161円73~88銭 25日午後5時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122500757&g=eco",
+      "publishedAt": "2026-12-25T17:08:00+09:00",
       "source": "時事ドットコム"
     },
     {
-      "title": "外為8時30分 円相場、小幅安 161円台後半 対ユーロでは上昇",
-      "link": "https://www.nikkei.com/article/DGXZQOFL250F90V21C26A2000000/",
-      "publishedAt": "2026-12-25T08:48:00+09:00",
+      "title": "2027年の相場動かす材料を先読み 日銀利上げが終盤へ、米欧は政治が焦点に (上野泰也の先読みマーケット)",
+      "link": "https://business.nikkei.com/atcl/seminar/19/00122/00312/",
+      "publishedAt": "2026-12-25T17:00:00+09:00",
+      "source": "日経ビジネス電子版"
+    },
+    {
+      "title": "【ドル円予想2026/12/24】ドルの強さは揺るがない?明日の東京都区部CPIに注目!★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=-9tGGjQxZ9w",
+      "publishedAt": "2026-12-25T16:37:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "東京為替:ドル・円は底堅い、米金利高で",
+      "link": "https://www.zaikei.co.jp/article/20261225/884474.html",
+      "publishedAt": "2026-12-25T16:10:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル/円は年明け後に取引本格化、米連続利上げ思惑巡り神経質=来週の外為市場",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2YxTUkxdDZpcXZvTkVNZ1UzbGZQSjNFQ2o5QWVadl9wcEZ3am9DMk5sRjVveTBWWEZoOG1zd1B3Vkg1enRMTGhnTHhnc2g2MVdrWlpoa3ZONzJGdEJTUUtNVy1BZmRiN3N6WUpjOWZWSnFsdXhlMTJtdU53SkFuT1ROSjNidw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-25T16:03:00+09:00",
+      "source": "reuters"
+    },
+    {
+      "title": "【株式市場】大引け、日経平均370円安、円相場は一時162円台 東京の物価3.1%上昇",
+      "link": "https://kabu-ir.com/article/522366811.html",
+      "publishedAt": "2026-12-25T15:51:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "日経平均大引け:前日比370.35円安の60245.04円",
+      "link": "https://zai.diamond.jp/articles/-/501434",
+      "publishedAt": "2026-12-25T15:31:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "外為14時 円相場、161円台後半で膠着",
+      "link": "https://www.nikkei.com/article/DGXZQOFL253ZL0V21C26A2000000/",
+      "publishedAt": "2026-12-25T14:15:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "ドル円、161.90円台で小動き 12月東京都区部CPIは25年6月の水準まで加速",
-      "link": "https://zai.diamond.jp/articles/-/501418",
-      "publishedAt": "2026-12-25T08:47:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "東京為替見通し=ドル円、12月東京都区部CPIを見極めた後はクリスマスで閑散取引か",
-      "link": "https://zai.diamond.jp/articles/-/501411",
-      "publishedAt": "2026-12-25T08:00:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "円建てCME先物は24日の225先物比165円高の60955円で推移",
-      "link": "https://zai.diamond.jp/articles/-/501409",
-      "publishedAt": "2026-12-25T07:43:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY円相場、続落 1ドル=161円95銭〜162円05銭 方向感欠く",
-      "link": "https://www.nikkei.com/article/DGXZQOFL24CJ20U6A221C2000000/",
-      "publishedAt": "2026-12-25T07:39:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "NYマーケットダイジェスト・24日 株高・金利上昇・ユーロ高・円安",
-      "link": "https://zai.diamond.jp/articles/-/501408",
-      "publishedAt": "2026-12-25T07:15:00+09:00",
-      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
@@ -140,22 +141,22 @@
     }
   ],
   "fundamental": {
-    "score": 2,
-    "label": "ドル高・円安材料が優勢",
+    "score": -1,
+    "label": "材料は拮抗",
     "upFactors": [
-      "日経平均寄り付き:前日比122.03円安の60493.36円",
       "日本 11月 完全雇用統計（失業率）：結果 2.5%／予想 2.4%"
     ],
-    "downFactors": [],
+    "downFactors": [
+      "欧米為替見通し:ドル・円は伸び悩みか、上値で為替介入に警戒",
+      "2027年の相場動かす材料を先読み 日銀利上げが終盤へ、米欧は政治が焦点に (上野泰也の先読みマーケット)"
+    ],
     "neutralFactors": [
-      "外為10時 円相場、小幅高に転じる 161円台後半 中値「ドル売り」の声",
-      "東京為替:ドル・円は小幅に持ち直し、161円92銭付近で推移",
-      "東京為替:ドル・円は乱高下、クリスマスの薄商いで値動き拡大"
+      "東京為替概況:ドル・円はドル・円は伸び悩み、節目を意識",
+      "外為17時 円相場、3日ぶり反発 実需の買いや介入警戒で",
+      "東京為替:ドル・円はドル・円は伸び悩み、節目を意識"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
-  "warnings": [
-    "ニュース取得失敗: Could not fetch https://nikkei225jp.com/_data/_nfsDATA/rss/News_ALL1.js: HTTP Error 404: Not Found"
-  ],
+  "warnings": [],
   "disclaimer": "公開情報の機械整理であり、売買推奨や将来の価格保証ではありません。"
 }
