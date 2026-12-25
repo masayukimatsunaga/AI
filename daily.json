@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:53:39+09:00",
+  "updatedAt": "2026-12-25T11:17:43+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,28 +9,22 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "日銀総裁のXmasイヴ講演に注目",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜日銀総裁のXmasイヴ講演に注目」 外為どっとコム トゥデイ 2026年12月24日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/24/084024",
-    "publishedAt": "2026-12-24T08:40:24+09:00",
-    "createdAt": "2026-12-24T08:30:00+09:00",
+    "headline": "海外市場はクリスマスで休場 東京CPIに注目",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜海外市場はクリスマスで休場 東京CPIに注目」 外為どっとコム トゥデイ 2026年12月25日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/25/082939",
+    "publishedAt": "2026-12-25T08:29:39+09:00",
+    "createdAt": "2026-12-25T08:30:00+09:00",
     "forecastRange": {
-      "low": 161.4,
+      "low": 161.6,
       "high": 162.2
     },
-    "outlook": "為替取引は大幅に減少する見通し",
+    "outlook": "方向感に乏しい展開",
     "factors": [
-      "PCEデフレーター 予想を上回る",
-      "米新築住宅販売件数 予想を大幅に下回る",
-      "仏大統領選 1週間前倒し"
+      "植田日銀総裁 追加利上げの判断にAI動向を注視"
     ],
     "events": [
       {
-        "text": "－ ◎ (日) 植田日銀総裁講演",
-        "importance": "high"
-      },
-      {
-        "text": "08:30 〇 (日) 12月東京都区部消費者物価指数",
+        "text": "08:50 〇 (日) 日銀金融政策決定会合における主な意見",
         "importance": "medium"
       },
       {
@@ -38,7 +32,7 @@
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261224/20261224083059.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261225/20261225082845.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
