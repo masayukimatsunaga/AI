@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:44:37+09:00",
+  "updatedAt": "2026-12-27T08:06:41+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -41,12 +41,6 @@
       "source": "ひまわり証券"
     },
     {
-      "title": "【株式市場】大引け、日経平均370円安、円相場は一時162円台 東京の物価3.1%上昇",
-      "link": "https://kabu-ir.com/article/522366811.html",
-      "publishedAt": "2026-12-25T15:51:00+09:00",
-      "source": "日本インタビュ新聞"
-    },
-    {
       "title": "日経平均大引け:前日比370.35円安の60245.04円",
       "link": "https://zai.diamond.jp/articles/-/501434",
       "publishedAt": "2026-12-25T15:31:00+09:00",
@@ -81,6 +75,12 @@
       "link": "https://moneyworld.jp/news/detail?id=225727",
       "publishedAt": "2026-12-25T11:40:00+09:00",
       "source": "moneyworld"
+    },
+    {
+      "title": "日経平均前場引け:前日比299.07円安の60316.32円",
+      "link": "https://zai.diamond.jp/articles/-/501423",
+      "publishedAt": "2026-12-25T11:32:00+09:00",
+      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
@@ -143,8 +143,8 @@
     "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "【株式市場】大引け、日経平均370円安、円相場は一時162円台 東京の物価3.1%上昇",
       "日経平均大引け:前日比370.35円安の60245.04円",
+      "日経平均後場寄り付き:前日比371.61円安の60243.78円",
       "日本 11月 完全雇用統計（失業率）：結果 2.5%／予想 2.4%"
     ],
     "downFactors": [
