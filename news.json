@@ -1,10 +1,52 @@
 {
-  "updatedAt": "2026-12-26T10:49:25+09:00",
+  "updatedAt": "2026-12-26T17:43:21+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "なぜ20代女性は円安でも海外へ行くのか？ エクスペディア日本トップが語る「旅の二極化」（ITmedia ビジネスオンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TUjFrbEVvNHlpMkM1WTVkUll6UjdtYXRHems0MGJuQlB6TmVOWW84OFNhZFB3bEdQQVJGNjhRcmxLVEtCQjc3dS1tamYtN3RreW9JOFVPSy1aR2NTTURLWUFtSE9zTm83Yk5pTzlDWGdCbzAtc1U0WUM3Uy1ldUE?oc=5",
+      "pubDate": "2026-12-26T16:48:49+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "シティの2027年ドル円予測：金利動向と為替目標",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OV1Q5SzJvakl1Q3FhbUluOWxqWXNhdUpxbkhKeUd1QmVCTnNXdTZMenc0MmFNNzRyckhOQlJ6MXhIeHZwOGRhdzMzbWk5VjFvSEhqRmJETXUtM1QyTmZMbXc0aXFDN1k?oc=5",
+      "pubDate": "2026-12-26T16:33:00+09:00",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+    },
+    {
+      "title": "為替週間見通し:伸び悩みか、米引き締め継続を意識も為替介入への警戒が重し",
+      "link": "https://www.zaikei.co.jp/article/20261226/884540.html",
+      "pubDate": "2026-12-26T15:49:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "英ポンド週間見通し:弱含みか、英国経済の減速懸念や為替介入への警戒で",
+      "link": "https://www.zaikei.co.jp/article/20261226/884541.html",
+      "pubDate": "2026-12-26T15:40:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "為替週間見通し：伸び悩みか、米引き締め継続を意識も為替介入への警戒が重し(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2RDNEQwX3NzX2h4eUJCMDJqXzdIU2J1X1RJWTliZlVEMUN3cWdHZmNGTGk4YVlOWFNiRVV1MUZLSjFZVXZFY1J6S25uTGU1QVFlNXI2Q2c3OTQ5VDBRSXNrSXpaeE0ycVhjU3FtaUxsSzljYkdUTmVnMWVWQjJrVEtNLVZPMDA?oc=5",
+      "pubDate": "2026-12-26T15:39:22+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "円安日本、“逆鎖国”の危機【続・プロレスの味わい TAJIRI（28）】",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10Y2hLX0FpNVJNQmoydTVSUmFaRnFJYzR4TTdWZVo2dDhNZE1VRTlPTkxXTHlxYmlfX3ZmRkhzZGtGTFJrWkJ6QUpjNDdEcXV4ZVNzYTR3?oc=5",
+      "pubDate": "2026-12-26T14:30:00+09:00",
+      "source": "西日本新聞me"
+    },
+    {
+      "title": "【2027年のFX予想】米ドル/円は170円へ！ AIトークンの消費拡大が新たな円安要因に!? 「買い戻しを伴わない円売り」に注目",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmtSMGJQVHVxVFd4LVRpQXM5cUVPTXl0QnotNnBuWnRBczAzZk9kQkY4RDBLMmdGLTlvaVZCTktYZXlDVzRtbE9Xc0c2UlRGRm9qVzVGMzZwOU1JeE1xYXlxOFQ3ZFE0SV9JT1FnZG16SjFoSWhNZ1hTMGFjTGh5VHpUeHpsYTQ?oc=5",
+      "pubDate": "2026-12-26T14:06:22+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
     {
       "title": "寺島実郎氏「日本人よ 円安株高から脱却せよ」",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTTg4WkMxTGYyQ3ZvWEUzamswN1lpS1cxb0FvVndpUHdIaE9HTHB1eFFDV2NNZW10TFlzU1huTVVDbDRJU2xVZzF1WEM2MnRyT1NWM1lXd1VIc3paWlE1UWJURENCV1FRZW16R1lqZFByLWhVY3dEY3MwTHhRSW8?oc=5",
@@ -18,16 +60,22 @@
       "source": "BigGo ファイナンス"
     },
     {
-      "title": "1ドル160円は250円時代より危機的…米大学教授が明かす､高市首相が2027年も円安を止められない｢米国の都合｣",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEFYNnZpQ29aWFRQMk1QRS1EaVU3SWVYWlNmTDlXd1RuaHAzVUZrcUluOFE2VUVIeWJ0czlabUVaNExxc29DQUJ2QmMxSjRrNDZBcHNNMDRXRk5nVGRva2ZfejF3V3k0WHNyMmQ4UjJmU2g4VUtsRElOb1dPdG9WMXJkUUhnOExT?oc=5",
-      "pubDate": "2026-12-26T06:15:41+09:00",
-      "source": "Yahoo!ニュース"
-    },
-    {
       "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」 | News&Analysis",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uZXI5M1VpZmgtWkJ6T1prZi1vMjNBYlRCbHRnSG4zcncxSjVaalNDZF9ZT295RXNySnRoR1IyaVVHaDdNVkd2VmUySlo?oc=5",
       "pubDate": "2026-12-26T06:01:00+09:00",
       "source": "ダイヤモンド・オンライン"
+    },
+    {
+      "title": "1ドル160円は250円時代より危機的…米大学教授が明かす､高市首相が2027年も円安を止められない｢米国の都合｣",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ydkFzV0NQQ1NCZWVuY2VnSHU0RHBnM2dIRkdhUkJXX05rTzI4dWVQSUxBNzJGVkk2YmQwcjNOM0dIcVBldWlmRVZBcF9FdXJfbll6Mm05cVA?oc=5",
+      "pubDate": "2026-12-26T06:00:00+09:00",
+      "source": "PRESIDENT Online（プレジデントオンライン）"
+    },
+    {
+      "title": "年末相場の急変動に注意、FOMC議事要旨・日銀会合の主な意見から次の利上げ時期を探る｜来週のドル円見通しと注目経済指標（12/28～1/3）",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MTXY3SmtOdFpONUtwUDFXb2NCd1FmWnB6Sy1rWlhWZ0k4OEhwUmtOVk05TEZZOVlzVGxSVEp1OTBaNk9CRndZeEFyTEZKRWJXdnp0Wk95eEh1Wkdzek9fU3phZw?oc=5",
+      "pubDate": "2026-12-26T05:53:51+09:00",
+      "source": "外為どっとコム"
     },
     {
       "title": "経済回顧２０２６＝日銀利上げ急ピッチ　円安阻止、継続に荒波も｜四国新聞WEB朝刊",
@@ -40,54 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pX1N4WFJ5MjRMbFNFVVBYWVRVc3lTS0xuMmhCZmwxTWRjYktOSHlLRGxfdVRHbU5DTmJCVnc2QXVSd2lZWDdsQWR3MWFPQzNLZUVmRk1iVGNLcXpTSHc?oc=5",
       "pubDate": "2026-12-26T05:00:00+09:00",
       "source": "福井新聞社"
-    },
-    {
-      "title": "【株価はどう動く？】足元は「円安株安」、2027年の大局観は「前半横ばい、後半は反転上昇」(財界オンライン)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEdiV05FS2FhMV9ONjVLaVFSaWpiYnBFZjgwZ2taRXFPN1N2TjQ1SS13MFExTWlPcGJwY3h1ZVE5akJZdVJHNTNrVXZUc2NYLXBxUGMzRmxMOVcyNlNnQWhsQ2UzN0ZQQnlzb2dmek5vb3dELVZRSHRsbkIwaGpPeUpna0pycDA?oc=5",
-      "pubDate": "2026-12-25T20:00:00+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "円相場 小幅な値動き “クリスマス休暇”の海外投資家多く",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hT1pzZEMtMnV2UEdzcGczdXJhRTl1UXN1S190aGx4NFgxNlZ0aUVTWFVjTEJwcHFHNE9wS01kTEpHSzBaZGFYa3FuT2pISFRvV1FGekl6NjhCbUpMNVZz?oc=5",
-      "pubDate": "2026-12-25T18:13:19+09:00",
-      "source": "NHKニュース"
-    },
-    {
-      "title": "円相場、161円73～88銭＝25日午後5時現在(時事通信)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXNCMGY5VXdTYjkwM0JyOWEtdDlSTmgyTm0tbE5COXFLM3h3VC0yTEVJRHRpZnNQYld3a1lRYWxIR2ljVmhZWC1HRzlzZjhsajlMdy1vc0Nvc3p0VGpLcTVpMEVyWDdwaGpuaGlOd3dOVW9QYU1UYzh1NUFFUkJJODNZUTBRZjg?oc=5",
-      "pubDate": "2026-12-25T18:00:27+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "日銀為替市況（ドル円・午後５時）",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tY0pNY0pJT3BsSnZZbnpTLTlCbEFIN20wRlg4cG95YzFjU1hXX1VFOUNsUUQtQW1XQ1A0ZGVUQm9NZWdrVFE?oc=5",
-      "pubDate": "2026-12-25T17:54:56+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "決算:西松屋の3〜11月、純利益5％減の66億円 円安で仕入れコスト増",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTFU4QkV0NXEwUnFCb3htN3ZvdUxadHlEMTU0c3hRWmtnLTYxeDZTNFZNV05LRzJXdG9LdWUzbzgxcXBVOExMQ2N2TW5vd0VUMkxUSU40R2NadkR6Z0ZITEFsWFJ5SlY3VlZjZw?oc=5",
-      "pubDate": "2026-12-25T17:49:15+09:00",
-      "source": "日本経済新聞"
-    },
-    {
-      "title": "東京為替概況:ドル・円はドル・円は伸び悩み、節目を意識",
-      "link": "https://zai.diamond.jp/articles/-/501438",
-      "pubDate": "2026-12-25T17:47:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "東京為替概況：ドル・円はドル・円は伸び悩み、節目を意識｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kUjJwMFZBdU5jcnVldmRJNGZ0ZVBYQ3J1U25ZMlB1U0FuZ0xlaUF4NFQwUGRldl9Camw5OVc2VDdYaWl6NGFubUFMejR4LXI0YUE?oc=5",
-      "pubDate": "2026-12-25T17:47:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "人民元、対ドルで4日ぶり反落 16時30分時点は6.68400元",
-      "link": "https://www.nikkei.com/article/DGXZQOFL257TG0V21C26A2000000/",
-      "pubDate": "2026-12-25T17:42:00+09:00",
-      "source": "日経新聞"
     }
   ]
 }
