@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:38:42+09:00",
+  "updatedAt": "2026-12-26T10:49:25+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
@@ -12,16 +12,28 @@
       "source": "毎日新聞"
     },
     {
+      "title": "年末薄商い警戒、米FOMC議事要旨と日銀主な意見が来年の利上げ時期を左右",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53WVRvTk4tUU5SSUtEREI4RHVNZDVXUU1aTVdqeE5KV0dxUTRsOXlMZzBLcG1oNkdjLXpyOGZCbElqdS1kRnJIeUw5bUdxN1dySHdHSjdEV05lZGF5WjI5T1F3QkIyRk5lRkN1X1dpTjJncE9j?oc=5",
+      "pubDate": "2026-12-26T06:25:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
       "title": "1ドル160円は250円時代より危機的…米大学教授が明かす､高市首相が2027年も円安を止められない｢米国の都合｣",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15c0tCeXJMS08ydTZ6QUoxQTJOUjJFZEtoRmw1SVdwSkRja011aEV4bTg3cmdCUHZtV3pmQjd2VmZlSXA2T2RhZTJ0ejJNQ0Z5UktUcS1oYlR3RkREakJGSVR0ME1DU1A2MURYcVVSOFJxNWFTUFJOcW9TZzNIWHM?oc=5",
-      "pubDate": "2026-12-26T06:20:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEFYNnZpQ29aWFRQMk1QRS1EaVU3SWVYWlNmTDlXd1RuaHAzVUZrcUluOFE2VUVIeWJ0czlabUVaNExxc29DQUJ2QmMxSjRrNDZBcHNNMDRXRk5nVGRva2ZfejF3V3k0WHNyMmQ4UjJmU2g4VUtsRElOb1dPdG9WMXJkUUhnOExT?oc=5",
+      "pubDate": "2026-12-26T06:15:41+09:00",
       "source": "Yahoo!ニュース"
     },
     {
-      "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」",
+      "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」 | News&Analysis",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uZXI5M1VpZmgtWkJ6T1prZi1vMjNBYlRCbHRnSG4zcncxSjVaalNDZF9ZT295RXNySnRoR1IyaVVHaDdNVkd2VmUySlo?oc=5",
       "pubDate": "2026-12-26T06:01:00+09:00",
       "source": "ダイヤモンド・オンライン"
+    },
+    {
+      "title": "経済回顧２０２６＝日銀利上げ急ピッチ　円安阻止、継続に荒波も｜四国新聞WEB朝刊",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLYzBxc2pDZFNHYjNJc0ZKMlRrWlJFdjdUeWJaR2FGSWhlcm9iUmI0dGFoa29hUDJ1ckE5dVBONm9lcEcwZXNOSlRxLXBicEZMdlZvTWRlakNJNTlOa2RqQk1MdjF1Tng0OHZURXFGXzU5Z0hGQ1VV0gF8QVVfeXFMT2FMc3VyYkNlTGhub1F5cS1TQlREQjZvTDk1NlZpdC1zWS1UdU5YTDJ0aGthcHJuTmxKNXFMYTVhNGt6dnFRb0U2ODh0bTVIVGRmbWYxR1NRVThkTUFJbFpLWGZOeGQwc3VFLXpyYmdEaUFfS293anM3eTFFUA?oc=5",
+      "pubDate": "2026-12-26T05:07:07+09:00",
+      "source": "四国新聞"
     },
     {
       "title": "日銀利上げ３回 円安阻止、継続に荒波も 経済回顧２０２６（５）",
@@ -76,18 +88,6 @@
       "link": "https://www.nikkei.com/article/DGXZQOFL257TG0V21C26A2000000/",
       "pubDate": "2026-12-25T17:42:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "外為17時 円相場、3日ぶり反発 実需の買いや介入警戒で",
-      "link": "https://www.nikkei.com/article/DGXZQOFL254PD0V21C26A2000000/",
-      "pubDate": "2026-12-25T17:38:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "ドル・円はドル・円は伸び悩み、節目を意識｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yX09qSnJnLWd2bGV5Rks3MVBFdWlQRVdMSHRyODNyMnJPREluc2FvMXdJcFN3VFdvVDJNakJadThIQmRveEkxU1dNaGxabm5XVmc?oc=5",
-      "pubDate": "2026-12-25T17:35:00+09:00",
-      "source": "ザイFX！"
     }
   ]
 }
