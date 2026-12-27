@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:29:29+09:00",
+  "updatedAt": "2026-12-28T01:39:50+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -134,6 +134,19 @@
       "country": "米国",
       "importance": 4,
       "title": "12月 FOMC議事録",
+      "result": "",
+      "forecast": "",
+      "previous": "",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-04T23:45:00+09:00",
+      "dateLabel": "1/4",
+      "timeLabel": "23:45",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 製造業PMI（購買担当者景気指数・確報値）",
       "result": "",
       "forecast": "",
       "previous": "",
