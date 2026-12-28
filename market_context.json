@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:14:17+09:00",
+  "updatedAt": "2026-12-28T17:18:20+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "東京為替:ドル・円はもみ合い、161円90銭付近で推移",
-      "link": "https://www.zaikei.co.jp/article/20261228/884648.html",
-      "publishedAt": "2026-12-28T10:02:00+09:00",
-      "source": "財経新聞"
+      "title": "ドル円、40年ぶりの162円台に続いて5ヶ月ぶりの162円台で高市流ワロス曲線が更に巨大化",
+      "link": "https://kabumatome.doorblog.jp/archives/66034166.html",
+      "publishedAt": "2026-12-28T17:09:00+09:00",
+      "source": "市況かぶ全力２階建"
     },
     {
-      "title": "東京為替:ドル・円はもみ合い、ユーロは対ドル・対円で強含み",
-      "link": "https://www.zaikei.co.jp/article/20261228/884643.html",
-      "publishedAt": "2026-12-28T09:33:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "円相場、週内に160円まで上昇余地・SMBC日興の丸山氏 日銀利上げ姿勢維持なら",
-      "link": "https://moneyworld.jp/news/detail?id=225793",
-      "publishedAt": "2026-12-28T09:27:00+09:00",
-      "source": "moneyworld"
-    },
-    {
-      "title": "日経平均は143円安でスタート、キオクシアHDやソフトバンクGなどが下落",
-      "link": "https://www.zaikei.co.jp/article/20261228/884641.html",
-      "publishedAt": "2026-12-28T09:27:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "債券寄り付き 先物、横ばい圏 日銀「主な意見」に反応薄",
-      "link": "https://www.nikkei.com/article/DGXZQOFL280900Y6A221C2000000/",
-      "publishedAt": "2026-12-28T09:13:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "円相場、161円89~90銭 28日午前9時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122800181&g=eco",
-      "publishedAt": "2026-12-28T09:06:00+09:00",
+      "title": "円相場、162円68~69銭 28日午後5時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122800730&g=eco",
+      "publishedAt": "2026-12-28T17:06:00+09:00",
       "source": "時事ドットコム"
     },
     {
-      "title": "日経平均寄り付き:前週末比143.03円安の60102.01円",
-      "link": "https://zai.diamond.jp/articles/-/501448",
-      "publishedAt": "2026-12-28T09:04:00+09:00",
-      "source": "ザイFX！"
+      "title": "(まとめ)日経平均は節目の6万円を割り込む297円安の59,947円で続落",
+      "link": "https://media.monex.co.jp/articles/-/30800",
+      "publishedAt": "2026-12-28T16:32:00+09:00",
+      "source": "monex"
     },
     {
-      "title": "日銀金融政策決定会合(12月17日、18日開催分)主な意見 先行きはデータ次第で緩和調整を継続",
-      "link": "https://fx.minkabu.jp/news/388168",
-      "publishedAt": "2026-12-28T09:03:00+09:00",
-      "source": "みんかぶ"
-    },
-    {
-      "title": "東京為替:ドル・円はもみ合い、日銀の主な意見を受けた値動きは限定的",
-      "link": "https://www.zaikei.co.jp/article/20261228/884636.html",
-      "publishedAt": "2026-12-28T09:02:00+09:00",
+      "title": "東京為替:ドル・円は堅調、午後は一段高",
+      "link": "https://www.zaikei.co.jp/article/20261228/884711.html",
+      "publishedAt": "2026-12-28T16:16:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "外為8時30分 円相場、下落し161円台後半 対ユーロでは上昇",
-      "link": "https://www.nikkei.com/article/DGXZQOFL2807C0Y6A221C2000000/",
-      "publishedAt": "2026-12-28T08:46:00+09:00",
+      "title": "東京外為市場・15時=ドル162円半ばに上昇、5カ月ぶり高値更新 金利面での優位性意識",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0V5LVViWGpfd19INlFlNG5lQThYd091QWhBUVlWUTNfdE5uT0NvdG10NkV1TldUWmdoUi1DaWRPVGhseDJnc0pqbWZiZGJEMFBVTFloazh3bTlKVDBWWGpMa1FidXZ6RlZ2RDFrREVpRnpQMGpLdzQ1bGpzVkR3Y3E4SnVydw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-28T16:04:00+09:00",
+      "source": "reuters"
+    },
+    {
+      "title": "[動画]みずほ証券コラボ┃12月28日【日米株、年末年始の需給をチェック~今週は権利付き最終売買日、米FOMC議事要旨~】みずほウィークリー…",
+      "link": "https://media.rakuten-sec.net/articles/-/54460",
+      "publishedAt": "2026-12-28T15:51:00+09:00",
+      "source": "toshiru"
+    },
+    {
+      "title": "【日経平均、6万円割れで続落】円相場162円台、半導体株に売り、休暇明けの米国市場が年末相場の焦点に",
+      "link": "https://kabu-ir.com/article/522390416.html",
+      "publishedAt": "2026-12-28T15:47:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "日経平均大引け:前週末比297.77円安の59947.27円",
+      "link": "https://zai.diamond.jp/articles/-/501468",
+      "publishedAt": "2026-12-28T15:31:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "【ドル円予想2026/12/28】対中半導体規制に変化!AI投資の減速懸念はドル円の下押し要因に★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=5Rod4VH9z08",
+      "publishedAt": "2026-12-28T15:21:00+09:00",
+      "source": "ひまわり証券"
+    },
+    {
+      "title": "東京為替:ドル・円はじり高、クロス円も追随",
+      "link": "https://www.zaikei.co.jp/article/20261228/884704.html",
+      "publishedAt": "2026-12-28T15:14:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は小高い、ドル買い地合い",
+      "link": "https://www.zaikei.co.jp/article/20261228/884700.html",
+      "publishedAt": "2026-12-28T14:50:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "外為14時 円相場、162円台前半で一進一退",
+      "link": "https://www.nikkei.com/article/DGXZQOFL281U20Y6A221C2000000/",
+      "publishedAt": "2026-12-28T14:15:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "ドル円 161.93円付近、SGX日経225先物は60395円でスタート",
-      "link": "https://zai.diamond.jp/articles/-/501445",
-      "publishedAt": "2026-12-28T08:33:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "東京為替見通し=ドル円、日銀金融政策決定会合の「主な意見」に注目か",
-      "link": "https://zai.diamond.jp/articles/-/501443",
-      "publishedAt": "2026-12-28T08:00:00+09:00",
-      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
@@ -157,19 +157,16 @@
     "score": 4,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "日経平均は143円安でスタート、キオクシアHDやソフトバンクGなどが下落",
-      "日経平均寄り付き:前週末比143.03円安の60102.01円",
-      "日銀金融政策決定会合(12月17日、18日開催分)主な意見 先行きはデータ次第で緩和調整を継続",
+      "(まとめ)日経平均は節目の6万円を割り込む297円安の59,947円で続落",
+      "日経平均大引け:前週末比297.77円安の59947.27円",
       "日本 11月 完全雇用統計（失業率）：結果 2.5%／予想 2.4%",
       "日本 11月 鉱工業生産[前年比]：結果 4.8%／予想 5.1%"
     ],
-    "downFactors": [
-      "円相場、週内に160円まで上昇余地・SMBC日興の丸山氏 日銀利上げ姿勢維持なら"
-    ],
+    "downFactors": [],
     "neutralFactors": [
-      "東京為替:ドル・円はもみ合い、161円90銭付近で推移",
-      "東京為替:ドル・円はもみ合い、ユーロは対ドル・対円で強含み",
-      "債券寄り付き 先物、横ばい圏 日銀「主な意見」に反応薄"
+      "ドル円、40年ぶりの162円台に続いて5ヶ月ぶりの162円台で高市流ワロス曲線が更に巨大化",
+      "円相場、162円68~69銭 28日午後5時現在",
+      "東京為替:ドル・円は堅調、午後は一段高"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },

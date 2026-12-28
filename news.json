@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-28T10:14:17+09:00",
+  "updatedAt": "2026-12-28T17:18:20+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "日銀12月会合の主な意見、利上げ継続論と円安警戒が併存 政策金利は1.5％へ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JSFBLZmVVenRIc0FSM2VzT004anZtVTBKRmNJR01WeEFOc1dSTlI3M3MwdVVkR19fUGhVdXBmMjJtN0NqeUhBODR6eUZ5Q2dmb29nVDdmd0NzQzVtV3hUM1puRllzOHdWMkdGTVRmVk1FRVFD?oc=5",
-      "pubDate": "2026-12-28T10:05:00+09:00",
-      "source": "BigGo ファイナンス"
+      "title": "円相場 一時162円台後半まで下落 米キューバ攻撃報道影響か（ANNニュース）",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fakhVclVaWmIzWGhIS25hYnUxUDZWRWx0QzBmUEhaNDVoMm15ektsQ21BWnVuUnV3eXF0NFpMeEhDcnlMMW5FYlNPVmkxa0VJbjdnX0tjTm56REpuUi0zSVpIR2s?oc=5",
+      "pubDate": "2026-12-28T17:11:00+09:00",
+      "source": "www.nagoyatv.com"
     },
     {
-      "title": "東京為替：ドル・円はもみ合い、161円90銭付近で推移(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPazBFanFjbWQ5NXBQTjlVbm1SNzg0OHVFZFZHOFNRNUpfR1dqMjhZSUZJZmpXVldQU2RyY1RNXzJLZ1BfZXlBU3VFUXhiVmgxeWNjaHp3UWkwM2hzcHhzTTEycFJNRWtfT2IzdW5PRVBxSjZ3aWEyQUwwQ25zQ2FlTFVKcVdkczQ?oc=5",
-      "pubDate": "2026-12-28T10:02:12+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "円相場 一時162円台後半まで下落 米キューバ攻撃報道影響か",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9taVlOT3NieXY2cVNKSmJ6QUhYVGxGVHczX21Zc2Z0RHpobDlBczdjOEd1UEljWm5fcS03YUJuR282aXZtYlBRb2FZTFctbWtVanBJZndnTkRKc21FS09tYW9xZjRmZWtOSW00MU02bTZpQQ?oc=5",
+      "pubDate": "2026-12-28T17:09:59+09:00",
+      "source": "テレ朝NEWS"
     },
     {
-      "title": "東京為替:ドル・円はもみ合い、161円90銭付近で推移",
-      "link": "https://www.zaikei.co.jp/article/20261228/884648.html",
-      "pubDate": "2026-12-28T10:02:00+09:00",
-      "source": "財経新聞"
+      "title": "ドル円、40年ぶりの162円台に続いて5ヶ月ぶりの162円台で高市流ワロス曲線が更に巨大化",
+      "link": "https://kabumatome.doorblog.jp/archives/66034166.html",
+      "pubDate": "2026-12-28T17:09:00+09:00",
+      "source": "市況かぶ全力２階建"
     },
     {
-      "title": "25日はドル円が小幅に下落",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVExMURvbk91LWhXNmpEdzZ1SjNWcUJmSkF2OE45QjgtWkdkcXFFaEsyS0tac2dMbVgyUEk4b1RSMGtvc1RwREhxWlRCazNYQlZxdGk5Y0tQLUlsY3R2bzNIazdjZU5FbUhObW0zTDVsWXlqRTNsYWRhU2FoVVM5MG1n?oc=5",
-      "pubDate": "2026-12-28T10:02:00+09:00",
-      "source": "Forex.com"
-    },
-    {
-      "title": "外為：1ドル161円90銭前後とドル高・円安で推移(株探ニュース)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhQc3RrdVowZ3ZtcDdLTWExellJa2RPWHNrdWVkNFhGMTZ1bVdjSGVYLXBqTkhvRC11dVZtb2RrX2dFVDltNlBBOXcwSUt1VzhfdW9Xb1RHcnZIUnlhSVJMSkIzTXo1Y2RwMlFYX19FdkFBX0pIeV9mZ2EycEN5ZkFHQk9WVVk?oc=5",
-      "pubDate": "2026-12-28T10:01:41+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "日銀、追加利上げ判断で意見対立 円安警戒と消費待ちの狭間で",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VR2EzaGJhLTBpbmhIWHBTVGg5MjVTMnA1bC03U2JKNlBjcjEzX3FXWldKR19meGRKZlpReDBlMXl1bkVkNmpzQkUtWG9vMzV1QVFKeTRkbmR6SXU5RU56enFsN05ZaGdieEJmYVJDdTZvX1lr?oc=5",
-      "pubDate": "2026-12-28T09:55:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "東京外為、円相場161円台後半で小幅安 日銀「主な意見」公表も反応限定的",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByTUlqcWEzRlV1YnAwWlBHZ2UyeEhQS0swX2RiX2ZIVDh5SmI4dW9GMmM0RlFXZVVscGZlWFFiRkk0blg2ZTBBUmZlMXNaR1FVbFJkamJYZzlraEFTQ29UZTdENkVyNzdqbzh3LXNsbVdnTnNT?oc=5",
-      "pubDate": "2026-12-28T09:35:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "東京為替：ドル・円はもみ合い、ユーロは対ドル・対円で強含み(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTgwNzZ6cXV5Q0YyNkRBdDhacmhjUG5PSmpoMFF3VExJTzN0UDdkOExGeUpJVFI2SXQwVDNfVUdJSkg3NXFSajNfV0Z1d1pFRE1CMjQ2WHp5Vkg4T1hGblUwd28zTTk5UXpuQmJtVzdaMV9NazBTaTFZd0Zsa1dYZnNvdGYzN0E?oc=5",
-      "pubDate": "2026-12-28T09:33:43+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "東京為替:ドル・円はもみ合い、ユーロは対ドル・対円で強含み",
-      "link": "https://www.zaikei.co.jp/article/20261228/884643.html",
-      "pubDate": "2026-12-28T09:33:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "円相場、週内に160円まで上昇余地・SMBC日興の丸山氏 日銀利上げ姿勢維持なら",
-      "link": "https://moneyworld.jp/news/detail?id=225793",
-      "pubDate": "2026-12-28T09:27:00+09:00",
-      "source": "moneyworld"
-    },
-    {
-      "title": "ドル円理論価格 1ドル＝160.98円（前日比+0.01円）",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnMGYtbG84WFRfdm1PNHBLT2pyb2ZQMkh5R3o2RHVwZm5oSFIwZURldmlOMmlmYTFJLW5UUzFJZlZGekt0Nkp3aA?oc=5",
-      "pubDate": "2026-12-28T09:15:08+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "円相場、161円89~90銭 28日午前9時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122800181&g=eco",
-      "pubDate": "2026-12-28T09:06:00+09:00",
+      "title": "円相場、162円68~69銭 28日午後5時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122800730&g=eco",
+      "pubDate": "2026-12-28T17:06:00+09:00",
       "source": "時事ドットコム"
     },
     {
-      "title": "円相場、１６１円８９～９０銭＝２８日午前９時現在",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mWHhMUzVwWHBWVEtEOVViUTh5dm5PdVhTYkRCSVFrTDBEZ3hWcC1FUkg3a3UwZzdfczc5VU1pYmFkaGtoQUxtZXJ5ZGpmbUxlLVBjZw?oc=5",
-      "pubDate": "2026-12-28T09:06:00+09:00",
+      "title": "円相場、１６２円６８～６９銭＝２８日午後５時現在",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rbWRwRFVJY01PT2NGdk9NUmVxQ2dSd1JsLUFzLUo2cWtLSGdlY3F5TDNRY2ZudTE3NDVha2xSd3YzV2ZmdG5SeHBlbFl4N0RNX3dxYw?oc=5",
+      "pubDate": "2026-12-28T17:06:00+09:00",
       "source": "時事通信ニュース"
     },
     {
-      "title": "日銀12月会合、円安警戒に複数意見－物価上振れを懸念",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Snl5TjVXYXpzMEJJUTY2YjljMWl0QWJYNXJoSEVqR21GWG93azQ4M0VVczkzNVdUS0h3S3ZBVlcwMlFpVmZ3dGRtTzk2WFZEZFNpRFkwNU5iSUpkR3FKa1d1X1FFdVU?oc=5",
-      "pubDate": "2026-12-28T09:03:21+09:00",
-      "source": "TBS NEWS DIG"
+      "title": "展望2027：ドル／円は円安基調が継続、168円予想も 円高リスクはＡＩ相場急落",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wNWZ3dXR4ejI4S3RSM0lDYmJCYUxmVG5jOF9aZ3pQRUV5MjFZaGRTRk90c3RKUEVVQTVPa1l3SHFoRllhRGVvWkJMbFp3dTZqRG03aDFxVl9BSVFXbExDODNYLUdZQkQzQWtqVVkzMjAxYjRFakxLY1lrQzEtQQ?oc=5",
+      "pubDate": "2026-12-28T16:54:37+09:00",
+      "source": "Reuters"
+    },
+    {
+      "title": "円売り根強い、ドル円一時１６２．７８レベル、クロス円も再び上昇＝ロンドン為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Vb0w5eDNUY3lJYzdlUWYtQy00azl2aHl3U1FRR2Zrd0dvQm5KWEh3c2xqcWtlQUkyNHR3czdoQnRoanktTGk5VQ?oc=5",
+      "pubDate": "2026-12-28T16:53:11+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "円安、一時162円台半ばに 約5カ月ぶり、米追加利上げ観測で（朝日新聞）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91cHkzQzc2NnFzRmY4QW5IUURyY01ZWm8yeERXZjFzT016SkxHY2dOT2tHWjlGYUp1WmluUXg5R2NmYmtrTkJwdTYwbzRZcWx3dDlDOGt4dmVuTE9UeEw4Z0FLYlNiR1VwQ18tN0dreWwwN2R3bndKUXNDaExsM2s?oc=5",
+      "pubDate": "2026-12-28T16:31:36+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "東京為替：ドル・円は堅調、午後は一段高(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3hqaURVaFIxN1VvQVNxSFZxUXdEZmhNU0Y0SW94WUtUVHg1TFh2dno0SEpwbzlFcUlFMW8zVFdINGQtQVhGSTlDWlFNU0FoUkNmUTlrMk9rMXlDTmU1MUgyV2hwSlNuV1JQYXpYV3B2VkJPQ01EMm5sY3JkeVN5R2poTi13em8?oc=5",
+      "pubDate": "2026-12-28T16:16:46+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "東京為替:ドル・円は堅調、午後は一段高",
+      "link": "https://www.zaikei.co.jp/article/20261228/884711.html",
+      "pubDate": "2026-12-28T16:16:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル円一時１６２．６０レベル、７/３０以来の高値水準＝ロンドン為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BUzNFTDdEWm53amdMMmJpMWVyUDRnVFRlZVA5ejJmcC1jNVAzMUZnaGViakN3QjlBd0NvdHhsdnMzV1RNLVAxWg?oc=5",
+      "pubDate": "2026-12-28T16:05:11+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "東京外為市場・15時=ドル162円半ばに上昇、5カ月ぶり高値更新 金利面での優位性意識",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0V5LVViWGpfd19INlFlNG5lQThYd091QWhBUVlWUTNfdE5uT0NvdG10NkV1TldUWmdoUi1DaWRPVGhseDJnc0pqbWZiZGJEMFBVTFloazh3bTlKVDBWWGpMa1FidXZ6RlZ2RDFrREVpRnpQMGpLdzQ1bGpzVkR3Y3E4SnVydw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "pubDate": "2026-12-28T16:04:00+09:00",
+      "source": "reuters"
+    },
+    {
+      "title": "【日経平均、6万円割れで続落】円相場162円台、半導体株に売り、休暇明けの米国市場が年末相場の焦点に",
+      "link": "https://kabu-ir.com/article/522390416.html",
+      "pubDate": "2026-12-28T15:47:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "ドル・円は伸び悩みか、為替介入と株式市場の混乱に警戒",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04V3QzOE91NFhGRkpKRGd6NFJJZmxBaXZpNm5RTUFyMk5jQllwTV9ENVRoZ2lZY0puYmhqTUowalpHaFYxQ2U3b0ZvMmRuSFlvNGc?oc=5",
+      "pubDate": "2026-12-28T15:47:00+09:00",
+      "source": "ザイFX！"
     }
   ]
 }
