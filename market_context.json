@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:04:31+09:00",
+  "updatedAt": "2026-12-30T03:05:34+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "なぜ円安は続く 日本経済の現状",
-      "link": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
-      "publishedAt": "2026-12-29T18:52:00+09:00",
-      "source": "Yahoo!"
-    },
-    {
-      "title": "ロンドン外為9時半 ユーロ、対ドルで下げ縮小 英ポンドは持ち直す",
-      "link": "https://www.nikkei.com/article/DGXZQOFL292E80Z21C26A2000000/",
-      "publishedAt": "2026-12-29T18:47:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "欧州株、8日続伸へ 原油高受け、FRB議事要旨控え様子見 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mWjA3Z2FTMWFzRGJNeENnRWhhUFFjRTNuVFIzNGp6Nk9YMUtjLU1lWUcyUm41dk91eEF3NmZ6WHVZd083ZHZVTnpMT0UzWUlta1dYMFhINWV1QXlJN250V2pwMlhxbTFyTDdUREpkdWtaLTYt?oc=5",
-      "publishedAt": "2026-12-29T18:25:00+09:00",
-      "source": "Google"
-    },
-    {
-      "title": "欧州為替:ドル・円は底堅い、ドル売り地合い",
-      "link": "https://www.zaikei.co.jp/article/20261229/884940.html",
-      "publishedAt": "2026-12-29T18:24:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "東京為替概況:ドル・円は伸び悩み、上値は重い",
-      "link": "https://zai.diamond.jp/articles/-/501543",
-      "publishedAt": "2026-12-29T17:33:00+09:00",
+      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、さえない",
+      "link": "https://zai.diamond.jp/articles/-/501567",
+      "publishedAt": "2026-12-30T02:06:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "外為17時 円相場、横ばい圏 162円台後半 実需の売りや米利上げ観測は重荷",
-      "link": "https://www.nikkei.com/article/DGXZQOFL291RN0Z21C26A2000000/",
-      "publishedAt": "2026-12-29T17:31:00+09:00",
+      "title": "ロンドン外為29日 ユーロ、対ドルで一時25年3月以来の安値 取引は低調",
+      "link": "https://www.nikkei.com/article/DGXZQOFL293CG0Z21C26A2000000/",
+      "publishedAt": "2026-12-30T02:00:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "欧米為替見通し:ドル・円は伸び悩みか、163円視野に為替介入に警戒",
-      "link": "https://www.zaikei.co.jp/article/20261229/884936.html",
-      "publishedAt": "2026-12-29T17:25:00+09:00",
-      "source": "財経新聞"
+      "title": "NY外為:ドル買いに転じる、原油は底堅く推移、米10年債利回りは5%台",
+      "link": "https://zai.diamond.jp/articles/-/501562",
+      "publishedAt": "2026-12-30T00:47:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "【ドル円予想2026/12/28】対中半導体規制に変化!AI投資の減速懸念はドル円の下押し要因に★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=5Rod4VH9z08",
-      "publishedAt": "2026-12-29T17:18:00+09:00",
-      "source": "ひまわり証券"
+      "title": "米株は小幅もみ合い、米国債は下落-注目は30日のFOMC議事要旨",
+      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-29/TQT94CT96OSN00?srnd=jp-markets",
+      "publishedAt": "2026-12-30T00:08:00+09:00",
+      "source": "Bloomberg"
     },
     {
-      "title": "東京為替:ドル・円は伸び悩み、上値は重い",
-      "link": "https://www.zaikei.co.jp/article/20261229/884935.html",
-      "publishedAt": "2026-12-29T17:18:00+09:00",
-      "source": "財経新聞"
+      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、下げ渋り",
+      "link": "https://zai.diamond.jp/articles/-/501559",
+      "publishedAt": "2026-12-30T00:06:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "円相場、162円67~68銭 29日午後5時現在",
-      "link": "https://www.jiji.com/jc/article?k=2026122900659&g=eco",
-      "publishedAt": "2026-12-29T17:06:00+09:00",
-      "source": "時事ドットコム"
-    },
-    {
-      "title": "欧州外為早朝 ユーロ、対ドルで下落 1.06ドル台後半",
-      "link": "https://www.nikkei.com/article/DGXZQOFL291RJ0Z21C26A2000000/",
-      "publishedAt": "2026-12-29T16:19:00+09:00",
+      "title": "米国株、ダウ一進一退で始まる 米金利上昇は重荷",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2939T0Z21C26A2000000/",
+      "publishedAt": "2026-12-30T00:02:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "東京為替:ドル・円は底堅い、午後は162円後半",
-      "link": "https://www.zaikei.co.jp/article/20261229/884926.html",
-      "publishedAt": "2026-12-29T16:16:00+09:00",
+      "title": "欧州外国為替市場概況・22時 ユーロドル、戻り鈍い",
+      "link": "https://zai.diamond.jp/articles/-/501550",
+      "publishedAt": "2026-12-29T22:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "利上げか?円安か?【唐鎌大輔氏】 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968735?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "publishedAt": "2026-12-29T21:00:00+09:00",
+      "source": "東洋経済オンライン"
+    },
+    {
+      "title": "欧州為替:ドル・円は高値圏、ユーロは全面高",
+      "link": "https://www.zaikei.co.jp/article/20261229/884942.html",
+      "publishedAt": "2026-12-29T20:20:00+09:00",
       "source": "財経新聞"
+    },
+    {
+      "title": "欧州外国為替市場概況・20時 ユーロドル、下げ渋り",
+      "link": "https://zai.diamond.jp/articles/-/501548",
+      "publishedAt": "2026-12-29T20:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY為替見通し=ドル円、ドル高と円買い介入警戒感の綱引きが続くか",
+      "link": "https://zai.diamond.jp/articles/-/501547",
+      "publishedAt": "2026-12-29T19:41:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "円買い介入、一段の円安進むまで見送りの公算大-ストラテジストら",
+      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-29/TQSUQ9T96OSG00?srnd=jp-economics",
+      "publishedAt": "2026-12-29T19:23:00+09:00",
+      "source": "Bloomberg"
     }
   ],
   "recentIndicators": [
@@ -216,23 +216,34 @@
       "forecast": "",
       "previous": "55.4",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-06T22:15:00+09:00",
+      "dateLabel": "1/6",
+      "timeLabel": "22:15",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 ADP雇用統計 [前月比]",
+      "result": "",
+      "forecast": "",
+      "previous": "7.6万人",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
-    "score": 2,
+    "score": 3,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "なぜ円安は続く 日本経済の現状",
-      "外為17時 円相場、横ばい圏 162円台後半 実需の売りや米利上げ観測は重荷",
+      "米国株、ダウ一進一退で始まる 米金利上昇は重荷",
+      "利上げか?円安か?【唐鎌大輔氏】 | ビジネス | 東洋経済オンライン",
       "日本 11月 鉱工業生産[前年比]：結果 4.8%／予想 5.1%"
     ],
-    "downFactors": [
-      "欧米為替見通し:ドル・円は伸び悩みか、163円視野に為替介入に警戒"
-    ],
+    "downFactors": [],
     "neutralFactors": [
-      "ロンドン外為9時半 ユーロ、対ドルで下げ縮小 英ポンドは持ち直す",
-      "欧州株、8日続伸へ 原油高受け、FRB議事要旨控え様子見 - BigGo ファイナンス",
-      "欧州為替:ドル・円は底堅い、ドル売り地合い"
+      "ニューヨーク外国為替市場概況・2時 ユーロドル、さえない",
+      "ロンドン外為29日 ユーロ、対ドルで一時25年3月以来の安値 取引は低調",
+      "NY外為:ドル買いに転じる、原油は底堅く推移、米10年債利回りは5%台"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
