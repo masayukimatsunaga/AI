@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-29T11:36:38+09:00",
+  "updatedAt": "2026-12-29T19:04:31+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "【テクニカル】日足テクニカル・ドル円＝上昇トレンドが強化、転換線が支えに",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94MnkxTE5lWVFrOFk3UElGelNWWjVUaG40NTVCU21lNS05UEU3X2c1WnBtTHcyWGJQeXdKejhOXzZsT1dOT2JQdzVib1VnLWtnckdEaXBtZDNfeHM2dTZBUlR1OA?oc=5",
-      "pubDate": "2026-12-29T11:04:15+09:00",
-      "source": "外為どっとコム"
-    },
-    {
-      "title": "東京為替:ドル・円はもみ合い、162円64銭付近で推移",
-      "link": "https://www.zaikei.co.jp/article/20261229/884830.html",
-      "pubDate": "2026-12-29T11:03:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "〔JPXゴム〕RSS、プラス圏に切り返す＝原油高や円安眺め（29日午前）(時事通信)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYldpVl9TcEdrOWZVeUYyYV9mWU9nMUt0WW1FU3VTYUVxU3gyUzRCcHYxVFlORDc1V2wtX2dzMll1S2t5WVZDQnZlVGhJZk14LWdEanZrMWw4MXdKbHdLSzFsWHlsWU5WM0w1NG1VME81RlkwS1dQS1lFSkZOOTRjRkd0RDV6VWc?oc=5",
-      "pubDate": "2026-12-29T11:01:57+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "通貨オプション ボラティリティー ドル円１週間５%台半ば",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DVFctSzJzal9ubnFONFZ3MFROZV9oODRaZUgtRzJTb05PUzFKU2tDQ3c1NzhJS251Q1Ntb0tKaDVqZjY1eVZsVw?oc=5",
-      "pubDate": "2026-12-29T11:00:10+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "外為10時 円相場、横ばい圏に戻す 162円台後半 中値「ドル買い優勢」の声",
-      "link": "https://www.nikkei.com/article/DGXZQOFL290DW0Z21C26A2000000/",
-      "pubDate": "2026-12-29T10:45:00+09:00",
+      "title": "ロンドン外為9時半 ユーロ、対ドルで下げ縮小 英ポンドは持ち直す",
+      "link": "https://www.nikkei.com/article/DGXZQOFL292E80Z21C26A2000000/",
+      "pubDate": "2026-12-29T18:47:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "東京為替：ドル・円は小幅に持ち直す、162円65銭付近で推移(フィスコ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdXJWRHZZbnF5cURtMENaQXNVU2tsMFJONHRVbUM4STdoTmZqVXNkU3NILVpqV1A3WjZMRUNVaWd1SktjOFZnVUc2UzRKYjNzbTdla1A0UEpfaVlnNk42UFJuWm83T0F6aG5hQWZkUFpQYjBqRElCckhWX0pmYnBGbHYzUjlRamM?oc=5",
-      "pubDate": "2026-12-29T10:32:16+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "東京為替:ドル・円は小幅に持ち直す、162円65銭付近で推移",
-      "link": "https://www.zaikei.co.jp/article/20261229/884821.html",
-      "pubDate": "2026-12-29T10:32:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "ドル円予想レンジ162.00～163.00円 注目通貨はポンド（12/29）",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVFNWZUwyWXI0bmN1MU5mYjBVUjV3QmFmN0FNZnd5NGl0djdwZURDQVhnb291TDN2WGdPSVRiTi1PQlYzdl91ZGxvMDlzODVVVHNzNA?oc=5",
-      "pubDate": "2026-12-29T10:25:05+09:00",
-      "source": "日経CNBC online"
-    },
-    {
-      "title": "円相場 1ドル＝162円台半ばで推移 地政学リスクへの懸念も",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mRUY1bkdLdGpzOEg5NXhQaE5HdkYwbXF6MzZyWmU4WDhYcWlTMnZ3cWYtcXJCRWxjR25PQk9LRG9lYXFmME9CR1RoenluUVdNQVRiUzlEd0llMGZia01r?oc=5",
-      "pubDate": "2026-12-29T10:03:14+09:00",
-      "source": "NHKニュース"
-    },
-    {
-      "title": "東京為替:ドル・円は下げ止まり、162円65銭付近に持ち直す",
-      "link": "https://www.zaikei.co.jp/article/20261229/884814.html",
-      "pubDate": "2026-12-29T10:03:00+09:00",
-      "source": "財経新聞"
-    },
-    {
-      "title": "三菱ＵＦＪ銀 ドル円 公表仲値 １６２．７８",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZeFhrMjZfUGxScDQwVHNFcDFEUmVVVFBNVFlkY21uWjJraGhNcDdudHpCUlNBM09pZTVhVEJwLUhGSlBVeGdvUA?oc=5",
-      "pubDate": "2026-12-29T09:57:11+09:00",
+      "title": "ドル円１６２．７０近辺、ユーロドル１．０６７５近辺＝ロンドン為替",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fSy15bFgtS01RUW5qZ2VzNVd1SnQ3TU1DOVZQNzNocHNRNjU4bTkwTTlkNlk4R2xYVUJ4azhxbnNMWFk3WnJOVw?oc=5",
+      "pubDate": "2026-12-29T18:42:11+09:00",
       "source": "みんかぶ FX/為替"
     },
     {
-      "title": "東京円、162円台後半 政府・日銀による為替介入への警戒感から円が買われる",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUTWgxVEFHVW5WSGYzRU5KVDhEQkpJeGVMWlM0NjZLQXFfcS0tY2JBbW4yOVBQVkxrNGhTdWVRODRLVnUyZDFXSXptcE1OVElYQ2dqNTg0NFBLMDBJb2cxZ05WQ2FOQk9RY3M2aFF6VFhSaXZ0SWc?oc=5",
-      "pubDate": "2026-12-29T09:52:03+09:00",
-      "source": "産経ニュース"
-    },
-    {
-      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-      "pubDate": "2026-12-29T09:43:11+09:00",
+      "title": "欧州為替：ドル・円は底堅い、ドル売り地合い(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUVuYkFEZEg2Y0pkU0FtZ1dKeUFxN3l1QldCaWpQMVpGTWNnTGZxNEJRLXBySEZxdkJ5eTZtQzROQS1lanpDXzVscnpMbktOdnBpNnQxREdzSkV0MXhHSWw2dDV4bEV6cEQ5SW53SXA4ZmRsUWMzM0FLVElHaVFtbHhtT0ljT00?oc=5",
+      "pubDate": "2026-12-29T18:24:20+09:00",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "キューバ情勢で日経平均株価は上昇 外国為替市場では円安進む",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5waG5IdndBdWQ5UkQtbmNfRklrMnVUdDFVS3ZzVmZnV0pybjdZVVZRYWNDSEwzbXRpM3lwbzZXN0NkWUliTE5FaE5wd0t0d05PQm1kaW9ocFZPaVZHNnZYVG9PbFFMRjRoSVJVb29xbDFGQQ?oc=5",
-      "pubDate": "2026-12-29T09:37:00+09:00",
-      "source": "テレ朝NEWS"
+      "title": "欧州為替:ドル・円は底堅い、ドル売り地合い",
+      "link": "https://www.zaikei.co.jp/article/20261229/884940.html",
+      "pubDate": "2026-12-29T18:24:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "キューバ空爆に円が5カ月ぶり安値…日本の為替介入に警戒感（中央日報日本語版）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTFg1bVN6U2J1M2pGN1BNWFQtTy1vME04Y1gtTV8wN2tYWi02Zy1HTmRfNUd6LS1WMzlRRm9nWnZrNHZCTVFWaEFpOHBnQ21PdHFFcXVXS2o3QmlaTG03MjdTZGp0c1ZRODI4Q2hHRHJrUDhGRlVJRk5PaFg3enM?oc=5",
+      "pubDate": "2026-12-29T17:58:07+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "東京円、１銭円安の１ドル＝１６２円６８～６９銭（読売新聞オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCd093azAwQ0ttTndjMkE0MmtZV3ZxYnNLSUFsRU8tUmhER0RwX0JSNmExOTlWOHZUa1FXZVhualcybm5EQ1dNbEpwd1E3YWh5aDlpd1JZSjhQVGdwcVJ2el9EdTRVaER2Wm9uUmFDRFVvN3lSN3hwQ0xPaEZhRDQ?oc=5",
+      "pubDate": "2026-12-29T17:49:48+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "東京円、１銭円安の１ドル＝１６２円６８～６９銭",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vMXFDZnZTUXEtdjJ3Y2FqYXJMWWRZRjl1QmthcTEyZEtvdjhSNWRDZE1YYThHYzdZcGdIZlRIaDU4eUlySm5vRWwzN09WSmcxSGVqVG9hTVlpMWpmTC1VWWh6X3E?oc=5",
+      "pubDate": "2026-12-29T17:49:00+09:00",
+      "source": "読売新聞"
+    },
+    {
+      "title": "人民元、対ドルで3日ぶり反発 16時30分時点は6.67220元",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2918B0Z21C26A2000000/",
+      "pubDate": "2026-12-29T17:42:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替概況:ドル・円は伸び悩み、上値は重い",
+      "link": "https://zai.diamond.jp/articles/-/501543",
+      "pubDate": "2026-12-29T17:33:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "外為17時 円相場、横ばい圏 162円台後半 実需の売りや米利上げ観測は重荷",
+      "link": "https://www.nikkei.com/article/DGXZQOFL291RN0Z21C26A2000000/",
+      "pubDate": "2026-12-29T17:31:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "欧米為替見通し:ドル・円は伸び悩みか、163円視野に為替介入に警戒",
+      "link": "https://www.zaikei.co.jp/article/20261229/884936.html",
+      "pubDate": "2026-12-29T17:25:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "欧米為替見通し:ドル・円は伸び悩みか、163円視野に為替介入に警戒(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzVLLXp4cVowNTNnYXNYUEF2eVdsaDdydFZuWFQ4dGpsN0taVjI5NVZUQ2VOVm1Fc0pldDd5WGZPZzJtUTdvNlZVVFJmRDZCNGt5WjF0ZUZlMUhpaDQtZzJmTWx1TWVKTEUxYXY3MWtLNEhzRUtPR29BSHh3cVRsQzFSNHRkUWs?oc=5",
+      "pubDate": "2026-12-29T17:25:00+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "東京為替：ドル・円は伸び悩み、上値は重い(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeW5adThSOGVVZUF2YzRBRkZ3SzRXY1hjSTY4ZWhFbXhEZGlGZ0dfOE9PZzBlczFiMm9kY2NPY3M4c1RsSkVNT05uSVJ4Szc0aEl1bGtNcDFoT1lNMWttS1pBVHZfUnVwMWJmX2MzckhRanZTRlJFaUU1aXlib0djZ0tZMzVsYU0?oc=5",
+      "pubDate": "2026-12-29T17:18:18+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "【ドル円予想2026/12/28】対中半導体規制に変化!AI投資の減速懸念はドル円の下押し要因に★分かり易いFX情報番組",
+      "link": "https://www.youtube.com/watch?v=5Rod4VH9z08",
+      "pubDate": "2026-12-29T17:18:00+09:00",
+      "source": "ひまわり証券"
     }
   ]
 }
