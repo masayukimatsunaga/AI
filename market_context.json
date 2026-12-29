@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:05:34+09:00",
+  "updatedAt": "2026-12-30T08:43:13+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,106 +12,79 @@
   },
   "news": [
     {
-      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、さえない",
-      "link": "https://zai.diamond.jp/articles/-/501567",
-      "publishedAt": "2026-12-30T02:06:00+09:00",
+      "title": "ドル円、162.72円前後 SGX日経225先物は60590円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/501588",
+      "publishedAt": "2026-12-30T08:36:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "ロンドン外為29日 ユーロ、対ドルで一時25年3月以来の安値 取引は低調",
-      "link": "https://www.nikkei.com/article/DGXZQOFL293CG0Z21C26A2000000/",
-      "publishedAt": "2026-12-30T02:00:00+09:00",
-      "source": "日経新聞"
+      "title": "シンガポール・日経平均先物=寄り付き265円安の6万590円",
+      "link": "https://finance.yahoo.co.jp/news/detail/db6d92914ddd47c5a8564e8a4b111e0e31f55351",
+      "publishedAt": "2026-12-30T08:32:00+09:00",
+      "source": "ウエルスアドバイザー"
     },
     {
-      "title": "NY外為:ドル買いに転じる、原油は底堅く推移、米10年債利回りは5%台",
-      "link": "https://zai.diamond.jp/articles/-/501562",
-      "publishedAt": "2026-12-30T00:47:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米株は小幅もみ合い、米国債は下落-注目は30日のFOMC議事要旨",
-      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-29/TQT94CT96OSN00?srnd=jp-markets",
-      "publishedAt": "2026-12-30T00:08:00+09:00",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、下げ渋り",
-      "link": "https://zai.diamond.jp/articles/-/501559",
-      "publishedAt": "2026-12-30T00:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "米国株、ダウ一進一退で始まる 米金利上昇は重荷",
-      "link": "https://www.nikkei.com/article/DGXZQOFL2939T0Z21C26A2000000/",
-      "publishedAt": "2026-12-30T00:02:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ユーロドル、戻り鈍い",
-      "link": "https://zai.diamond.jp/articles/-/501550",
-      "publishedAt": "2026-12-29T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "利上げか?円安か?【唐鎌大輔氏】 | ビジネス | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/968735?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "publishedAt": "2026-12-29T21:00:00+09:00",
-      "source": "東洋経済オンライン"
-    },
-    {
-      "title": "欧州為替:ドル・円は高値圏、ユーロは全面高",
-      "link": "https://www.zaikei.co.jp/article/20261229/884942.html",
-      "publishedAt": "2026-12-29T20:20:00+09:00",
+      "title": "今日の為替市場ポイント:163円の大台を巡る為替介入への警戒感が焦点",
+      "link": "https://www.zaikei.co.jp/article/20261230/884996.html",
+      "publishedAt": "2026-12-30T08:22:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "欧州外国為替市場概況・20時 ユーロドル、下げ渋り",
-      "link": "https://zai.diamond.jp/articles/-/501548",
-      "publishedAt": "2026-12-29T20:06:00+09:00",
+      "title": "朝のまとめ(30日)-トランプ大統領、FRB非難激化 高金利で「米国の最大の敵」(共同)",
+      "link": "https://www.traders.co.jp/news/article/1_2231270",
+      "publishedAt": "2026-12-30T08:10:00+09:00",
+      "source": "トレーダーズウェブ"
+    },
+    {
+      "title": "東京為替見通し=ドル円、年末もドル買い優勢か 介入効果と地政学リスクに注目",
+      "link": "https://zai.diamond.jp/articles/-/501584",
+      "publishedAt": "2026-12-30T08:00:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "NY為替見通し=ドル円、ドル高と円買い介入警戒感の綱引きが続くか",
-      "link": "https://zai.diamond.jp/articles/-/501547",
-      "publishedAt": "2026-12-29T19:41:00+09:00",
+      "title": "NY金先物は続落、米長期金利上昇でドルが底堅く推移",
+      "link": "https://zai.diamond.jp/articles/-/501583",
+      "publishedAt": "2026-12-30T07:55:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "円買い介入、一段の円安進むまで見送りの公算大-ストラテジストら",
-      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-29/TQSUQ9T96OSG00?srnd=jp-economics",
-      "publishedAt": "2026-12-29T19:23:00+09:00",
-      "source": "Bloomberg"
-    }
-  ],
-  "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-28T08:50:00+09:00",
-      "dateLabel": "12/28",
-      "timeLabel": "08:50",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "11月 鉱工業生産[前年比]",
-      "result": "4.8%",
-      "forecast": "5.1%",
-      "previous": "-0.9%",
-      "url": "https://nikkei225jp.com/schedule/"
+      "title": "30日の東京外国為替市場見通し=ドル・円、162円台後半で小動きか",
+      "link": "https://finance.yahoo.co.jp/news/detail/4e2798b8b86f7222f076a17901da77f16b06d215",
+      "publishedAt": "2026-12-30T07:49:00+09:00",
+      "source": "ウエルスアドバイザー"
     },
     {
-      "scheduledAt": "2026-12-28T22:30:00+09:00",
-      "dateLabel": "12/28",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "11月 卸売在庫[前月比]",
-      "result": "0.2%",
-      "forecast": "0.7%",
-      "previous": "1.0%",
-      "url": "https://nikkei225jp.com/schedule/"
+      "title": "【本日の東京株式市場見通し】大納会は年越しの持ち高調整が焦点、米金利上昇とキューバ情勢を警戒",
+      "link": "https://kabu-ir.com/article/522402521.html",
+      "publishedAt": "2026-12-30T07:40:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "<きょうの主な経済指標・スケジュール>大納会、外国為替平衡操作の実施状況公表予定など",
+      "link": "https://finance.yahoo.co.jp/news/detail/153775d198cfa57724e2488d588c525722cdb83b",
+      "publishedAt": "2026-12-30T07:38:00+09:00",
+      "source": "ウエルスアドバイザー"
+    },
+    {
+      "title": "円建てCME先物は29日の225先物比220円安の60710円で推移",
+      "link": "https://zai.diamond.jp/articles/-/501582",
+      "publishedAt": "2026-12-30T07:36:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "シカゴ日本株先物概況・29日 日経平均先物は55円安の6万710円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL3001H0Q6A231C2000000/",
+      "publishedAt": "2026-12-30T07:34:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "NY金:続落で3553.80ドル、米長期金利上昇でドルが底堅く推移",
+      "link": "https://www.zaikei.co.jp/article/20261230/884986.html",
+      "publishedAt": "2026-12-30T07:32:00+09:00",
+      "source": "財経新聞"
     }
   ],
+  "recentIndicators": [],
   "upcomingIndicators": [
     {
       "scheduledAt": "2026-12-30T23:45:00+09:00",
@@ -179,6 +152,32 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2026-12-31T22:30:00+09:00",
+      "dateLabel": "12/31",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/20 - 12/26 新規失業保険申請件数",
+      "result": "",
+      "forecast": "19.0万件",
+      "previous": "18.1万件",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-31T22:30:00+09:00",
+      "dateLabel": "12/31",
+      "timeLabel": "22:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/13 - 12/19 失業保険継続受給者数",
+      "result": "",
+      "forecast": "165.9万件",
+      "previous": "165.2万件",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2027-01-04T23:45:00+09:00",
       "dateLabel": "1/4",
       "timeLabel": "23:45",
@@ -189,6 +188,32 @@
       "result": "",
       "forecast": "",
       "previous": "",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-06T00:00:00+09:00",
+      "dateLabel": "1/5",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 JOLTS求人件数",
+      "result": "",
+      "forecast": "",
+      "previous": "773.9万人",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-06T00:00:00+09:00",
+      "dateLabel": "1/5",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 5,
+      "title": "12月 ISM製造業景気指数",
+      "result": "",
+      "forecast": "",
+      "previous": "55.4",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -232,18 +257,20 @@
     }
   ],
   "fundamental": {
-    "score": 3,
+    "score": 2,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
-      "米国株、ダウ一進一退で始まる 米金利上昇は重荷",
-      "利上げか?円安か?【唐鎌大輔氏】 | ビジネス | 東洋経済オンライン",
-      "日本 11月 鉱工業生産[前年比]：結果 4.8%／予想 5.1%"
+      "シンガポール・日経平均先物=寄り付き265円安の6万590円",
+      "NY金先物は続落、米長期金利上昇でドルが底堅く推移",
+      "【本日の東京株式市場見通し】大納会は年越しの持ち高調整が焦点、米金利上昇とキューバ情勢を警戒"
     ],
-    "downFactors": [],
+    "downFactors": [
+      "今日の為替市場ポイント:163円の大台を巡る為替介入への警戒感が焦点"
+    ],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況・2時 ユーロドル、さえない",
-      "ロンドン外為29日 ユーロ、対ドルで一時25年3月以来の安値 取引は低調",
-      "NY外為:ドル買いに転じる、原油は底堅く推移、米10年債利回りは5%台"
+      "ドル円、162.72円前後 SGX日経225先物は60590円でスタート",
+      "朝のまとめ(30日)-トランプ大統領、FRB非難激化 高金利で「米国の最大の敵」(共同)",
+      "東京為替見通し=ドル円、年末もドル買い優勢か 介入効果と地政学リスクに注目"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
