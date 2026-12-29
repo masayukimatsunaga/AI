@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:27:44+09:00",
+  "updatedAt": "2026-12-29T11:36:38+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,92 +12,79 @@
   },
   "news": [
     {
-      "title": "ニューヨーク外国為替市場概況・4時 ドル円、小高い",
-      "link": "https://zai.diamond.jp/articles/-/501500",
-      "publishedAt": "2026-12-29T04:06:00+09:00",
-      "source": "ザイFX！"
+      "title": "(修正)【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI",
+      "link": "https://fx.minkabu.jp/news/388289",
+      "publishedAt": "2026-12-29T11:04:00+09:00",
+      "source": "みんかぶ"
     },
     {
-      "title": "NY外為:ドル一段高、米10年債利回りは5%台",
-      "link": "https://zai.diamond.jp/articles/-/501499",
-      "publishedAt": "2026-12-29T03:29:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・2時 ドル円、小動き",
-      "link": "https://zai.diamond.jp/articles/-/501495",
-      "publishedAt": "2026-12-29T02:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY外為:円は堅調、リスクオフ、地政学的リスク上昇で",
-      "link": "https://zai.diamond.jp/articles/-/501493",
-      "publishedAt": "2026-12-29T00:41:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、上値重い",
-      "link": "https://zai.diamond.jp/articles/-/501490",
-      "publishedAt": "2026-12-29T00:07:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円162.64円、ドル伸び悩む、米11月前渡商品貿易赤字は拡大",
-      "link": "https://zai.diamond.jp/articles/-/501486",
-      "publishedAt": "2026-12-28T22:35:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、もみ合い",
-      "link": "https://zai.diamond.jp/articles/-/501478",
-      "publishedAt": "2026-12-28T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ドル円、伸び悩み",
-      "link": "https://zai.diamond.jp/articles/-/501476",
-      "publishedAt": "2026-12-28T20:07:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州為替:ドル・円は失速、クロス円も軟化",
-      "link": "https://www.zaikei.co.jp/article/20261228/884747.html",
-      "publishedAt": "2026-12-28T20:02:00+09:00",
+      "title": "東京為替:ドル・円はもみ合い、162円64銭付近で推移",
+      "link": "https://www.zaikei.co.jp/article/20261229/884830.html",
+      "publishedAt": "2026-12-29T11:03:00+09:00",
       "source": "財経新聞"
     },
     {
-      "title": "NY為替見通し=ドル円は堅調維持か、地政学リスクを背景としたドル買いも下支え",
-      "link": "https://zai.diamond.jp/articles/-/501475",
-      "publishedAt": "2026-12-28T19:41:00+09:00",
+      "title": "外為10時 円相場、横ばい圏に戻す 162円台後半 中値「ドル買い優勢」の声",
+      "link": "https://www.nikkei.com/article/DGXZQOFL290DW0Z21C26A2000000/",
+      "publishedAt": "2026-12-29T10:45:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は小幅に持ち直す、162円65銭付近で推移",
+      "link": "https://www.zaikei.co.jp/article/20261229/884821.html",
+      "publishedAt": "2026-12-29T10:32:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "「株式」ADR日本株ランキング~全般買い優勢、シカゴは大阪日中比705円高の60765円",
+      "link": "https://www.zaikei.co.jp/article/20261229/884817.html",
+      "publishedAt": "2026-12-29T10:19:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "東京為替:ドル・円は下げ止まり、162円65銭付近に持ち直す",
+      "link": "https://www.zaikei.co.jp/article/20261229/884814.html",
+      "publishedAt": "2026-12-29T10:03:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ドル円、162円半ばで伸び悩み 日経平均は約550円高",
+      "link": "https://zai.diamond.jp/articles/-/501519",
+      "publishedAt": "2026-12-29T09:21:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "欧州為替:ドル・円は小じっかり、163円に接近",
-      "link": "https://www.zaikei.co.jp/article/20261228/884746.html",
-      "publishedAt": "2026-12-28T19:29:00+09:00",
-      "source": "財経新聞"
+      "title": "円相場、162円59~59銭 29日午前9時現在",
+      "link": "https://www.jiji.com/jc/article?k=2026122900263&g=eco",
+      "publishedAt": "2026-12-29T09:15:00+09:00",
+      "source": "時事ドットコム"
     },
     {
-      "title": "欧州為替:ドル・円は上昇基調、163円を目指す展開",
-      "link": "https://www.zaikei.co.jp/article/20261228/884743.html",
-      "publishedAt": "2026-12-28T18:26:00+09:00",
-      "source": "財経新聞"
+      "title": "日経平均寄り付き:前日比347.94円高の60295.21円",
+      "link": "https://zai.diamond.jp/articles/-/501518",
+      "publishedAt": "2026-12-29T09:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "外為8時30分 円相場、上昇し162円台後半 対ユーロでも買い",
+      "link": "https://www.nikkei.com/article/DGXZQOFL2904U0Z21C26A2000000/",
+      "publishedAt": "2026-12-29T09:01:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ドル円 162.62円付近、SGX日経225先物は60765円でスタート",
+      "link": "https://zai.diamond.jp/articles/-/501516",
+      "publishedAt": "2026-12-29T08:32:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "東京為替見通し=ドル円、有事のドル買いと円買い介入警戒感のせめぎ合いか",
+      "link": "https://zai.diamond.jp/articles/-/501511",
+      "publishedAt": "2026-12-29T08:00:00+09:00",
+      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
-    {
-      "scheduledAt": "2026-12-25T08:30:00+09:00",
-      "dateLabel": "12/25",
-      "timeLabel": "08:30",
-      "countryCode": "jp",
-      "country": "日本",
-      "importance": 3,
-      "title": "11月 完全雇用統計（失業率）",
-      "result": "2.5%",
-      "forecast": "2.4%",
-      "previous": "2.4%",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-28T08:50:00+09:00",
       "dateLabel": "12/28",
@@ -127,6 +114,58 @@
   ],
   "upcomingIndicators": [
     {
+      "scheduledAt": "2026-12-30T23:45:00+09:00",
+      "dateLabel": "12/30",
+      "timeLabel": "23:45",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12月 シカゴ購買部協会景気指数（PMI）",
+      "result": "",
+      "forecast": "56.2",
+      "previous": "57.4",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-31T00:30:00+09:00",
+      "dateLabel": "12/30",
+      "timeLabel": "24:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/19 - 12/25 原油在庫[前週比]",
+      "result": "",
+      "forecast": "",
+      "previous": "82.8万バレル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-31T00:30:00+09:00",
+      "dateLabel": "12/30",
+      "timeLabel": "24:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/19 - 12/25 ガソリン在庫[前週比]",
+      "result": "",
+      "forecast": "",
+      "previous": "87.7万バレル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2026-12-31T00:30:00+09:00",
+      "dateLabel": "12/30",
+      "timeLabel": "24:30",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 3,
+      "title": "12/19 - 12/25 留出油在庫[前週比]",
+      "result": "",
+      "forecast": "",
+      "previous": "166.1万バレル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2026-12-31T04:00:00+09:00",
       "dateLabel": "12/30",
       "timeLabel": "28:00",
@@ -134,6 +173,19 @@
       "country": "米国",
       "importance": 4,
       "title": "12月 FOMC議事録",
+      "result": "",
+      "forecast": "",
+      "previous": "",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-04T23:45:00+09:00",
+      "dateLabel": "1/4",
+      "timeLabel": "23:45",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 製造業PMI（購買担当者景気指数）",
       "result": "",
       "forecast": "",
       "previous": "",
@@ -167,17 +219,19 @@
     }
   ],
   "fundamental": {
-    "score": 2,
-    "label": "ドル高・円安材料が優勢",
+    "score": -1,
+    "label": "材料は拮抗",
     "upFactors": [
-      "日本 11月 完全雇用統計（失業率）：結果 2.5%／予想 2.4%",
       "日本 11月 鉱工業生産[前年比]：結果 4.8%／予想 5.1%"
     ],
-    "downFactors": [],
+    "downFactors": [
+      "「株式」ADR日本株ランキング~全般買い優勢、シカゴは大阪日中比705円高の60765円",
+      "ドル円、162円半ばで伸び悩み 日経平均は約550円高"
+    ],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況・4時 ドル円、小高い",
-      "NY外為:ドル一段高、米10年債利回りは5%台",
-      "ニューヨーク外国為替市場概況・2時 ドル円、小動き"
+      "(修正)【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI",
+      "東京為替:ドル・円はもみ合い、162円64銭付近で推移",
+      "外為10時 円相場、横ばい圏に戻す 162円台後半 中値「ドル買い優勢」の声"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
