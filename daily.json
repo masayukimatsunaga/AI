@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:09:59+09:00",
+  "updatedAt": "2026-12-30T11:32:54+09:00",
   "source": {
     "name": "外為どっとコム マネ育チャンネル",
     "categoryUrl": "https://www.gaitame.com/media/archive/category/%E5%A4%96%E7%82%BA%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4",
@@ -9,28 +9,30 @@
     "orderDataUrl": "https://www.gaitame.com/markets/order/"
   },
   "report": {
-    "headline": "40年ぶり高値まで1円あまりに接近",
-    "sourceTitle": "FX/為替「ドル/円今日の見通し｜40年ぶり高値まで1円あまりに接近」 外為どっとコム トゥデイ 2026年12月29日号",
-    "url": "https://www.gaitame.com/media/entry/2026/12/29/081658",
-    "publishedAt": "2026-12-29T08:16:58+09:00",
-    "createdAt": "2026-12-29T08:15:00+09:00",
+    "headline": "高止まり、FOMC議事録に注目",
+    "sourceTitle": "FX/為替「ドル/円今日の見通し｜高止まり、FOMC議事録に注目」 外為どっとコム トゥデイ 2026年12月30日号",
+    "url": "https://www.gaitame.com/media/entry/2026/12/30/090717",
+    "publishedAt": "2026-12-30T09:07:17+09:00",
+    "createdAt": "2026-12-30T08:30:00+09:00",
     "forecastRange": {
-      "low": 161.9,
-      "high": 163.5
+      "low": 162.1,
+      "high": 163.4
     },
-    "outlook": "163円台に続伸する可能性",
+    "outlook": "高止まり、FOMC議事録に注目",
     "factors": [
-      "日銀「主な意見」公表",
-      "米大統領 キューバへの攻撃を発表",
-      "米大統領「必要とあれば追加の軍事行動」"
+      "米7年債入札不調とキューバ情勢で米金利高止まり"
     ],
     "events": [
+      {
+        "text": "28:00 ◎ (米) FOMC議事要旨",
+        "importance": "high"
+      },
       {
         "text": "※時間は日本時間での表示になります。 ※「注目の経済指標」「注目のイベント」は注目度が高い順に「◎」「○」「無印」で表示しております。 ※発表時刻は予告なく変更される場合があります。また、予定一覧は信憑性の高いと思われる情報を元にまとめておりますが、内容の正確性を保証するものではございませんので、事前にご留意くださいますようお願いいたします。",
         "importance": "high"
       }
     ],
-    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261229/20261229081554.png",
+    "orderBookImage": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/gaitamesk/20261230/20261230082416.png",
     "orderBookGuideUrl": "https://www.gaitame.com/markets/order/det/"
   },
   "orderReport": {
