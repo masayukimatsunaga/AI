@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:56:01+09:00",
+  "updatedAt": "2027-01-01T06:25:29+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,30 @@
     ]
   },
   "news": [
+    {
+      "title": "ニューヨーク外国為替市場概況・4時 ユーロドル、じり安",
+      "link": "https://zai.diamond.jp/articles/-/501681",
+      "publishedAt": "2027-01-01T04:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為31日 ユーロ、対ドルで下落 原油高がドル買い誘う 円相場は162円台後半",
+      "link": "https://www.nikkei.com/article/DGXZQOFL3116I0R31C26A2000000/",
+      "publishedAt": "2027-01-01T02:16:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、弱含み",
+      "link": "https://zai.diamond.jp/articles/-/501680",
+      "publishedAt": "2027-01-01T02:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
+      "link": "https://zai.diamond.jp/articles/-/501679",
+      "publishedAt": "2027-01-01T00:06:00+09:00",
+      "source": "ザイFX！"
+    },
     {
       "title": "ドル円、強含み 前日高値を上抜けて162.80円まで上昇",
       "link": "https://zai.diamond.jp/articles/-/501678",
@@ -58,30 +82,6 @@
       "link": "https://zai.diamond.jp/articles/-/501669",
       "publishedAt": "2026-12-31T16:32:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、162.40円近辺 豪・NZも休場で動意に乏しい",
-      "link": "https://zai.diamond.jp/articles/-/501661",
-      "publishedAt": "2026-12-31T09:15:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "FOMCは市場以上にタカ派に傾斜、議事要旨は来年の大幅利上げの可能性を示唆",
-      "link": "https://zai.diamond.jp/articles/-/501660",
-      "publishedAt": "2026-12-31T08:29:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "東京為替見通し=ドル円、年末の流動性低下で乱高下も 年明けの米国売りに警戒",
-      "link": "https://zai.diamond.jp/articles/-/501658",
-      "publishedAt": "2026-12-31T08:00:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY円相場、上昇 1ドル=162円35〜45銭 持ち高調整の買い",
-      "link": "https://www.nikkei.com/article/DGXZQOFL303I60Q6A231C2000000/",
-      "publishedAt": "2026-12-31T07:58:00+09:00",
-      "source": "日経新聞"
     }
   ],
   "recentIndicators": [
@@ -218,19 +218,6 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
-      "scheduledAt": "2027-01-07T22:30:00+09:00",
-      "dateLabel": "1/7",
-      "timeLabel": "22:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "11月 貿易収支",
-      "result": "",
-      "forecast": "-1161億ドル",
-      "previous": "-1203億ドル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
       "scheduledAt": "2027-01-08T00:00:00+09:00",
       "dateLabel": "1/8",
       "timeLabel": "00:00",
@@ -294,6 +281,19 @@
       "forecast": "4.1%",
       "previous": "4.0%",
       "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-09T00:00:00+09:00",
+      "dateLabel": "1/9",
+      "timeLabel": "00:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "01月 ミシガン大学消費者信頼感指数（速報値）",
+      "result": "",
+      "forecast": "55.0",
+      "previous": "56.4",
+      "url": "https://nikkei225jp.com/schedule/"
     }
   ],
   "fundamental": {
@@ -308,9 +308,9 @@
       "米国 12月 シカゴ購買部協会景気指数（PMI）：結果 53.9／予想 56.2"
     ],
     "neutralFactors": [
-      "ドル円、強含み 前日高値を上抜けて162.80円まで上昇",
-      "ドル円、じり高 162.66円まで本日高値更新",
-      "欧州外国為替市場概況・22時 ドル円、小動き"
+      "ニューヨーク外国為替市場概況・4時 ユーロドル、じり安",
+      "ロンドン外為31日 ユーロ、対ドルで下落 原油高がドル買い誘う 円相場は162円台後半",
+      "ニューヨーク外国為替市場概況・2時 ユーロドル、弱含み"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },

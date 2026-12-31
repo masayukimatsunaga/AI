@@ -1,10 +1,70 @@
 {
-  "updatedAt": "2026-12-31T23:56:01+09:00",
+  "updatedAt": "2027-01-01T06:25:29+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」（ダイヤモンド・オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41UnBfby1uY3pNNVozRjBQRTJvSHREM2FjTjBGWGp0V25KbFFFR3I3MEQteFJxQXFtMmFlQWxla21wSlRVUmxLTWhaMWxJbncwWjlwWldHNFI2Q0ZYU1laN21sUUM2YzEzc3FuR1FxRjhvbTVNci03cHlBdU1zazg?oc=5",
+      "pubDate": "2027-01-01T06:06:07+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "2027年、家計はますます苦しく？ 円安と物価上昇は止まらない｜未来への不安を減らす教養｜池上彰",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15djFVUW5hQjE2SDhGeDNfWGNxbkVLZVNyZFo4TnFvbHduY3Exb2JvNlJOMllCY3lQRTBxajBQSFN6RF9IZDBDRXpDTHVadnM?oc=5",
+      "pubDate": "2027-01-01T06:00:00+09:00",
+      "source": "幻冬舎plus"
+    },
+    {
+      "title": "ドル円、再び１６３円をうかがう展開 下落リスクに備えるプレミアムが小幅上昇＝ＮＹ為替 -",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NOGdCU0J5NnJ5MlVFTDVDOGEwUTI1M3I0ZmV5c01zZmNPajRWWjYzcXdEeC1xOHRhME5KbHM5d1hiLXFRTGNRVA?oc=5",
+      "pubDate": "2027-01-01T04:52:10+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "2027年ドル円相場は「150円～160円台前半」が続く、インフレ期待2％定着で円安が“常態化” | 為替ウォッチ",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYNzhWQ19oQ0NjY1dtRjNCdGFFOVlVR3FtaEI3SXEzOFNwVlIzT2FlWHhVQUtwdmxlaTE2RmhxbmQ0emVKQTlLMFNZOTE?oc=5",
+      "pubDate": "2027-01-01T04:30:00+09:00",
+      "source": "ダイヤモンド・オンライン"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・4時 ユーロドル、じり安",
+      "link": "https://zai.diamond.jp/articles/-/501681",
+      "pubDate": "2027-01-01T04:05:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ロンドン外為31日 ユーロ、対ドルで下落 原油高がドル買い誘う 円相場は162円台後半",
+      "link": "https://www.nikkei.com/article/DGXZQOFL3116I0R31C26A2000000/",
+      "pubDate": "2027-01-01T02:16:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、弱含み",
+      "link": "https://zai.diamond.jp/articles/-/501680",
+      "pubDate": "2027-01-01T02:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調(トレーダーズ・ウェブ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcTgzWjd1dkk0d3YzRG1FVlFoRFRDNWU3dVJieEYwcjIxYW5UOEpWS3JWUW0tVDhld0Z2N2pWZG5VQ1JZNndMR05odjBCQjJ3b2xQWnJzMUQ1aktXcTBhMmo5dlJKMFh6Z19WZTVsNHZEeFJjVWFxRWF0Z19ubUVhVkNJWnVMMEk?oc=5",
+      "pubDate": "2027-01-01T00:06:04+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
+      "link": "https://zai.diamond.jp/articles/-/501679",
+      "pubDate": "2027-01-01T00:06:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "Market Insights：《ドル・円》2027年もドル高・円安が続く 山本雅文",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNDNXNm05UmZpZTJhaUdEUkZrVUU0SjhwLW1QNnV2cFhVUG9tY2M1eU5kMTQtRWZCNGlMUU5uNDVsQUlqZmNHS0pHczNyZzFRR2NiMUQyOHBJSFJUa1VQb3lyYjBxMThZWE54aV9HMXI5Ml9VYVJ6U0NqS0gxSzg?oc=5",
+      "pubDate": "2027-01-01T00:05:55+09:00",
+      "source": "週刊エコノミスト Online"
+    },
     {
       "title": "ドル円、強含み 前日高値を上抜けて162.80円まで上昇(トレーダーズ・ウェブ)",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGc2cWdpeDJDNndPd19oS3c1VDNYRFVwZFB4aElIT195NE9JdmM1bkVHS2RTcTBjSVRIOTdYZnZlYXNNSEY3TFVCS09FeWhwbGp5WnkzOTZCcmo5aVNKRVNQc3N1cFI4OHZpSjZwMnlIYjljWXJQYmduT3FXWXhvTmFsYlhDNWs?oc=5",
@@ -28,66 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNS1gxaDBOckZ0a2dKSmpoQ2E4SEZJcXB2aWNOVkdDQW5UaXdiekR0bW1aWVBMS1A3d1ZjVG5BUVB4aHE0bzNvYQ?oc=5",
       "pubDate": "2026-12-31T23:23:10+09:00",
       "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "ドル円、じり高 162.66円まで本日高値更新(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcG9zeV9iY284STJ1X0JWeGNyZXF4T3JxUnNOc0JobGl0bDZVbjRyWDdOcWZUZ3ZoalEwNEJlU2Zzdk5kVjFvNjVIVHYyOXFsbTZ1aUl3NkIxSUYxOUxuLXBzSm5MNG9oSDVJS1V0UHlFY3hHQi16bi1YY1pvNTN5NlpSbnFVbDg?oc=5",
-      "pubDate": "2026-12-31T22:33:18+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ドル円、じり高 162.66円まで本日高値更新",
-      "link": "https://zai.diamond.jp/articles/-/501677",
-      "pubDate": "2026-12-31T22:33:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、じり高 162.66円まで本日高値更新｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MRnkwX1Y2d0pSNUMxZUwyS05qa3g1b1FtbXcwcjNVUllVZmNnTUR2dUhTTmw2ZHpfc3FJeTZyTWJkV1F3UGZVSV9DVGhtV1Zha2c?oc=5",
-      "pubDate": "2026-12-31T22:33:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、小動き",
-      "link": "https://zai.diamond.jp/articles/-/501676",
-      "pubDate": "2026-12-31T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3%付近を天井に後半低下へ",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "pubDate": "2026-12-31T21:19:00+09:00",
-      "source": "reuters"
-    },
-    {
-      "title": "ドル円162円台、大晦日の薄商いで方向探る―介入警戒と米金利高が交錯",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WFltVEdCRERWblUwSXFHVlduTFZYSEVxZzRqa2hFVGVzS2cyU08xU0FNVEszUlZVMXFxTEVCQURIWXY1YzhtQlZmWERONHN4MkdIcXIzR2I1STBVaC1PU2V0WEV0OENJUzVlY0FfYlMzVHZ6?oc=5",
-      "pubDate": "2026-12-31T20:25:00+09:00",
-      "source": "BigGo ファイナンス"
-    },
-    {
-      "title": "ドル円１６２．５０近辺、ユーロドル１．０５９０近辺＝ロンドン為替",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5R3hDZ3RfdmFlRHo5TzJxYlA0Y3k0aW44b2lwMnV4bU5uSVVoUWRQanVueGtPcy0wT0RCc2t4ODEzdnZNaW5CQw?oc=5",
-      "pubDate": "2026-12-31T20:17:10+09:00",
-      "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ドル円、底堅い",
-      "link": "https://zai.diamond.jp/articles/-/501674",
-      "pubDate": "2026-12-31T20:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY為替見通し＝ドル円 年末の薄商い、162円台で方向感探る(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSU5mRHpkN1FfU285NS0tVXQtZnpmVGIxb3FrelpIczVFRnZjd3VTa2Q2WVNVUlllTzlIWUNyb0lLNlRYclpIVU5SSEVqb19pOGJXX2RIQjlPakExSkRVaUlsNXozY2lDZEFDb2Q1dzM5b2dCTEpaR1Nvdnp3UG8zaVppSVVzeTg?oc=5",
-      "pubDate": "2026-12-31T19:45:04+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "NY為替見通し=ドル円 年末の薄商い、162円台で方向感探る",
-      "link": "https://zai.diamond.jp/articles/-/501673",
-      "pubDate": "2026-12-31T19:45:00+09:00",
-      "source": "ザイFX！"
     }
   ]
 }
