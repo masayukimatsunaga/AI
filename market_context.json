@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:44:08+09:00",
+  "updatedAt": "2026-12-31T09:08:35+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,76 +12,76 @@
   },
   "news": [
     {
-      "title": "独自ICE、米物価・雇用統計に連動する先物市場を開設へ-機関投資家狙う",
-      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-30/TQV427KIP3IK00?srnd=jp-markets",
-      "publishedAt": "2026-12-31T02:12:00+09:00",
-      "source": "Bloomberg"
+      "title": "FOMCは市場以上にタカ派に傾斜、議事要旨は来年の大幅利上げの可能性を示唆",
+      "link": "https://zai.diamond.jp/articles/-/501660",
+      "publishedAt": "2026-12-31T08:29:00+09:00",
+      "source": "ザイFX！"
     },
     {
-      "title": "ロンドン外為30日 ユーロと英ポンド、対ドルで一時25年3月以来の安値",
-      "link": "https://www.nikkei.com/article/DGXZQOFL302OV0Q6A231C2000000/",
-      "publishedAt": "2026-12-31T02:07:00+09:00",
+      "title": "東京為替見通し=ドル円、年末の流動性低下で乱高下も 年明けの米国売りに警戒",
+      "link": "https://zai.diamond.jp/articles/-/501658",
+      "publishedAt": "2026-12-31T08:00:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "NY円相場、上昇 1ドル=162円35〜45銭 持ち高調整の買い",
+      "link": "https://www.nikkei.com/article/DGXZQOFL303I60Q6A231C2000000/",
+      "publishedAt": "2026-12-31T07:58:00+09:00",
       "source": "日経新聞"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、戻り鈍い",
-      "link": "https://zai.diamond.jp/articles/-/501639",
-      "publishedAt": "2026-12-31T02:06:00+09:00",
+      "title": "円建てCME先物は30日の225先物比525円安の60685円で推移",
+      "link": "https://zai.diamond.jp/articles/-/501656",
+      "publishedAt": "2026-12-31T07:22:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "NY外為:円高値圏、円安是正介入警戒感や原油安",
-      "link": "https://zai.diamond.jp/articles/-/501638",
-      "publishedAt": "2026-12-31T01:46:00+09:00",
+      "title": "日経平均先物、大取の夜間取引で下落 510円安の6万700円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL3035K0Q6A231C2000000/",
+      "publishedAt": "2026-12-31T07:12:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・30日 ユーロドル、3日続落",
+      "link": "https://zai.diamond.jp/articles/-/501655",
+      "publishedAt": "2026-12-31T07:03:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "米国株は小動き、FOMC議事要旨に注目-円は162円20銭台に上昇",
-      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-30/TQV3JMT9NJLS00?srnd=jp-markets",
-      "publishedAt": "2026-12-31T00:14:00+09:00",
-      "source": "Bloomberg"
+      "title": "NY外為市場=ドル堅調、FOMC議事要旨受け 円なお介入警戒水準",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pOEZFT014bklGTllNTWxPWnNnTmw2MUFhTkJOeEdIV2s4aU1sSWlfSkR1WC1wMDRuNEctMUVFcjNzdFF6N2t3T21ENzI1b3ZwWHBjZ08zOURMd2k2UXNLYUZXS0Z4bjV1aG5DVW0yazlRRndDUXNKYktKS2drZw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-31T07:02:00+09:00",
+      "source": "reuters"
     },
     {
-      "title": "ニューヨーク外国為替市場概況・24時 ユーロドル、持ち直す",
-      "link": "https://zai.diamond.jp/articles/-/501634",
-      "publishedAt": "2026-12-31T00:05:00+09:00",
+      "title": "12月31日(木)■『12月の月末要因(月末・四半期末・半期末・年末)』と『為替介入への思惑・警戒・口先介入での動き』、そして『米ドル、日本…",
+      "link": "https://zai.diamond.jp/articles/-/501654",
+      "publishedAt": "2026-12-31T06:45:00+09:00",
+      "source": "羊飼いの今日の為替はこれで動く"
+    },
+    {
+      "title": "シカゴ日本株先物概況・30日 日経平均先物は25円安の6万0685円",
+      "link": "https://www.nikkei.com/article/DGXZQOFL3035J0Q6A231C2000000/",
+      "publishedAt": "2026-12-31T06:31:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "｢円安でも安く快適に旅できる国｣50歳女性がAIのお勧めで訪ねた2つの国のリアル―｢お得｣には訳があった | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/968366?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "publishedAt": "2026-12-31T06:15:00+09:00",
+      "source": "東洋経済オンライン"
+    },
+    {
+      "title": "NY外為:リスクオフ強まる、米12月FOMC会合で参加者がさらなる利上げを支持=議事要旨",
+      "link": "https://zai.diamond.jp/articles/-/501651",
+      "publishedAt": "2026-12-31T04:57:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "NY外為:ユーロ続落、ユーロ・ドル一時1.05ドル台",
-      "link": "https://zai.diamond.jp/articles/-/501633",
-      "publishedAt": "2026-12-30T23:51:00+09:00",
+      "title": "【速報】タカ派FOMC議事要旨で株式相場は続落、リスク回避",
+      "link": "https://zai.diamond.jp/articles/-/501649",
+      "publishedAt": "2026-12-31T04:22:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】ドル・円162.59円⇒162.24円、ドル伸び悩む、米シカゴPMIが予想下回る",
-      "link": "https://zai.diamond.jp/articles/-/501632",
-      "publishedAt": "2026-12-30T23:48:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【NY為替オープニング】米タカ派のFOMC議事要旨織り込みドル買い、キューバ空爆による赤字拡大やインフレ懸念も",
-      "link": "https://zai.diamond.jp/articles/-/501630",
-      "publishedAt": "2026-12-30T23:37:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ユーロドル、安値圏で推移",
-      "link": "https://zai.diamond.jp/articles/-/501625",
-      "publishedAt": "2026-12-30T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【ドル円予想2026/12/29】米FOMC議事要旨に注目!年末のドル円変動要因を整理★分かり易いFX情報番組",
-      "link": "https://www.youtube.com/watch?v=PAv2BAUX_38",
-      "publishedAt": "2026-12-30T20:32:00+09:00",
-      "source": "ひまわり証券"
-    },
-    {
-      "title": "財務省、令和8年11月27日~令和8年12月28日における外国為替平衡操作額はゼロ円",
-      "link": "https://fx.minkabu.jp/news/388438",
-      "publishedAt": "2026-12-30T20:20:00+09:00",
-      "source": "みんかぶ"
     }
   ],
   "recentIndicators": [
@@ -139,19 +139,6 @@
     }
   ],
   "upcomingIndicators": [
-    {
-      "scheduledAt": "2026-12-31T04:00:00+09:00",
-      "dateLabel": "12/30",
-      "timeLabel": "28:00",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 4,
-      "title": "12月 FOMC議事録",
-      "result": "",
-      "forecast": "",
-      "previous": "",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
     {
       "scheduledAt": "2026-12-31T22:30:00+09:00",
       "dateLabel": "12/31",
@@ -218,6 +205,19 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
+      "scheduledAt": "2027-01-06T22:15:00+09:00",
+      "dateLabel": "1/6",
+      "timeLabel": "22:15",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "12月 ADP雇用統計[前月比]",
+      "result": "",
+      "forecast": "4.0万人",
+      "previous": "7.6万人",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
       "scheduledAt": "2027-01-07T22:30:00+09:00",
       "dateLabel": "1/7",
       "timeLabel": "22:30",
@@ -271,17 +271,21 @@
     }
   ],
   "fundamental": {
-    "score": -2,
-    "label": "ドル安・円高材料が優勢",
-    "upFactors": [],
+    "score": 1,
+    "label": "材料は拮抗",
+    "upFactors": [
+      "FOMCは市場以上にタカ派に傾斜、議事要旨は来年の大幅利上げの可能性を示唆",
+      "円建てCME先物は30日の225先物比525円安の60685円で推移",
+      "日経平均先物、大取の夜間取引で下落 510円安の6万700円"
+    ],
     "downFactors": [
-      "NY外為:円高値圏、円安是正介入警戒感や原油安",
+      "12月31日(木)■『12月の月末要因(月末・四半期末・半期末・年末)』と『為替介入への思惑・警戒・口先介入での動き』、そして『米ドル、日本…",
       "米国 12月 シカゴ購買部協会景気指数（PMI）：結果 53.9／予想 56.2"
     ],
     "neutralFactors": [
-      "独自ICE、米物価・雇用統計に連動する先物市場を開設へ-機関投資家狙う",
-      "ロンドン外為30日 ユーロと英ポンド、対ドルで一時25年3月以来の安値",
-      "ニューヨーク外国為替市場概況・2時 ユーロドル、戻り鈍い"
+      "東京為替見通し=ドル円、年末の流動性低下で乱高下も 年明けの米国売りに警戒",
+      "NY円相場、上昇 1ドル=162円35〜45銭 持ち高調整の買い",
+      "ニューヨーク外国為替市場概況・30日 ユーロドル、3日続落"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
