@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:08:35+09:00",
+  "updatedAt": "2026-12-31T15:32:48+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -12,6 +12,36 @@
   },
   "news": [
     {
+      "title": "FOMC議事要旨―ほぼ全員が追加利上げ支持、一部は0.5%幅も検討",
+      "link": "https://www.zaikei.co.jp/article/20261231/885135.html",
+      "publishedAt": "2026-12-31T12:55:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "ビットコイン急騰、4時間で56万円高|利上げ逆風でもなぜ?",
+      "link": "https://crypto-times.jp/news-btc-four-hour-surge-1231/",
+      "publishedAt": "2026-12-31T12:00:00+09:00",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "30日の米国株、3日続落―FOMC議事録で追加利上げ姿勢鮮明に",
+      "link": "https://www.zaikei.co.jp/article/20261231/885133.html",
+      "publishedAt": "2026-12-31T11:12:00+09:00",
+      "source": "財経新聞"
+    },
+    {
+      "title": "FOMC議事要旨、FRBは追加利上げ路線を維持 インフレの粘着性を警戒",
+      "link": "https://moneyworld.jp/news/detail?id=226023",
+      "publishedAt": "2026-12-31T09:52:00+09:00",
+      "source": "moneyworld"
+    },
+    {
+      "title": "ドル円、162.40円近辺 豪・NZも休場で動意に乏しい",
+      "link": "https://zai.diamond.jp/articles/-/501661",
+      "publishedAt": "2026-12-31T09:15:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
       "title": "FOMCは市場以上にタカ派に傾斜、議事要旨は来年の大幅利上げの可能性を示唆",
       "link": "https://zai.diamond.jp/articles/-/501660",
       "publishedAt": "2026-12-31T08:29:00+09:00",
@@ -22,6 +52,12 @@
       "link": "https://zai.diamond.jp/articles/-/501658",
       "publishedAt": "2026-12-31T08:00:00+09:00",
       "source": "ザイFX！"
+    },
+    {
+      "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3%付近を天井に後半低下へ",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "publishedAt": "2026-12-31T07:59:00+09:00",
+      "source": "reuters"
     },
     {
       "title": "NY円相場、上昇 1ドル=162円35〜45銭 持ち高調整の買い",
@@ -36,52 +72,16 @@
       "source": "ザイFX！"
     },
     {
-      "title": "日経平均先物、大取の夜間取引で下落 510円安の6万700円",
-      "link": "https://www.nikkei.com/article/DGXZQOFL3035K0Q6A231C2000000/",
-      "publishedAt": "2026-12-31T07:12:00+09:00",
-      "source": "日経新聞"
-    },
-    {
       "title": "ニューヨーク外国為替市場概況・30日 ユーロドル、3日続落",
       "link": "https://zai.diamond.jp/articles/-/501655",
       "publishedAt": "2026-12-31T07:03:00+09:00",
       "source": "ザイFX！"
     },
     {
-      "title": "NY外為市場=ドル堅調、FOMC議事要旨受け 円なお介入警戒水準",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pOEZFT014bklGTllNTWxPWnNnTmw2MUFhTkJOeEdIV2s4aU1sSWlfSkR1WC1wMDRuNEctMUVFcjNzdFF6N2t3T21ENzI1b3ZwWHBjZ08zOURMd2k2UXNLYUZXS0Z4bjV1aG5DVW0yazlRRndDUXNKYktKS2drZw?oc=5&hl=ja&gl=JP&ceid=JP:ja",
-      "publishedAt": "2026-12-31T07:02:00+09:00",
-      "source": "reuters"
-    },
-    {
       "title": "12月31日(木)■『12月の月末要因(月末・四半期末・半期末・年末)』と『為替介入への思惑・警戒・口先介入での動き』、そして『米ドル、日本…",
       "link": "https://zai.diamond.jp/articles/-/501654",
       "publishedAt": "2026-12-31T06:45:00+09:00",
       "source": "羊飼いの今日の為替はこれで動く"
-    },
-    {
-      "title": "シカゴ日本株先物概況・30日 日経平均先物は25円安の6万0685円",
-      "link": "https://www.nikkei.com/article/DGXZQOFL3035J0Q6A231C2000000/",
-      "publishedAt": "2026-12-31T06:31:00+09:00",
-      "source": "日経新聞"
-    },
-    {
-      "title": "｢円安でも安く快適に旅できる国｣50歳女性がAIのお勧めで訪ねた2つの国のリアル―｢お得｣には訳があった | ライフ | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/968366?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "publishedAt": "2026-12-31T06:15:00+09:00",
-      "source": "東洋経済オンライン"
-    },
-    {
-      "title": "NY外為:リスクオフ強まる、米12月FOMC会合で参加者がさらなる利上げを支持=議事要旨",
-      "link": "https://zai.diamond.jp/articles/-/501651",
-      "publishedAt": "2026-12-31T04:57:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "【速報】タカ派FOMC議事要旨で株式相場は続落、リスク回避",
-      "link": "https://zai.diamond.jp/articles/-/501649",
-      "publishedAt": "2026-12-31T04:22:00+09:00",
-      "source": "ザイFX！"
     }
   ],
   "recentIndicators": [
@@ -271,21 +271,21 @@
     }
   ],
   "fundamental": {
-    "score": 1,
+    "score": -1,
     "label": "材料は拮抗",
     "upFactors": [
-      "FOMCは市場以上にタカ派に傾斜、議事要旨は来年の大幅利上げの可能性を示唆",
-      "円建てCME先物は30日の225先物比525円安の60685円で推移",
-      "日経平均先物、大取の夜間取引で下落 510円安の6万700円"
+      "30日の米国株、3日続落―FOMC議事録で追加利上げ姿勢鮮明に",
+      "FOMCは市場以上にタカ派に傾斜、議事要旨は来年の大幅利上げの可能性を示唆"
     ],
     "downFactors": [
-      "12月31日(木)■『12月の月末要因(月末・四半期末・半期末・年末)』と『為替介入への思惑・警戒・口先介入での動き』、そして『米ドル、日本…",
+      "ビットコイン急騰、4時間で56万円高|利上げ逆風でもなぜ?",
+      "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3%付近を天井に後半低下へ",
       "米国 12月 シカゴ購買部協会景気指数（PMI）：結果 53.9／予想 56.2"
     ],
     "neutralFactors": [
-      "東京為替見通し=ドル円、年末の流動性低下で乱高下も 年明けの米国売りに警戒",
-      "NY円相場、上昇 1ドル=162円35〜45銭 持ち高調整の買い",
-      "ニューヨーク外国為替市場概況・30日 ユーロドル、3日続落"
+      "FOMC議事要旨―ほぼ全員が追加利上げ支持、一部は0.5%幅も検討",
+      "FOMC議事要旨、FRBは追加利上げ路線を維持 インフレの粘着性を警戒",
+      "ドル円、162.40円近辺 豪・NZも休場で動意に乏しい"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
