@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:15:59+09:00",
+  "updatedAt": "2027-01-02T08:51:46+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -86,58 +86,6 @@
   ],
   "recentIndicators": [
     {
-      "scheduledAt": "2026-12-30T23:45:00+09:00",
-      "dateLabel": "12/30",
-      "timeLabel": "23:45",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12月 シカゴ購買部協会景気指数（PMI）",
-      "result": "53.9",
-      "forecast": "56.2",
-      "previous": "57.4",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-31T00:30:00+09:00",
-      "dateLabel": "12/30",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12/19 - 12/25 原油在庫[前週比]",
-      "result": "496.0万バレル",
-      "forecast": "52.5万バレル",
-      "previous": "82.8万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-31T00:30:00+09:00",
-      "dateLabel": "12/30",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12/19 - 12/25 ガソリン在庫[前週比]",
-      "result": "-46.3万バレル",
-      "forecast": "207.5万バレル",
-      "previous": "87.7万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
-      "scheduledAt": "2026-12-31T00:30:00+09:00",
-      "dateLabel": "12/30",
-      "timeLabel": "24:30",
-      "countryCode": "us",
-      "country": "米国",
-      "importance": 3,
-      "title": "12/19 - 12/25 留出油在庫[前週比]",
-      "result": "438.3万バレル",
-      "forecast": "205.0万バレル",
-      "previous": "166.1万バレル",
-      "url": "https://nikkei225jp.com/schedule/"
-    },
-    {
       "scheduledAt": "2026-12-31T22:30:00+09:00",
       "dateLabel": "12/31",
       "timeLabel": "22:30",
@@ -218,13 +166,26 @@
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
-      "scheduledAt": "2027-01-08T00:00:00+09:00",
-      "dateLabel": "1/8",
-      "timeLabel": "00:00",
+      "scheduledAt": "2027-01-07T22:30:00+09:00",
+      "dateLabel": "1/7",
+      "timeLabel": "22:30",
       "countryCode": "us",
       "country": "米国",
       "importance": 4,
-      "title": "11月 耐久財受注（確報値） [前月比]",
+      "title": "11月 貿易収支",
+      "result": "",
+      "forecast": "-1161.0億ドル",
+      "previous": "-1203.0億ドル",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-08T00:00:00+09:00",
+      "dateLabel": "1/7",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "11月 耐久財受注[前月比]",
       "result": "",
       "forecast": "-1.6%",
       "previous": "-1.6%",
@@ -232,12 +193,12 @@
     },
     {
       "scheduledAt": "2027-01-08T00:00:00+09:00",
-      "dateLabel": "1/8",
-      "timeLabel": "00:00",
+      "dateLabel": "1/7",
+      "timeLabel": "24:00",
       "countryCode": "us",
       "country": "米国",
       "importance": 4,
-      "title": "11月 耐久財受注(確報値) [輸送除くコア・前月比]",
+      "title": "11月 耐久財受注（輸送除くコア）[前月比]",
       "result": "",
       "forecast": "-0.2%",
       "previous": "-0.2%",
@@ -245,8 +206,8 @@
     },
     {
       "scheduledAt": "2027-01-08T00:00:00+09:00",
-      "dateLabel": "1/8",
-      "timeLabel": "00:00",
+      "dateLabel": "1/7",
+      "timeLabel": "24:00",
       "countryCode": "us",
       "country": "米国",
       "importance": 5,
@@ -263,7 +224,7 @@
       "countryCode": "us",
       "country": "米国",
       "importance": 5,
-      "title": "12月 雇用統計 [非農業部門雇用者数・前月比]",
+      "title": "12月 雇用統計（非農業部門雇用者数）[前月比]",
       "result": "",
       "forecast": "7.5万人",
       "previous": "-0.6万人",
@@ -276,10 +237,23 @@
       "countryCode": "us",
       "country": "米国",
       "importance": 5,
-      "title": "12月 雇用統計 [雇用統計（失業率）]",
+      "title": "12月 雇用統計（失業率）",
       "result": "",
       "forecast": "4.1%",
       "previous": "4.0%",
+      "url": "https://nikkei225jp.com/schedule/"
+    },
+    {
+      "scheduledAt": "2027-01-09T00:00:00+09:00",
+      "dateLabel": "1/8",
+      "timeLabel": "24:00",
+      "countryCode": "us",
+      "country": "米国",
+      "importance": 4,
+      "title": "01月 ミシガン大学消費者信頼感指数",
+      "result": "",
+      "forecast": "55.0",
+      "previous": "56.4",
       "url": "https://nikkei225jp.com/schedule/"
     },
     {
@@ -297,16 +271,14 @@
     }
   ],
   "fundamental": {
-    "score": 2,
+    "score": 3,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
       "NY円相場、反落 1ドル=162円95銭〜163円05銭 5カ月ぶり安値、イラン情勢懸念でドル高",
       "米国 12/20 - 12/26 新規失業保険申請件数：結果 18.8万件／予想 19.2万件",
       "米国 12/13 - 12/19 失業保険継続受給者数：結果 163.7万件／予想 165.1万件"
     ],
-    "downFactors": [
-      "米国 12月 シカゴ購買部協会景気指数（PMI）：結果 53.9／予想 56.2"
-    ],
+    "downFactors": [],
     "neutralFactors": [
       "ニューヨーク外国為替市場概況・31日 ユーロドル、4日続落",
       "NY外為市場=ドル上昇、年間では約10年ぶりの大幅高",

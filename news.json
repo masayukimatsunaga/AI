@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2027-01-02T03:15:59+09:00",
+  "updatedAt": "2027-01-02T08:51:46+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
-      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-      "pubDate": "2027-01-02T00:21:32+09:00",
-      "source": "Yahoo!ファイナンス"
+      "title": "本命銘柄②円安の追い風に乗る｢しょうゆ｣最大手ほか5選",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90SS0xR09EWVJRODQ0U2J6YUI3UTM1MUZnQ1U5czV0dXZHR3c3akFTU1NPS2VzQ1hYVi1qZ1dlTjhKeVJhODVwblVfd3RVaEc4YURMaENpMA?oc=5",
+      "pubDate": "2027-01-02T07:30:00+09:00",
+      "source": "四季報オンライン"
+    },
+    {
+      "title": "たそがれの為替介入大国 「アフタープラザ」に別れを告げる時",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZURDRXlLdmwyWTl5X1AybVFjZHZXbko5TVRZMmtXUFI0T2dwSzRsNXBGS21BbjFXcHk2LVVnMG42ZHFPNUFNM0ljbGJQaENUa3dyUl9uU1hUX0FudFlQM0ZvSUp1NjZEODhjMg?oc=5",
+      "pubDate": "2027-01-02T05:04:10+09:00",
+      "source": "日本経済新聞"
     },
     {
       "title": "ドル円の今後の見通し【2027年1月】円安はいつまで？今月の予想レンジと2027年の材料｜資産形成ゴールドオンライン",
@@ -30,12 +36,6 @@
       "source": "日経新聞"
     },
     {
-      "title": "2027年も「株高・円安」は続くのか？（ダイヤモンド・オンライン）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16VEI3UGNGNVpaVmQ1Z3JWRENaSHBQcjdrTjJCM2ZXa0JKTHlVTDZzNWlYTzlDbWJZSjJIWnI0RGtPT3hCT0xpb2ZzNHQ5RFYxN21Nd0xmbEJpbnQzWXRCYmtUWU9aQjNZcDZnYWJpVzNZZnZ6UmljRkhLSGN4YlU?oc=5",
-      "pubDate": "2027-01-01T07:15:31+09:00",
-      "source": "Yahoo!ニュース"
-    },
-    {
       "title": "ニューヨーク外国為替市場概況・31日 ユーロドル、4日続落",
       "link": "https://zai.diamond.jp/articles/-/501683",
       "pubDate": "2027-01-01T07:03:00+09:00",
@@ -52,12 +52,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45aW8tandMRmVqTjJkTi1MdzdYbkNsWE5SQTBidndRWkJuWWNfOVpZbWpDbURYalNHaUlEQ2FsN1lkMTJxSnhkQg?oc=5",
       "pubDate": "2027-01-01T06:35:11+09:00",
       "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "2027年、家計はますます苦しく？ 円安と物価上昇は止まらない｜未来への不安を減らす教養｜池上彰",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15djFVUW5hQjE2SDhGeDNfWGNxbkVLZVNyZFo4TnFvbHduY3Exb2JvNlJOMllCY3lQRTBxajBQSFN6RF9IZDBDRXpDTHVadnM?oc=5",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "source": "幻冬舎plus"
     },
     {
       "title": "ドル円、再び１６３円をうかがう展開 下落リスクに備えるプレミアムが小幅上昇＝ＮＹ為替 -",
@@ -87,6 +81,12 @@
       "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、弱含み",
       "link": "https://zai.diamond.jp/articles/-/501680",
       "pubDate": "2027-01-01T02:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
+      "link": "https://zai.diamond.jp/articles/-/501679",
+      "pubDate": "2027-01-01T00:06:00+09:00",
       "source": "ザイFX！"
     }
   ]
