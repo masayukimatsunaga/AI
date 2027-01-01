@@ -1,14 +1,56 @@
 {
-  "updatedAt": "2027-01-01T06:25:29+09:00",
+  "updatedAt": "2027-01-01T11:12:01+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
     {
+      "title": "円相場、一時163円台前半まで下落 原油高と米金利上昇で5カ月ぶり安値",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HUWRFajNNdXhzUEdVdW9OcEFBNERoSklvUVRtQUNxY2xNTTRkZGNnQnI4bzBQbVhfLVlrX3cxc0dQWUsxRUVyQTNkdjdjeDlRRDN3MVpqalVTVU1yRVZZUDI4NkRtMnJVam9udUhjR1JZMUJr?oc=5",
+      "pubDate": "2027-01-01T09:25:00+09:00",
+      "source": "BigGo ファイナンス"
+    },
+    {
+      "title": "NY円相場、反落 1ドル=162円95銭〜163円05銭 5カ月ぶり安値、イラン情勢懸念でドル高",
+      "link": "https://www.nikkei.com/article/DGXZQOFL311U50R31C26A2000000/",
+      "pubDate": "2027-01-01T07:43:00+09:00",
+      "source": "日経新聞"
+    },
+    {
+      "title": "2027年も「株高・円安」は続くのか？（ダイヤモンド・オンライン）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16VEI3UGNGNVpaVmQ1Z3JWRENaSHBQcjdrTjJCM2ZXa0JKTHlVTDZzNWlYTzlDbWJZSjJIWnI0RGtPT3hCT0xpb2ZzNHQ5RFYxN21Nd0xmbEJpbnQzWXRCYmtUWU9aQjNZcDZnYWJpVzNZZnZ6UmljRkhLSGN4YlU?oc=5",
+      "pubDate": "2027-01-01T07:15:31+09:00",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "３１日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51TkFDZ3Exa2s1WnVSSGYtRXdRSzVxUkliU3I1S190YmNFaTlaNkxxcTZzbDZUTDRoUWdkNzRkYXdOMWZPYUtZTg?oc=5",
+      "pubDate": "2027-01-01T07:15:00+09:00",
+      "source": "みんかぶ"
+    },
+    {
+      "title": "ニューヨーク外国為替市場概況・31日 ユーロドル、4日続落",
+      "link": "https://zai.diamond.jp/articles/-/501683",
+      "pubDate": "2027-01-01T07:03:00+09:00",
+      "source": "ザイFX！"
+    },
+    {
+      "title": "米インフレ懸念再燃でドル高が継続 ドル円は再び１６３円台をうかがう展開＝ＮＹ為替概況 -",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45aW8tandMRmVqTjJkTi1MdzdYbkNsWE5SQTBidndRWkJuWWNfOVpZbWpDbURYalNHaUlEQ2FsN1lkMTJxSnhkQg?oc=5",
+      "pubDate": "2027-01-01T06:35:11+09:00",
+      "source": "みんかぶ FX/為替"
+    },
+    {
+      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
+      "pubDate": "2027-01-01T06:16:59+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
       "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」（ダイヤモンド・オンライン）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41UnBfby1uY3pNNVozRjBQRTJvSHREM2FjTjBGWGp0V25KbFFFR3I3MEQteFJxQXFtMmFlQWxla21wSlRVUmxLTWhaMWxJbncwWjlwWldHNFI2Q0ZYU1laN21sUUM2YzEzc3FuR1FxRjhvbTVNci03cHlBdU1zazg?oc=5",
-      "pubDate": "2027-01-01T06:06:07+09:00",
+      "pubDate": "2027-01-01T06:00:37+09:00",
       "source": "Yahoo!ニュース"
     },
     {
@@ -46,48 +88,6 @@
       "link": "https://zai.diamond.jp/articles/-/501680",
       "pubDate": "2027-01-01T02:03:00+09:00",
       "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcTgzWjd1dkk0d3YzRG1FVlFoRFRDNWU3dVJieEYwcjIxYW5UOEpWS3JWUW0tVDhld0Z2N2pWZG5VQ1JZNndMR05odjBCQjJ3b2xQWnJzMUQ1aktXcTBhMmo5dlJKMFh6Z19WZTVsNHZEeFJjVWFxRWF0Z19ubUVhVkNJWnVMMEk?oc=5",
-      "pubDate": "2027-01-01T00:06:04+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
-      "link": "https://zai.diamond.jp/articles/-/501679",
-      "pubDate": "2027-01-01T00:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "Market Insights：《ドル・円》2027年もドル高・円安が続く 山本雅文",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNDNXNm05UmZpZTJhaUdEUkZrVUU0SjhwLW1QNnV2cFhVUG9tY2M1eU5kMTQtRWZCNGlMUU5uNDVsQUlqZmNHS0pHczNyZzFRR2NiMUQyOHBJSFJUa1VQb3lyYjBxMThZWE54aV9HMXI5Ml9VYVJ6U0NqS0gxSzg?oc=5",
-      "pubDate": "2027-01-01T00:05:55+09:00",
-      "source": "週刊エコノミスト Online"
-    },
-    {
-      "title": "ドル円、強含み 前日高値を上抜けて162.80円まで上昇(トレーダーズ・ウェブ)",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGc2cWdpeDJDNndPd19oS3c1VDNYRFVwZFB4aElIT195NE9JdmM1bkVHS2RTcTBjSVRIOTdYZnZlYXNNSEY3TFVCS09FeWhwbGp5WnkzOTZCcmo5aVNKRVNQc3N1cFI4OHZpSjZwMnlIYjljWXJQYmduT3FXWXhvTmFsYlhDNWs?oc=5",
-      "pubDate": "2026-12-31T23:43:03+09:00",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "ドル円、強含み 前日高値を上抜けて162.80円まで上昇",
-      "link": "https://zai.diamond.jp/articles/-/501678",
-      "pubDate": "2026-12-31T23:43:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、強含み 前日高値を上抜けて162.80円まで上昇｜FX・為替ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EN09QRVJVejV6UWVCMnYzRFpXQ3NaWV9WWDhXZ2lBUzlwbVNuN2hwUV9kV2ZkWVpJUE56TWNibkZVUV9pOTVoVkpvYjJsSFBpWlE?oc=5",
-      "pubDate": "2026-12-31T23:43:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ドル円、１６２円台後半 トランプ大統領がイランへの軍事攻撃再開を検討と伝わる＝ＮＹ為替序盤 -",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNS1gxaDBOckZ0a2dKSmpoQ2E4SEZJcXB2aWNOVkdDQW5UaXdiekR0bW1aWVBMS1A3d1ZjVG5BUVB4aHE0bzNvYQ?oc=5",
-      "pubDate": "2026-12-31T23:23:10+09:00",
-      "source": "みんかぶ FX/為替"
     }
   ]
 }
