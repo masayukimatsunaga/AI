@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2027-01-01T11:12:01+09:00",
+  "updatedAt": "2027-01-01T18:51:24+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
+      "pubDate": "2027-01-01T15:18:03+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
     {
       "title": "円相場、一時163円台前半まで下落 原油高と米金利上昇で5カ月ぶり安値",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HUWRFajNNdXhzUEdVdW9OcEFBNERoSklvUVRtQUNxY2xNTTRkZGNnQnI4bzBQbVhfLVlrX3cxc0dQWUsxRUVyQTNkdjdjeDlRRDN3MVpqalVTVU1yRVZZUDI4NkRtMnJVam9udUhjR1JZMUJr?oc=5",
@@ -36,16 +42,16 @@
       "source": "ザイFX！"
     },
     {
+      "title": "NY外為市場=ドル上昇、年間では約10年ぶりの大幅高",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmUWRDWENNcGpEVXduOU9ObUhLSnJtUE1CUlgtZ241X3M2RUN2Qms4R2I3VVFmRWdsWjhSRGNGdk9US2ZYQm0zZVB6OGJaUmJmWGRrMEpUc0tWVGhpUWdEZVAyR3NhOXhrSjZDRFBFWVVObzFxOFdrY205bUd5UQ?oc=5&hl=ja&gl=JP&ceid=JP:ja",
+      "pubDate": "2027-01-01T07:01:00+09:00",
+      "source": "reuters"
+    },
+    {
       "title": "米インフレ懸念再燃でドル高が継続 ドル円は再び１６３円台をうかがう展開＝ＮＹ為替概況 -",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45aW8tandMRmVqTjJkTi1MdzdYbkNsWE5SQTBidndRWkJuWWNfOVpZbWpDbURYalNHaUlEQ2FsN1lkMTJxSnhkQg?oc=5",
       "pubDate": "2027-01-01T06:35:11+09:00",
       "source": "みんかぶ FX/為替"
-    },
-    {
-      "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-      "pubDate": "2027-01-01T06:16:59+09:00",
-      "source": "Yahoo!ファイナンス"
     },
     {
       "title": "グアム・サイパンより、なぜ「ハワイ」？円安でも日本人75万人が訪れる「意外な理由」（ダイヤモンド・オンライン）",
@@ -82,12 +88,6 @@
       "link": "https://www.nikkei.com/article/DGXZQOFL3116I0R31C26A2000000/",
       "pubDate": "2027-01-01T02:16:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、弱含み",
-      "link": "https://zai.diamond.jp/articles/-/501680",
-      "pubDate": "2027-01-01T02:03:00+09:00",
-      "source": "ザイFX！"
     }
   ]
 }
