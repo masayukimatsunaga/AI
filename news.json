@@ -1,10 +1,28 @@
 {
-  "updatedAt": "2027-01-02T08:51:46+09:00",
+  "updatedAt": "2027-01-02T15:32:18+09:00",
   "sources": [
     "nikkei225jp.com 為替ニュース",
     "Google ニュース"
   ],
   "items": [
+    {
+      "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
+      "pubDate": "2027-01-02T14:43:15+09:00",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "【2027年、日本企業を動かす5つの変化】金利・円相場・AI・賃上げ・資本政策",
+      "link": "https://kabu-ir.com/article/522411429.html",
+      "pubDate": "2027-01-02T12:00:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "2027年・未年の大胆仮説！日本の投資家が円高を歓迎する年に？過去20年のデータから考える 2027年1月2日",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05Mk04ZlRvYmlzQXdvZWlaWlNIVm9zd1ljRmF4TXZWZTA4LUxYTVpJM0hlb1FyRFpuQWlhM0wxT0lPc0lieE82Zk54dGduWlc2bE1mTlZHSW9IVnRNelZkRFJubw?oc=5",
+      "pubDate": "2027-01-02T11:00:00+09:00",
+      "source": "外為どっとコム"
+    },
     {
       "title": "本命銘柄②円安の追い風に乗る｢しょうゆ｣最大手ほか5選",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90SS0xR09EWVJRODQ0U2J6YUI3UTM1MUZnQ1U5czV0dXZHR3c3akFTU1NPS2VzQ1hYVi1qZ1dlTjhKeVJhODVwblVfd3RVaEc4YURMaENpMA?oc=5",
@@ -16,12 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZURDRXlLdmwyWTl5X1AybVFjZHZXbko5TVRZMmtXUFI0T2dwSzRsNXBGS21BbjFXcHk2LVVnMG42ZHFPNUFNM0ljbGJQaENUa3dyUl9uU1hUX0FudFlQM0ZvSUp1NjZEODhjMg?oc=5",
       "pubDate": "2027-01-02T05:04:10+09:00",
       "source": "日本経済新聞"
-    },
-    {
-      "title": "ドル円の今後の見通し【2027年1月】円安はいつまで？今月の予想レンジと2027年の材料｜資産形成ゴールドオンライン",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZZmdIWklXMEdSZlpPWWoxVlFtb212T2V4ZnU4a2ZqYjBNMHpIX1F4RHZmU1EtZ0hSM1dSZXljTnh3LXBPZ084Nk1KaW1BTGtCbUE?oc=5",
-      "pubDate": "2027-01-01T21:15:00+09:00",
-      "source": "ゴールドオンライン"
     },
     {
       "title": "円相場、一時163円台前半まで下落 原油高と米金利上昇で5カ月ぶり安値",
@@ -76,18 +88,6 @@
       "link": "https://www.nikkei.com/article/DGXZQOFL3116I0R31C26A2000000/",
       "pubDate": "2027-01-01T02:16:00+09:00",
       "source": "日経新聞"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・2時 ユーロドル、弱含み",
-      "link": "https://zai.diamond.jp/articles/-/501680",
-      "pubDate": "2027-01-01T02:03:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "ニューヨーク外国為替市場概況・24時 ドル円、堅調",
-      "link": "https://zai.diamond.jp/articles/-/501679",
-      "pubDate": "2027-01-01T00:06:00+09:00",
-      "source": "ザイFX！"
     }
   ]
 }

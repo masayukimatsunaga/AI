@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:51:46+09:00",
+  "updatedAt": "2027-01-02T15:32:18+09:00",
   "source": {
     "name": "225225.jp / 日経225先物 リアルタイムCME SGX",
     "newsUrl": "https://nikkei225jp.com/news/",
@@ -11,6 +11,24 @@
     ]
   },
   "news": [
+    {
+      "title": "大発会の日経平均に逆風、イラン攻撃再開|昨年は終値793円安",
+      "link": "https://crypto-times.jp/news-nikkei-first-trading-day-2027-futures-iran/",
+      "publishedAt": "2027-01-02T13:00:00+09:00",
+      "source": "CRYPTO TIMES"
+    },
+    {
+      "title": "【2027年、日本企業を動かす5つの変化】金利・円相場・AI・賃上げ・資本政策",
+      "link": "https://kabu-ir.com/article/522411429.html",
+      "publishedAt": "2027-01-02T12:00:00+09:00",
+      "source": "日本インタビュ新聞"
+    },
+    {
+      "title": "ビットコイン、年明けに一時754万円まで下落|原油急騰と米金利5.2%が重しに",
+      "link": "https://crypto-times.jp/news-bitcoin-falls-46000-new-year-oil-yield-0102/",
+      "publishedAt": "2027-01-02T11:58:00+09:00",
+      "source": "CRYPTO TIMES"
+    },
     {
       "title": "NY円相場、反落 1ドル=162円95銭〜163円05銭 5カ月ぶり安値、イラン情勢懸念でドル高",
       "link": "https://www.nikkei.com/article/DGXZQOFL311U50R31C26A2000000/",
@@ -63,24 +81,6 @@
       "title": "ドル円、じり高 162.66円まで本日高値更新",
       "link": "https://zai.diamond.jp/articles/-/501677",
       "publishedAt": "2026-12-31T22:33:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・22時 ドル円、小動き",
-      "link": "https://zai.diamond.jp/articles/-/501676",
-      "publishedAt": "2026-12-31T22:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "欧州外国為替市場概況・20時 ドル円、底堅い",
-      "link": "https://zai.diamond.jp/articles/-/501674",
-      "publishedAt": "2026-12-31T20:06:00+09:00",
-      "source": "ザイFX！"
-    },
-    {
-      "title": "NY為替見通し=ドル円 年末の薄商い、162円台で方向感探る",
-      "link": "https://zai.diamond.jp/articles/-/501673",
-      "publishedAt": "2026-12-31T19:45:00+09:00",
       "source": "ザイFX！"
     }
   ],
@@ -271,18 +271,19 @@
     }
   ],
   "fundamental": {
-    "score": 3,
+    "score": 4,
     "label": "ドル高・円安材料が優勢",
     "upFactors": [
+      "大発会の日経平均に逆風、イラン攻撃再開|昨年は終値793円安",
       "NY円相場、反落 1ドル=162円95銭〜163円05銭 5カ月ぶり安値、イラン情勢懸念でドル高",
       "米国 12/20 - 12/26 新規失業保険申請件数：結果 18.8万件／予想 19.2万件",
       "米国 12/13 - 12/19 失業保険継続受給者数：結果 163.7万件／予想 165.1万件"
     ],
     "downFactors": [],
     "neutralFactors": [
-      "ニューヨーク外国為替市場概況・31日 ユーロドル、4日続落",
-      "NY外為市場=ドル上昇、年間では約10年ぶりの大幅高",
-      "ニューヨーク外国為替市場概況・4時 ユーロドル、じり安"
+      "【2027年、日本企業を動かす5つの変化】金利・円相場・AI・賃上げ・資本政策",
+      "ビットコイン、年明けに一時754万円まで下落|原油急騰と米金利5.2%が重しに",
+      "ニューヨーク外国為替市場概況・31日 ユーロドル、4日続落"
     ],
     "method": "225225.jp掲載ニュースの政策・金利語句と、日米主要指標の結果対市場予想を機械整理"
   },
